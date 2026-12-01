@@ -1,4 +1,193 @@
 {
+  "seoDescription": "IROKO Innovation Summit 2027 in Abidjan, March 2027: 4 days of conferences, simulation workshops, an innovation clinic and B2B meetings, to design, simulate and protect inventions.",
+  "aConfirmer": "to be confirmed",
+  "nouvelOnglet": "(new tab)",
+  "hero": {
+    "organise": "Organised by the IROKO Group",
+    "preinscrire": "Pre-register",
+    "programme": "See the programme",
+    "moisBientot": "{{mois}} · exact dates announced soon",
+    "proposition": "Proposal: {{dates}}",
+    "aVenir": "Upcoming",
+    "fiche": {
+      "titre": "Key facts",
+      "format": "Format",
+      "date": "Date",
+      "lieu": "Venue",
+      "organisateur": "Organiser",
+      "participants": "Expected participants"
+    }
+  },
+  "concept": {
+    "surtitre": "The concept",
+    "titre": [
+      "Design, protect,",
+      "share."
+    ],
+    "piece": {
+      "surtitre": "The common-thread part",
+      "titre": "One part, two forms of protection.",
+      "choix": "What is protected",
+      "fonction": "Its function → patent",
+      "forme": "Its shape → industrial design",
+      "altFonction": "A mechanical part, a finned heat sink: its fins, which cool it, are highlighted. This is its function, protected by a patent.",
+      "altForme": "A mechanical part, a finned heat sink: its outer contour is highlighted. This is its shape, protected by an industrial design.",
+      "legende": "The same part can combine two forms of protection. Never disclose before filing."
+    }
+  },
+  "pourquoi": {
+    "surtitre": "Why this summit",
+    "titre": [
+      "Well designed,",
+      "well protected."
+    ],
+    "valeur": "What the summit brings to West Africa"
+  },
+  "objectifs": {
+    "surtitre": "The objectives",
+    "titre": [
+      "Three objectives",
+      "guide the summit."
+    ]
+  },
+  "programme": {
+    "surtitre": "The programme",
+    "titre": [
+      "Four days,",
+      "day by day."
+    ],
+    "onglets": "The four days of the summit",
+    "jour": "Day {{n}}",
+    "horaires": "Times are indicative and will be adjusted according to speakers’ availability.",
+    "gratuit": "Free for WAHHF audiences",
+    "parallele": "In parallel",
+    "titreJour": "{{jour}} · {{titre}}: “{{devise}}”"
+  },
+  "acteurs": {
+    "surtitre": "The stakeholders",
+    "titre": [
+      "Five stakeholders,",
+      "one message."
+    ],
+    "intro": "Each stakeholder brings an essential piece: without any one of them, the message “design, protect, share” loses its coherence.",
+    "contributions": "Contributions",
+    "interventions": "In the programme"
+  },
+  "partenaires": {
+    "surtitre": "Key partners",
+    "titre": [
+      "The partners",
+      "of the summit."
+    ],
+    "institutions": "Institutional partners"
+  },
+  "billetterie": {
+    "surtitre": "Tickets",
+    "titre": [
+      "Two ways",
+      "to take part."
+    ],
+    "pass": "Pass",
+    "gratuit": "Free"
+  },
+  "intervenants": {
+    "surtitre": "The speakers",
+    "titre": [
+      "IROKO experts,",
+      "revealed in January."
+    ],
+    "carte": "Speaker revealed in January"
+  },
+  "etapes": {
+    "surtitre": "Next steps",
+    "titre": [
+      "The road to the summit."
+    ],
+    "enCours": "Now"
+  },
+  "lieu": {
+    "surtitre": "The venue",
+    "salle": "Venue announced soon."
+  },
+  "preinscription": {
+    "surtitre": "Pre-registration",
+    "titre": [
+      "Stay informed."
+    ],
+    "intro": "Leave your details to be notified when registration opens, when the pass price is announced and when the calls for applications open.",
+    "obligatoires": "Fields marked * are required.",
+    "choisir": "Choose from the list",
+    "nom": "Full name *",
+    "email": "Email address *",
+    "whatsapp": "WhatsApp (optional)",
+    "whatsappAide": "With the country code, for example +225 07 00 00 00 00.",
+    "pays": "Country *",
+    "profil": "You are *",
+    "profils": {
+      "ingenieur": "An engineer",
+      "industriel": "An industrialist or SME",
+      "startup": "A startup",
+      "artisan": "An artisan",
+      "etudiant": "A student",
+      "juriste": "A lawyer",
+      "institution": "An institution",
+      "autre": "Other"
+    },
+    "interets": "What interests you (optional)",
+    "interetsListe": {
+      "pass": "The professional pass (Days 1, 2 and 4)",
+      "ateliers": "The Day 2 workshops",
+      "jour3": "The free Day 3 (WAHHF audiences)",
+      "clinique": "The Innovation Clinic",
+      "pitch": "The young innovators’ pitch",
+      "b2b": "The B2B meetings"
+    },
+    "consentement": "I agree that WAHHF Foundation may process my information to keep me informed about the summit, in line with the <lien>privacy policy</lien>. *",
+    "pot": "Leave this field empty",
+    "envoyerWhatsapp": "Send my pre-registration via WhatsApp",
+    "envoyerEmail": "Send by email",
+    "note": "The site does not send forms yet: WhatsApp or your email app opens with your pre-registration already written, and you send it yourself.",
+    "pret": {
+      "whatsapp": "Your pre-registration is ready in WhatsApp.",
+      "email": "Your pre-registration is ready in your email app.",
+      "envoyer": "We only receive it once you have sent it.",
+      "rien": "Nothing opened? <whatsapp>Open WhatsApp</whatsapp> or <mail>write to {{email}}</mail>."
+    },
+    "erreurs": {
+      "nom": "Enter your full name.",
+      "pays": "Enter your country, for example Côte d’Ivoire.",
+      "profil": "Choose the option that describes you best.",
+      "consentement": "Tick the box so that we can keep you informed."
+    },
+    "draft": {
+      "subject": "IROKO Innovation Summit 2027: pre-registration from {{nom}}",
+      "intro": "I would like to pre-register for the IROKO Innovation Summit 2027.",
+      "nom": "Name",
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "pays": "Country",
+      "profil": "Profile",
+      "interets": "Interests",
+      "consent": "I agree that WAHHF Foundation may process my information to keep me informed about the summit (GDPR)."
+    }
+  },
+  "faq": {
+    "surtitre": "Your questions",
+    "titre": [
+      "Clear",
+      "answers."
+    ],
+    "intro": "What has been decided, and what will be announced soon.",
+    "action": "Write to us"
+  },
+  "autres": {
+    "surtitre": "Other events",
+    "titre": [
+      "The other",
+      "events."
+    ],
+    "voir": "See the event"
+  },
   "contenu": {
     "sousTitre": "Cutting-edge engineering & Intellectual Property: protecting what Africa invents.",
     "message": "Design it. Simulate it. Protect it.",

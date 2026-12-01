@@ -1,0 +1,1036 @@
+/* IROKO Innovation Summit 2027 (lot 14) : fiche au gabarit des pages Événements (events.css : polices Jost et Barlow,
+   jetons --ev-*, frise, FAQ, boutons). Ce fichier n'ajoute que ce qui est propre au sommet : lignes masquées des titres,
+   tickets, page d'éphéméride, pièce fil rouge et son interrupteur, onglets du programme, billets, formulaire.
+   Jetons du site uniquement ; le thème sombre ne change que des jetons. Mouvement : étape 4 (fin du fichier). */
+
+.sm {
+  --sm-coin: 0.75rem 2.5rem 0.75rem 0.75rem;
+  --sm-perfo: 0.6rem;
+}
+
+/* --- Titres : chaque ligne sous son masque (la marge négative rend la place du rembourrage) --- */
+.sm-ligne {
+  display: block;
+  overflow: hidden;
+  padding: 0.12em 0.06em 0.18em;
+  margin: -0.12em -0.06em -0.18em;
+}
+.sm-ligne > span {
+  display: inline-block;
+}
+.sm-h1 {
+  font-size: clamp(2.4rem, 9vw, 4.25rem);
+}
+.sm-h1-pays {
+  font-size: 0.62em;
+  margin-top: 0.1em;
+}
+.sm-message {
+  font-family: var(--ev-titre);
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ev-accent);
+}
+.sm-organise {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 600;
+}
+.sm-organise-logo {
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  background: var(--color-papier);
+  box-shadow: inset 0 0 0 1px var(--ev-bord);
+}
+.sm-organise-logo img {
+  width: 2rem;
+  height: auto;
+}
+.sm-a-confirmer {
+  display: inline-block;
+  padding: 0.0625rem 0.5rem;
+  border-radius: 999px;
+  background: var(--color-miel);
+  color: var(--color-encre);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  vertical-align: 0.1em;
+}
+
+/* --- En-tête : la couverture en portrait, la page d'éphéméride, le liseré --- */
+.sm-hero-visuel {
+  position: relative;
+  width: min(100%, 30rem);
+  justify-self: center;
+  margin-bottom: 2.5rem;
+}
+@media (min-width: 1024px) {
+  .sm-hero-visuel {
+    justify-self: end;
+  }
+}
+.sm-hero-cadre {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 1rem 5rem 1rem 1rem;
+  box-shadow: var(--ev-ombre);
+}
+.sm-hero-cadre .sm-couverture-piece {
+  top: 20%;
+  right: 8%;
+  bottom: auto;
+  width: 84%;
+}
+.sm-hero-cadre .sm-couverture-lueur {
+  top: 12%;
+  bottom: auto;
+  right: 0;
+  width: 100%;
+}
+.sm-hero-cadre .sm-couverture-message {
+  max-width: 84%;
+  bottom: 7%;
+  left: 8%;
+  font-size: clamp(1.5rem, 9.5cqi, 2.6rem);
+}
+/* Page d'éphéméride : bandeau nuit et deux anneaux, le mois prévu en grand sur soleil (aucun faux jour) */
+.sm-ephemeride {
+  position: absolute;
+  top: -1.25rem;
+  left: -0.75rem;
+  display: grid;
+  justify-items: center;
+  width: 7.25rem;
+  padding-bottom: 0.75rem;
+  border-radius: 0.875rem;
+  background: var(--color-soleil);
+  color: var(--color-encre);
+  box-shadow: 0 18px 32px -20px color-mix(in srgb, var(--color-nuit) 70%, transparent);
+  overflow: hidden;
+  rotate: -4deg;
+}
+.sm-eph-haut {
+  justify-self: stretch;
+  padding: 0.5rem 0.5rem 0.375rem;
+  background: var(--color-nuit);
+  color: var(--color-soleil);
+  font-family: var(--ev-libelle);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.sm-eph-mois {
+  margin-top: 0.5rem;
+  font-family: var(--ev-titre);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.sm-eph-annee {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* --- Tickets (fiche technique) : souche à gauche, pointillé, deux encoches ; même motif que /accueil --- */
+.sm-fiche-zone {
+  position: relative;
+  margin-top: 3.5rem;
+}
+.sm-fiche {
+  display: grid;
+  gap: 1rem;
+}
+/* Format, date et lieu sur une rangée ; l'organisateur (texte long) et les participants, plus larges, dessous */
+@media (min-width: 768px) {
+  .sm-fiche {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .sm-ticket-organisateur {
+    grid-column: 1 / -1;
+  }
+}
+@media (min-width: 1200px) {
+  .sm-fiche {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .sm-ticket-format,
+  .sm-ticket-date,
+  .sm-ticket-lieu {
+    grid-column: span 2;
+  }
+  .sm-ticket-organisateur {
+    grid-column: span 4;
+  }
+  .sm-ticket-participants {
+    grid-column: span 2;
+  }
+}
+.sm-ticket {
+  --sm-souche: 8.75rem;
+  display: grid;
+  grid-template-columns: var(--sm-souche) minmax(0, 1fr);
+  min-height: 5.5rem;
+  border-radius: 1rem;
+  background: var(--ev-carte);
+  box-shadow: inset 0 0 0 1px var(--ev-bord);
+  -webkit-mask:
+    radial-gradient(circle var(--sm-perfo) at var(--sm-souche) 0, transparent 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle var(--sm-perfo) at var(--sm-souche) 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
+  mask:
+    radial-gradient(circle var(--sm-perfo) at var(--sm-souche) 0, transparent 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle var(--sm-perfo) at var(--sm-souche) 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
+}
+.sm-ticket-souche {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 0.5rem;
+  padding: 1rem 1rem 1rem 1.25rem;
+  border-right: 2px dashed var(--ev-bord);
+  color: var(--ev-accent);
+}
+.sm-ticket-souche svg {
+  width: 1.375rem;
+  height: 1.375rem;
+}
+.sm-ticket-souche .ev-label {
+  color: var(--ev-texte);
+  font-size: 0.8125rem;
+}
+.sm-ticket-valeur {
+  display: grid;
+  align-content: center;
+  gap: 0.375rem;
+  padding: 1rem 1.25rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.sm-ticket-note,
+.sm-proposition {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--ev-texte-doux);
+}
+/* Téléphone : la souche passe au-dessus (icône et libellé sur une ligne), le pointillé dessous, sans encoches */
+@media (max-width: 559px) {
+  .sm-ticket {
+    grid-template-columns: minmax(0, 1fr);
+    -webkit-mask: none;
+    mask: none;
+  }
+  .sm-ticket-souche {
+    grid-auto-flow: column;
+    justify-content: start;
+    align-items: center;
+    gap: 0.625rem;
+    padding: 0.75rem 1.125rem;
+    border-right: 0;
+    border-bottom: 2px dashed var(--ev-bord);
+  }
+}
+
+/* --- Grilles et cartes communes --- */
+.sm-grille-3 {
+  display: grid;
+  gap: 1.25rem;
+}
+@media (min-width: 768px) {
+  .sm-grille-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.sm-carte-coin {
+  border-radius: var(--sm-coin);
+}
+.sm-tete .ev-lead {
+  max-width: 44rem;
+}
+.sm-deux-colonnes {
+  display: grid;
+  gap: 2.5rem;
+  align-items: start;
+}
+@media (min-width: 1024px) {
+  .sm-deux-colonnes {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: 4rem;
+  }
+  .sm-deux-colonnes .ev-head {
+    margin-bottom: 0;
+  }
+}
+.sm-liste-coche {
+  display: grid;
+  gap: 1rem;
+}
+.sm-liste-coche li {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr);
+  gap: 0.75rem;
+  line-height: 1.55;
+}
+.sm-liste-coche svg {
+  width: 1.75rem;
+  height: 1.75rem;
+  padding: 0.3rem;
+  border-radius: 50%;
+  background: var(--color-soleil);
+  color: var(--color-encre);
+}
+.sm-liste-points {
+  display: grid;
+  gap: 0.625rem;
+  color: var(--ev-texte-doux);
+  line-height: 1.55;
+}
+.sm-liste-points li {
+  position: relative;
+  padding-left: 1.125rem;
+}
+.sm-liste-points li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 0.4375rem;
+  height: 0.4375rem;
+  border-radius: 50%;
+  background: var(--ev-accent);
+}
+
+/* --- 2. Concept : la pièce fil rouge et son interrupteur --- */
+.sm-piece-bloc {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border-radius: var(--sm-coin);
+  background: var(--ev-carte);
+  box-shadow: inset 0 0 0 1px var(--ev-bord);
+}
+@media (min-width: 1024px) {
+  .sm-piece-bloc {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 3rem;
+  }
+}
+.sm-piece-texte {
+  display: grid;
+  gap: 1.25rem;
+  justify-items: start;
+}
+.sm-piece-surtitre {
+  color: var(--ev-accent);
+}
+.sm-piece-titre {
+  font-size: 1.75rem;
+}
+.sm-bascule {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+.sm-bascule-bouton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-height: 3rem;
+  padding: 0.5rem 1.125rem;
+  border-radius: var(--radius-pill);
+  box-shadow: inset 0 0 0 1.6px var(--ev-contour);
+  font-weight: 600;
+  color: var(--ev-texte);
+  transition:
+    background-color 0.2s var(--ease-reveal),
+    color 0.2s var(--ease-reveal);
+}
+.sm-bascule-voyant {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 2px currentColor;
+}
+.sm-bascule-bouton[aria-pressed='true'] {
+  background: var(--ev-nuit);
+  box-shadow: none;
+  color: var(--ev-sur-nuit);
+}
+.sm-bascule-bouton[aria-pressed='true'] .sm-bascule-voyant {
+  background: var(--color-soleil);
+  box-shadow: none;
+}
+.dark .sm-bascule-bouton[aria-pressed='true'] {
+  background: var(--color-soleil);
+  color: var(--color-encre);
+}
+.dark .sm-bascule-bouton[aria-pressed='true'] .sm-bascule-voyant {
+  background: var(--color-encre);
+}
+@media (hover: hover) {
+  .sm-bascule-bouton[aria-pressed='false']:hover {
+    background: var(--ev-carte-douce);
+  }
+}
+.sm-piece-legende {
+  max-width: 30rem;
+  padding-left: 1rem;
+  border-left: 4px solid var(--color-soleil);
+  font-weight: 600;
+  line-height: 1.5;
+}
+.sm-piece-scene {
+  display: grid;
+  place-items: center;
+  padding: clamp(1.5rem, 5vw, 3rem) clamp(1rem, 4vw, 2.5rem);
+  border-radius: 1rem 3.5rem 1rem 1rem;
+  background:
+    linear-gradient(color-mix(in srgb, var(--color-brume) 6%, transparent) 1px, transparent 1px) 0 0 / 26px 26px,
+    linear-gradient(90deg, color-mix(in srgb, var(--color-brume) 6%, transparent) 1px, transparent 1px) 0 0 / 26px 26px,
+    var(--color-nuit);
+}
+.sm-piece-grande {
+  max-width: 30rem;
+}
+
+/* --- 4. Objectifs --- */
+.sm-objectif-sous {
+  font-weight: 600;
+  color: var(--ev-accent);
+}
+
+/* --- 5. Programme : onglets, séquences en tickets, encadré --- */
+.sm-onglets {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.625rem;
+}
+@media (min-width: 768px) {
+  .sm-onglets {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.sm-onglet {
+  display: grid;
+  gap: 0.25rem;
+  justify-items: start;
+  min-height: 3.5rem;
+  padding: 0.875rem 1.125rem;
+  border-radius: 1rem;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-brume) 35%, transparent);
+  color: var(--color-brume);
+  text-align: left;
+  transition:
+    background-color 0.2s var(--ease-reveal),
+    color 0.2s var(--ease-reveal);
+}
+.sm-onglet-jour {
+  font-family: var(--ev-libelle);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-soleil);
+}
+.sm-onglet-titre {
+  font-family: var(--ev-titre);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.sm-onglet[aria-selected='true'] {
+  background: var(--color-soleil);
+  box-shadow: none;
+  color: var(--color-encre);
+}
+.sm-onglet[aria-selected='true'] .sm-onglet-jour {
+  color: var(--color-encre);
+}
+@media (hover: hover) {
+  .sm-onglet[aria-selected='false']:hover {
+    background: color-mix(in srgb, var(--color-brume) 10%, transparent);
+  }
+}
+.sm-onglet:focus-visible,
+.sm-jour:focus-visible {
+  outline: 3px solid var(--color-soleil);
+  outline-offset: 3px;
+}
+.sm-horaires {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  color: var(--color-brume-douce);
+}
+.sm-horaires svg {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--color-soleil);
+}
+.sm-jour {
+  display: grid;
+  gap: 1.75rem;
+  border-radius: 1rem;
+}
+.sm-jour-tete {
+  display: grid;
+  gap: 0.75rem;
+  justify-items: start;
+}
+.sm-jour-titre {
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  color: var(--color-brume);
+}
+.sm-jour-theme {
+  max-width: 40rem;
+  color: var(--color-brume-douce);
+  line-height: 1.55;
+}
+.sm-pastille-gratuit {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.875rem;
+  border-radius: 999px;
+  background: var(--color-soleil);
+  color: var(--color-encre);
+  font-weight: 700;
+}
+.sm-pastille-gratuit svg {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+.sm-sequences {
+  display: grid;
+  gap: 0.75rem;
+}
+.sm-sequence {
+  --sm-souche: 9.5rem;
+  display: grid;
+  grid-template-columns: var(--sm-souche) minmax(0, 1fr);
+  border-radius: 1rem;
+  background: var(--color-papier);
+  color: var(--color-encre);
+  -webkit-mask:
+    radial-gradient(circle var(--sm-perfo) at var(--sm-souche) 0, transparent 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle var(--sm-perfo) at var(--sm-souche) 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
+  mask:
+    radial-gradient(circle var(--sm-perfo) at var(--sm-souche) 0, transparent 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle var(--sm-perfo) at var(--sm-souche) 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
+}
+.dark .sm-sequence {
+  background: var(--color-canopee);
+  color: var(--color-brume-voilee);
+}
+/* Séquence en même temps que la précédente : décalée, avec un filet soleil */
+.sm-sequence.is-parallele {
+  margin-left: clamp(1rem, 4vw, 3rem);
+  box-shadow: inset 4px 0 0 var(--color-soleil);
+}
+.sm-sequence-heure {
+  display: grid;
+  align-content: center;
+  padding: 1rem 0.875rem 1rem 1.25rem;
+  border-right: 2px dashed var(--color-filet);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-foret);
+}
+.dark .sm-sequence-heure {
+  border-right-color: var(--color-filet-nuit);
+  color: var(--color-soleil);
+}
+.sm-sequence-corps {
+  display: grid;
+  gap: 0.25rem;
+  padding: 1rem 1.25rem;
+}
+.sm-sequence-parallele {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-family: var(--ev-libelle);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-foret);
+}
+.dark .sm-sequence-parallele {
+  color: var(--color-soleil);
+}
+.sm-sequence-parallele svg {
+  width: 1rem;
+  height: 1rem;
+}
+.sm-sequence-titre {
+  font-family: var(--ev-titre);
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.sm-sequence-contenu {
+  line-height: 1.55;
+  color: var(--color-encre-douce);
+}
+.dark .sm-sequence-contenu {
+  color: var(--color-lichen);
+}
+/* La plage la plus longue (« 10 h 45 – 11 h 15 », « 10:45–11:15 Uhr ») tient sur une ligne dès 768 px */
+@media (min-width: 768px) {
+  .sm-sequence {
+    --sm-souche: 11.5rem;
+  }
+}
+/* Téléphone : l'horaire au-dessus de la séquence, sur une ligne (plages insécables, « 13:30–15:00 Uhr ») */
+@media (max-width: 559px) {
+  .sm-sequence {
+    grid-template-columns: minmax(0, 1fr);
+    -webkit-mask: none;
+    mask: none;
+  }
+  .sm-sequence-heure {
+    padding: 0.625rem 1.125rem;
+    border-right: 0;
+    border-bottom: 2px dashed var(--color-filet);
+  }
+  .dark .sm-sequence-heure {
+    border-bottom-color: var(--color-filet-nuit);
+  }
+}
+.sm-encadre {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  gap: 1rem;
+  max-width: 52rem;
+  padding: 1.25rem 1.5rem;
+  border-left: 4px solid var(--color-soleil);
+  border-radius: 0 1rem 1rem 0;
+  background: color-mix(in srgb, var(--color-brume) 9%, transparent);
+  color: var(--color-brume);
+  line-height: 1.6;
+}
+.sm-encadre-icone {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--color-soleil);
+}
+.sm-encadre-titre {
+  font-weight: 700;
+  color: var(--color-soleil);
+}
+
+/* --- 6. Acteurs --- */
+.sm-acteurs {
+  display: grid;
+  gap: 1.25rem;
+}
+@media (min-width: 768px) {
+  .sm-acteurs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1200px) {
+  .sm-acteurs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.sm-acteur {
+  border-radius: var(--sm-coin);
+}
+.sm-acteur.is-wahhf {
+  box-shadow: inset 0 0 0 2px var(--color-soleil);
+}
+.sm-acteur-role {
+  justify-self: start;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: var(--ev-carte-douce);
+  color: var(--ev-accent);
+}
+.sm-acteur-faits {
+  display: grid;
+  gap: 0.75rem;
+  line-height: 1.55;
+}
+.sm-acteur-faits dt {
+  font-weight: 700;
+}
+.sm-acteur-faits dd {
+  color: var(--ev-texte-doux);
+}
+.sm-acteur-lien {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  font-weight: 700;
+  color: var(--ev-accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* --- 7. Partenaires clés --- */
+.sm-partenaires {
+  display: grid;
+  gap: 1rem;
+}
+@media (min-width: 768px) {
+  .sm-partenaires {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.sm-partenaire {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  border-radius: var(--sm-coin);
+  background: var(--ev-carte);
+  box-shadow: inset 0 0 0 1px var(--ev-bord);
+}
+.sm-partenaire > span:last-child {
+  display: grid;
+  gap: 0.375rem;
+}
+.sm-partenaire-logo {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  background: var(--color-papier);
+  box-shadow: inset 0 0 0 1px var(--ev-bord);
+}
+.sm-partenaire-logo img {
+  width: 2.75rem;
+  height: 2.75rem;
+  object-fit: contain;
+}
+.sm-partenaire-nom {
+  font-family: var(--ev-titre);
+  font-size: 1.1875rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.sm-partenaire-texte {
+  color: var(--ev-texte-doux);
+  line-height: 1.5;
+}
+.sm-institutions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* --- 8. Billetterie : deux billets à souche --- */
+.sm-billets {
+  display: grid;
+  gap: 1.25rem;
+}
+@media (min-width: 900px) {
+  .sm-billets {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.sm-billet {
+  --sm-souche: 7.5rem;
+  display: grid;
+  grid-template-columns: var(--sm-souche) minmax(0, 1fr);
+  min-height: 9rem;
+  border-radius: 1.25rem;
+  background: var(--ev-carte);
+  box-shadow: inset 0 0 0 1px var(--ev-bord);
+  -webkit-mask:
+    radial-gradient(circle 0.75rem at var(--sm-souche) 0, transparent 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle 0.75rem at var(--sm-souche) 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
+  mask:
+    radial-gradient(circle 0.75rem at var(--sm-souche) 0, transparent 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle 0.75rem at var(--sm-souche) 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
+}
+.sm-billet-souche {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.5rem;
+  border-radius: 1.25rem 0 0 1.25rem;
+  background: var(--ev-nuit);
+  color: var(--color-soleil);
+  font-family: var(--ev-libelle);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.dark .sm-billet-souche {
+  box-shadow: inset 0 0 0 1px var(--border-on-inverse);
+}
+.sm-billet.is-gratuit .sm-billet-souche {
+  background: var(--color-soleil);
+  color: var(--color-encre);
+}
+.sm-billet-souche svg {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+.sm-billet-corps {
+  display: grid;
+  align-content: center;
+  gap: 0.375rem;
+  padding: 1.25rem 1.5rem;
+  border-left: 2px dashed var(--ev-bord);
+}
+.sm-billet-titre {
+  font-family: var(--ev-titre);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.sm-billet-jours {
+  font-weight: 700;
+  color: var(--ev-accent);
+}
+.sm-billet-detail {
+  color: var(--ev-texte-doux);
+  line-height: 1.5;
+}
+
+/* --- 9. Intervenants : silhouette neutre, jamais un visage --- */
+.sm-intervenants {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+}
+.sm-intervenant {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  padding: 1.75rem 1.25rem;
+  border-radius: var(--sm-coin);
+  background: var(--ev-carte);
+  box-shadow: inset 0 0 0 1px var(--ev-bord);
+  text-align: center;
+}
+.sm-silhouette {
+  display: grid;
+  place-items: center;
+  width: 5.5rem;
+  height: 5.5rem;
+  border-radius: 50%;
+  border: 2px dashed var(--ev-bord);
+  background: var(--ev-carte-douce);
+  color: var(--ev-texte-doux);
+}
+.sm-silhouette svg {
+  width: 3rem;
+  height: 3rem;
+}
+.sm-intervenant-domaine {
+  color: var(--ev-accent);
+}
+.sm-intervenant-texte {
+  font-weight: 600;
+}
+
+/* --- 10. Prochaines étapes : la frise de Road to Europe ; seule l'étape en cours est en soleil --- */
+.sm-etapes .ev-cercle {
+  border-color: var(--ev-bord);
+  background: var(--ev-carte);
+}
+.sm-etapes .is-passee .ev-cercle {
+  border-color: var(--ev-accent);
+}
+.sm-etapes .is-en-cours .ev-cercle {
+  border-color: var(--color-soleil);
+  background: var(--color-soleil);
+  color: var(--color-encre);
+}
+.sm-etapes .is-en-cours .ev-etape-carte {
+  box-shadow: inset 0 0 0 2px var(--color-soleil);
+}
+.sm-en-cours {
+  display: inline-block;
+  margin-left: 0.625rem;
+  padding: 0.0625rem 0.625rem;
+  border-radius: 999px;
+  background: var(--color-soleil);
+  color: var(--color-encre);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+/* --- 11. Lieu --- */
+.sm-lieu .ev-head {
+  margin-bottom: 1.5rem;
+}
+.sm-lieu-salle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+.sm-lieu-salle svg {
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--ev-accent);
+}
+
+/* --- 12. Pré-inscription : sur forêt, le formulaire sur une carte claire --- */
+.sm-preinscription {
+  background: var(--color-foret);
+  color: var(--color-brume);
+  --ev-accent: var(--color-soleil);
+  --ev-texte-doux: var(--color-brume-douce);
+}
+.sm-preinscription .ev-eyebrow {
+  color: var(--color-soleil);
+}
+.sm-preinscription-grille {
+  display: grid;
+  gap: 2.5rem;
+  align-items: start;
+}
+@media (min-width: 1024px) {
+  .sm-preinscription-grille {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 4rem;
+  }
+}
+.sm-formulaire-carte {
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border-radius: 0.75rem 3rem 0.75rem 0.75rem;
+  background: var(--surface-raised);
+  color: var(--color-encre);
+  --ev-accent: var(--color-foret);
+  --ev-texte-doux: var(--color-encre-douce);
+  --ev-contour: var(--color-encre);
+  --ev-texte: var(--color-encre);
+}
+.dark .sm-formulaire-carte {
+  color: var(--color-brume-voilee);
+  --ev-accent: var(--color-soleil);
+  --ev-texte-doux: var(--color-lichen);
+  --ev-contour: var(--color-brume-voilee);
+  --ev-texte: var(--color-brume-voilee);
+}
+.sm-formulaire {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+.sm-champs {
+  display: grid;
+  gap: 1.25rem;
+}
+@media (min-width: 640px) {
+  .sm-champs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1rem;
+    align-items: start;
+  }
+  .sm-champ-large {
+    grid-column: 1 / -1;
+  }
+}
+.sm-champ-aide {
+  margin-block: 0.25rem 0.625rem;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--ev-texte-doux);
+}
+.sm-interets {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.sm-interets-liste {
+  display: grid;
+  gap: 0.75rem;
+}
+@media (min-width: 640px) {
+  .sm-interets-liste {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.sm-pot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.sm-envoi {
+  display: grid;
+  gap: 0.75rem;
+}
+.sm-envoi-boutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.sm-pret {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--ev-accent);
+  border-radius: 0 0.75rem 0.75rem 0;
+  background: var(--ev-carte-douce);
+  line-height: 1.55;
+}
+.sm-pret-titre {
+  font-weight: 700;
+}
+
+/* --- 14. Autres événements : tickets-liens --- */
+.sm-autres {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+}
+.sm-autre {
+  display: grid;
+  gap: 0.5rem;
+  height: 100%;
+  padding: 1.5rem;
+  border-radius: var(--sm-coin);
+  background: var(--ev-carte);
+  box-shadow: inset 0 0 0 1px var(--ev-bord);
+  transition: box-shadow 0.2s var(--ease-reveal);
+}
+.sm-autre-quand {
+  color: var(--ev-accent);
+}
+.sm-autre-nom {
+  font-family: var(--ev-titre);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.sm-autre-ou {
+  color: var(--ev-texte-doux);
+}
+.sm-autre-voir {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  margin-top: 0.5rem;
+  font-weight: 700;
+  color: var(--ev-accent);
+}
+@media (hover: hover) {
+  .sm-autre:hover {
+    box-shadow: inset 0 0 0 2px var(--ev-accent);
+  }
+}

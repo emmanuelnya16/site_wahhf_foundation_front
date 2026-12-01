@@ -1,4 +1,193 @@
 {
+  "seoDescription": "IROKO Innovation Summit 2027 in Abidjan, im März 2027: 4 Tage Konferenzen, Simulations-Workshops, Innovationsklinik und B2B-Termine, um Erfindungen zu entwickeln, zu simulieren und zu schützen.",
+  "aConfirmer": "zu bestätigen",
+  "nouvelOnglet": "(neuer Tab)",
+  "hero": {
+    "organise": "Veranstaltet von der IROKO-Gruppe",
+    "preinscrire": "Vorab anmelden",
+    "programme": "Zum Programm",
+    "moisBientot": "{{mois}} · genaue Termine folgen in Kürze",
+    "proposition": "Vorschlag: {{dates}}",
+    "aVenir": "Demnächst",
+    "fiche": {
+      "titre": "Eckdaten",
+      "format": "Format",
+      "date": "Datum",
+      "lieu": "Ort",
+      "organisateur": "Veranstalter",
+      "participants": "Erwartete Teilnehmende"
+    }
+  },
+  "concept": {
+    "surtitre": "Das Konzept",
+    "titre": [
+      "Entwickeln, schützen,",
+      "teilen."
+    ],
+    "piece": {
+      "surtitre": "Das Leitbauteil",
+      "titre": "Ein Bauteil, zwei Schutzrechte.",
+      "choix": "Was geschützt wird",
+      "fonction": "Seine Funktion → Patent",
+      "forme": "Seine Form → Muster & Modell",
+      "altFonction": "Ein mechanisches Bauteil, ein Kühlkörper mit Rippen: Seine Rippen, die ihn kühlen, sind hervorgehoben. Das ist seine Funktion, geschützt durch ein Patent.",
+      "altForme": "Ein mechanisches Bauteil, ein Kühlkörper mit Rippen: Seine äußere Kontur ist hervorgehoben. Das ist seine Form, geschützt durch ein gewerbliches Muster oder Modell.",
+      "legende": "Ein und dasselbe Bauteil kann zwei Schutzrechte kombinieren. Niemals vor der Anmeldung offenlegen."
+    }
+  },
+  "pourquoi": {
+    "surtitre": "Warum dieser Gipfel",
+    "titre": [
+      "Gut konstruiert,",
+      "gut geschützt."
+    ],
+    "valeur": "Was der Gipfel Westafrika bringt"
+  },
+  "objectifs": {
+    "surtitre": "Die Ziele",
+    "titre": [
+      "Drei Ziele",
+      "leiten den Gipfel."
+    ]
+  },
+  "programme": {
+    "surtitre": "Das Programm",
+    "titre": [
+      "Vier Tage,",
+      "Tag für Tag."
+    ],
+    "onglets": "Die vier Tage des Gipfels",
+    "jour": "Tag {{n}}",
+    "horaires": "Die Uhrzeiten sind Richtwerte und werden an die Verfügbarkeit der Referenten angepasst.",
+    "gratuit": "Kostenlos für WAHHF-Zielgruppen",
+    "parallele": "Parallel",
+    "titreJour": "{{jour}} · {{titre}}: „{{devise}}“"
+  },
+  "acteurs": {
+    "surtitre": "Die Akteure",
+    "titre": [
+      "Fünf Akteure,",
+      "eine Botschaft."
+    ],
+    "intro": "Jeder Akteur liefert ein unverzichtbares Puzzleteil: Fehlt eines davon, verliert die Botschaft „entwickeln, schützen, teilen“ ihre Stimmigkeit.",
+    "contributions": "Beiträge",
+    "interventions": "Im Programm"
+  },
+  "partenaires": {
+    "surtitre": "Wichtigste Partner",
+    "titre": [
+      "Die Partner",
+      "des Gipfels."
+    ],
+    "institutions": "Institutionelle Partner"
+  },
+  "billetterie": {
+    "surtitre": "Tickets",
+    "titre": [
+      "Zwei Wege",
+      "zur Teilnahme."
+    ],
+    "pass": "Pass",
+    "gratuit": "Kostenlos"
+  },
+  "intervenants": {
+    "surtitre": "Die Referenten",
+    "titre": [
+      "IROKO-Experten,",
+      "vorgestellt im Januar."
+    ],
+    "carte": "Referent wird im Januar vorgestellt"
+  },
+  "etapes": {
+    "surtitre": "Nächste Schritte",
+    "titre": [
+      "Der Weg zum Gipfel."
+    ],
+    "enCours": "Aktuell"
+  },
+  "lieu": {
+    "surtitre": "Der Ort",
+    "salle": "Veranstaltungsort wird in Kürze bekannt gegeben."
+  },
+  "preinscription": {
+    "surtitre": "Voranmeldung",
+    "titre": [
+      "Bleiben Sie informiert."
+    ],
+    "intro": "Hinterlassen Sie Ihre Kontaktdaten, um bei der Öffnung der Anmeldung, der Bekanntgabe des Pass-Preises und der Ausschreibungen informiert zu werden.",
+    "obligatoires": "Mit * markierte Felder sind Pflichtfelder.",
+    "choisir": "Bitte auswählen",
+    "nom": "Vor- und Nachname *",
+    "email": "E-Mail-Adresse *",
+    "whatsapp": "WhatsApp (optional)",
+    "whatsappAide": "Mit Ländervorwahl, zum Beispiel +225 07 00 00 00 00.",
+    "pays": "Land *",
+    "profil": "Sie sind *",
+    "profils": {
+      "ingenieur": "Ingenieur/in",
+      "industriel": "Industrieunternehmen oder KMU",
+      "startup": "Start-up",
+      "artisan": "Handwerker/in",
+      "etudiant": "Studierende/r",
+      "juriste": "Jurist/in",
+      "institution": "Institution",
+      "autre": "Sonstiges"
+    },
+    "interets": "Was Sie interessiert (optional)",
+    "interetsListe": {
+      "pass": "Der Fachbesucher-Pass (Tag 1, 2 und 4)",
+      "ateliers": "Die Workshops an Tag 2",
+      "jour3": "Der kostenlose Tag 3 (WAHHF-Zielgruppen)",
+      "clinique": "Die Innovationsklinik",
+      "pitch": "Der Pitch junger Innovatoren",
+      "b2b": "Die B2B-Termine"
+    },
+    "consentement": "Ich bin einverstanden, dass die WAHHF Foundation meine Angaben gemäß der <lien>Datenschutzerklärung</lien> verarbeitet, um mich über den Gipfel zu informieren. *",
+    "pot": "Dieses Feld bitte leer lassen",
+    "envoyerWhatsapp": "Voranmeldung per WhatsApp senden",
+    "envoyerEmail": "Per E-Mail senden",
+    "note": "Die Website versendet noch keine Formulare: WhatsApp oder Ihr E-Mail-Programm öffnet sich mit Ihrer fertig geschriebenen Voranmeldung, und Sie senden sie selbst ab.",
+    "pret": {
+      "whatsapp": "Ihre Voranmeldung ist in WhatsApp bereit.",
+      "email": "Ihre Voranmeldung ist in Ihrem E-Mail-Programm bereit.",
+      "envoyer": "Sie erreicht uns erst, wenn Sie sie abgeschickt haben.",
+      "rien": "Hat sich nichts geöffnet? <whatsapp>WhatsApp öffnen</whatsapp> oder <mail>an {{email}} schreiben</mail>."
+    },
+    "erreurs": {
+      "nom": "Geben Sie Ihren Vor- und Nachnamen ein.",
+      "pays": "Geben Sie Ihr Land ein, zum Beispiel Côte d’Ivoire.",
+      "profil": "Wählen Sie aus der Liste, was Sie am besten beschreibt.",
+      "consentement": "Setzen Sie das Häkchen, damit wir Sie informieren können."
+    },
+    "draft": {
+      "subject": "IROKO Innovation Summit 2027: Voranmeldung von {{nom}}",
+      "intro": "Ich möchte mich für den IROKO Innovation Summit 2027 vorab anmelden.",
+      "nom": "Name",
+      "email": "E-Mail",
+      "whatsapp": "WhatsApp",
+      "pays": "Land",
+      "profil": "Profil",
+      "interets": "Interessen",
+      "consent": "Ich bin einverstanden, dass die WAHHF Foundation meine Angaben verarbeitet, um mich über den Gipfel zu informieren (DSGVO)."
+    }
+  },
+  "faq": {
+    "surtitre": "Ihre Fragen",
+    "titre": [
+      "Klare",
+      "Antworten."
+    ],
+    "intro": "Was feststeht und was in Kürze bekannt gegeben wird.",
+    "action": "Schreiben Sie uns"
+  },
+  "autres": {
+    "surtitre": "Weitere Veranstaltungen",
+    "titre": [
+      "Die weiteren",
+      "Termine."
+    ],
+    "voir": "Zur Veranstaltung"
+  },
   "contenu": {
     "sousTitre": "Spitzeningenieurwesen & Geistiges Eigentum: schützen, was Afrika erfindet.",
     "message": "Entwickeln. Simulieren. Schützen.",

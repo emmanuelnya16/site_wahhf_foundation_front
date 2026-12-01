@@ -16,6 +16,7 @@ import { Faq, FinalCta, LatestNews, Parents } from './Families';
 import { PauseButton, useLoopControl } from './motion';
 import { AfterFirstDisplay, EventsFrise } from '../../effects/DeferredMotion';
 import { cn } from '../../lib/utils';
+import SummitSheet from './summit/SummitSheet';
 
 /**
  * Fiche d'un événement (/evenements/:slug), lot 7.9 : reproduction de la structure de la référence
@@ -85,5 +86,8 @@ export default function EventPage() {
       </NotFoundPage>
     );
   }
-  return <EventSheet key={event.slug} event={localizeEvent(event, i18n.language)} />;
+  const localise = localizeEvent(event, i18n.language);
+  // Lot 14 : une fiche au gabarit propre (IROKO Innovation Summit)
+  if (event.gabarit === 'summit') return <SummitSheet key={event.slug} event={localise} />;
+  return <EventSheet key={event.slug} event={localise} />;
 }

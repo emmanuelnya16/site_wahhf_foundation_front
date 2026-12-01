@@ -1,1 +1,157 @@
-{}
+{
+  "seoDescription": "IROKO Innovation Summit 2027 à Abidjan, en mars 2027 : 4 jours de conférences, d’ateliers de simulation, de clinique de l’innovation et de rendez-vous B2B, pour concevoir, simuler et protéger les inventions.",
+  "aConfirmer": "à confirmer",
+  "nouvelOnglet": "(nouvel onglet)",
+  "hero": {
+    "organise": "Organisé par le groupe IROKO",
+    "preinscrire": "Me pré-inscrire",
+    "programme": "Voir le programme",
+    "moisBientot": "{{mois}} · dates exactes annoncées prochainement",
+    "proposition": "Proposition : {{dates}}",
+    "aVenir": "À venir",
+    "fiche": {
+      "titre": "Fiche technique",
+      "format": "Format",
+      "date": "Date",
+      "lieu": "Lieu",
+      "organisateur": "Organisateur",
+      "participants": "Participants attendus"
+    }
+  },
+  "concept": {
+    "surtitre": "Le concept",
+    "titre": ["Concevoir, protéger,", "partager."],
+    "piece": {
+      "surtitre": "La pièce fil rouge",
+      "titre": "Une pièce, deux protections.",
+      "choix": "Ce que l’on protège",
+      "fonction": "Sa fonction → brevet",
+      "forme": "Sa forme → dessin et modèle",
+      "altFonction": "Une pièce mécanique, un dissipateur à ailettes : ses ailettes, qui la refroidissent, sont mises en évidence. C’est sa fonction, protégée par un brevet.",
+      "altForme": "Une pièce mécanique, un dissipateur à ailettes : son contour extérieur est mis en évidence. C’est sa forme, protégée par un dessin et modèle industriel.",
+      "legende": "Une même pièce peut cumuler deux protections. Ne divulguez jamais avant d’avoir déposé."
+    }
+  },
+  "pourquoi": {
+    "surtitre": "Pourquoi ce sommet",
+    "titre": ["Bien conçue,", "bien protégée."],
+    "valeur": "Ce que le sommet apporte à l’Afrique de l’Ouest"
+  },
+  "objectifs": {
+    "surtitre": "Les objectifs",
+    "titre": ["Trois objectifs", "guident le sommet."]
+  },
+  "programme": {
+    "surtitre": "Le programme",
+    "titre": ["Quatre jours,", "jour par jour."],
+    "onglets": "Les quatre jours du sommet",
+    "jour": "Jour {{n}}",
+    "horaires": "Horaires indicatifs, ajustés selon la disponibilité des intervenants.",
+    "gratuit": "Gratuit pour les publics WAHHF",
+    "parallele": "En parallèle",
+    "titreJour": "{{jour}} · {{titre}} : « {{devise}} »"
+  },
+  "acteurs": {
+    "surtitre": "Les acteurs",
+    "titre": ["Cinq acteurs,", "un même message."],
+    "intro": "Chaque acteur apporte une pièce indispensable : sans l’une d’elles, le message « concevoir, protéger, partager » perd sa cohérence.",
+    "contributions": "Contributions",
+    "interventions": "Au programme"
+  },
+  "partenaires": {
+    "surtitre": "Partenaires clés",
+    "titre": ["Les partenaires", "du sommet."],
+    "institutions": "Partenaires institutionnels"
+  },
+  "billetterie": {
+    "surtitre": "Billetterie",
+    "titre": ["Deux façons", "de participer."],
+    "pass": "Pass",
+    "gratuit": "Gratuit"
+  },
+  "intervenants": {
+    "surtitre": "Les intervenants",
+    "titre": ["Des experts IROKO,", "révélés en janvier."],
+    "carte": "Intervenant révélé en janvier"
+  },
+  "etapes": {
+    "surtitre": "Prochaines étapes",
+    "titre": ["D’ici au sommet."],
+    "enCours": "En ce moment"
+  },
+  "lieu": {
+    "surtitre": "Le lieu",
+    "salle": "Salle annoncée prochainement."
+  },
+  "preinscription": {
+    "surtitre": "Pré-inscription",
+    "titre": ["Restez informé."],
+    "intro": "Laissez vos coordonnées pour être prévenu de l’ouverture des inscriptions, du prix du pass et des appels à candidatures.",
+    "obligatoires": "Les champs suivis de * sont obligatoires.",
+    "choisir": "Choisir dans la liste",
+    "nom": "Nom et prénom *",
+    "email": "Adresse e-mail *",
+    "whatsapp": "WhatsApp (facultatif)",
+    "whatsappAide": "Avec l’indicatif, par exemple +225 07 00 00 00 00.",
+    "pays": "Pays *",
+    "profil": "Vous êtes *",
+    "profils": {
+      "ingenieur": "Ingénieur",
+      "industriel": "Industriel ou PME",
+      "startup": "Startup",
+      "artisan": "Artisan",
+      "etudiant": "Étudiant",
+      "juriste": "Juriste",
+      "institution": "Institution",
+      "autre": "Autre"
+    },
+    "interets": "Ce qui vous intéresse (facultatif)",
+    "interetsListe": {
+      "pass": "Le pass professionnel (Jours 1, 2 et 4)",
+      "ateliers": "Les ateliers du Jour 2",
+      "jour3": "Le Jour 3 gratuit (publics WAHHF)",
+      "clinique": "La Clinique de l’Innovation",
+      "pitch": "Le pitch des jeunes innovateurs",
+      "b2b": "Les rendez-vous B2B"
+    },
+    "consentement": "J’accepte que mes informations soient traitées par WAHHF Foundation pour me tenir informé du sommet, conformément à la <lien>politique de confidentialité</lien>. *",
+    "pot": "Laissez ce champ vide",
+    "envoyerWhatsapp": "Envoyer ma pré-inscription par WhatsApp",
+    "envoyerEmail": "Envoyer par e-mail",
+    "note": "Le site ne transmet pas encore les formulaires : WhatsApp ou votre messagerie s’ouvre avec votre pré-inscription déjà écrite, et c’est vous qui l’envoyez.",
+    "pret": {
+      "whatsapp": "Votre pré-inscription est prête dans WhatsApp.",
+      "email": "Votre pré-inscription est prête dans votre messagerie.",
+      "envoyer": "Elle ne nous parvient qu’une fois que vous l’avez envoyée.",
+      "rien": "Rien ne s’est ouvert ? <whatsapp>Ouvrir WhatsApp</whatsapp> ou <mail>écrire à {{email}}</mail>."
+    },
+    "erreurs": {
+      "nom": "Indiquez votre nom et votre prénom.",
+      "pays": "Indiquez votre pays, par exemple Côte d’Ivoire.",
+      "profil": "Choisissez ce qui vous décrit le mieux dans la liste.",
+      "consentement": "Cochez la case pour que nous puissions vous tenir informé."
+    },
+    "draft": {
+      "subject": "IROKO Innovation Summit 2027 : pré-inscription de {{nom}}",
+      "intro": "Je souhaite me pré-inscrire à l’IROKO Innovation Summit 2027.",
+      "nom": "Nom",
+      "email": "E-mail",
+      "whatsapp": "WhatsApp",
+      "pays": "Pays",
+      "profil": "Profil",
+      "interets": "Intérêts",
+      "consent": "J’accepte que mes informations soient traitées par WAHHF Foundation pour me tenir informé du sommet (RGPD)."
+    }
+  },
+  "faq": {
+    "surtitre": "Vos questions",
+    "titre": ["Des réponses", "claires."],
+    "intro": "Ce qui est arrêté, et ce qui sera annoncé prochainement.",
+    "action": "Nous écrire"
+  },
+  "autres": {
+    "surtitre": "Autres événements",
+    "titre": ["Les autres", "rendez-vous."],
+    "voir": "Voir l’événement"
+  }
+}
