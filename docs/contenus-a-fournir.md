@@ -550,3 +550,17 @@ La page /simulation présente le programme sans aucun chiffre, aucun délai, auc
 222. Accord de confidentialité : avez-vous un modèle d'accord à faire signer avant l'envoi des plans, et qui le signe pour la fondation ? Le formulaire propose de le demander.
 223. Envoi du formulaire : le site ne transmet aucun formulaire, la page Contact non plus. Acceptez-vous la solution proposée dans docs/page-simulation.md, « Envoi du formulaire » : un script PHP sur l'hébergement, avec un numéro de demande, les pièces jointes, un anti-robot et une limite d'envois ? Il faut PHP 8.1 ou plus et une boîte SMTP.
 224. Photo de la section « Les jeunes au cœur du programme » : c'est aujourd'hui A30 (participants de dos, journée du 25 avril 2026). Avez-vous une photo de jeunes au travail sur un calcul ou une maquette, avec l'accord des personnes qu'on y voit ?
+
+## IROKO Innovation Summit (lot 14, 1er décembre 2026)
+
+La fiche /evenements/iroko-innovation-summit-2027 reprend le document de cadrage (sections 0 à 4 et calendrier public), sans rien d'interne : ni budget, ni indicateurs chiffrés, ni sponsoring, ni feuille de route, ni institutions seulement sollicitées. Ce qui manque s'écrit « annoncé(e) prochainement », jamais un faux fait. Les réponses se reportent dans `src/data/events.ts` (voir docs/page-summit.md, « Confirmer un fait »).
+
+225. Dates exactes du sommet. Le document propose du mardi 16 au vendredi 19 mars 2027 : c'est affiché en développement seulement, avec le badge « à confirmer ». En ligne : « Mars 2027 · dates exactes annoncées prochainement ». Le compte à rebours s'affichera dès que les dates seront confirmées.
+226. Lieu : le nom de la salle (centre de conférences ou hôtel d'affaires, Plateau ou Cocody selon le document), son adresse et l'accord pour l'afficher. Une carte ne s'affichera qu'avec le lieu confirmé.
+227. Intervenants : leurs noms, fonctions, photos (avec leur accord) et la date de leur révélation (le calendrier dit janvier 2027). En attendant, la fiche montre quatre places « Intervenant révélé en janvier », avec une silhouette neutre, jamais un visage.
+228. Prix du pass professionnel (Jours 1, 2 et 4), en FCFA, et la façon de le payer. Le Jour 3 reste annoncé gratuit pour les publics WAHHF, sur candidature : à confirmer, ainsi que les publics concernés.
+229. Date d'ouverture des candidatures : appel WAHHF (artisans, startups, étudiants), Clinique de l'Innovation et pitch des jeunes innovateurs. Le calendrier public dit janvier 2027 ; les inscriptions aux ateliers et au B2B, février 2027.
+230. Institutions partenaires confirmées par écrit, avec l'accord d'afficher leur nom et leur logo. Aucune n'est nommée sur le site tant que ce n'est pas le cas.
+231. Identité visuelle du sommet : logo, couleurs, gabarits. La fiche utilise aujourd'hui les couleurs du site et une couverture dessinée pour lui (la pièce fil rouge) ; elle prendra l'identité du sommet dès qu'elle existera.
+232. Pré-inscriptions : à quelle adresse doivent-elles arriver, et qui y répond ? Le formulaire prépare aujourd'hui un message WhatsApp ou e-mail vers les coordonnées de la fondation (+49 1521 8956743, contact@wahhf-foundation.org) ; le site n'envoie aucun formulaire lui-même (voir la question 223).
+233. Noms exacts des partenaires clés tels qu'ils doivent s'écrire : « IROKO Engineering », « IROKO : expertise Propriété Intellectuelle (agréée OAPI) », « Experts IROKO, professeurs d'universités allemandes ». Logos de IROKO Engineering et de l'expertise PI, si vous voulez les afficher.

@@ -80,6 +80,9 @@ export default function Programme({ summit }: { summit: SummitContenu }) {
             hidden={i !== actif}
             className="sm-jour"
           >
+            {/* Seul le panneau ouvert a son contenu (les autres restent, vides, pour aria-controls) : DOM plus léger */}
+            {i === actif && (
+              <>
             <div className="sm-jour-tete">
               <h3 className="ev-h3 sm-jour-titre">
                 {t('summit.programme.titreJour', { jour: t('summit.programme.jour', { n: i + 1 }), titre: jour.titre, devise: jour.devise })}
@@ -117,6 +120,8 @@ export default function Programme({ summit }: { summit: SummitContenu }) {
                   <p>{jour.encadre.texte}</p>
                 </div>
               </aside>
+            )}
+              </>
             )}
           </div>
         ))}

@@ -1,8 +1,8 @@
 # Traductions allemandes à relire
 
-Généré par `npm run i18n:relire` (scripts/traductions-a-relire.mjs) le 2026-11-27. Ne pas modifier à la main : corriger les fichiers de langue, puis relancer.
+Généré par `npm run i18n:relire` (scripts/traductions-a-relire.mjs) le 2026-12-01. Ne pas modifier à la main : corriger les fichiers de langue, puis relancer.
 
-Chaque texte allemand du site, face à son français. **Un astérisque (\*) marque les 175 textes dont le traducteur n'était pas sûr** (sens du français ambigu, terme juridique, nom d'institution, ton) : à relire en priorité. 2134 textes allemands au total.
+Chaque texte allemand du site, face à son français. **Un astérisque (\*) marque les 202 textes dont le traducteur n'était pas sûr** (sens du français ambigu, terme juridique, nom d'institution, ton) : à relire en priorité. 2453 textes allemands au total.
 
 - Ton choisi : vouvoiement (« Sie »), simple et chaleureux, pas du mot à mot.
 - Ne sont pas traduits : les noms propres et officiels (WAHHF Foundation, IROKO, Albatros Hotel, Ausbildung, Studienkolleg…), les adresses, les liens.
@@ -1116,7 +1116,7 @@ Fichier : `src/locales/equipe/de.json` (21 textes, dont 6 à relire).
 
 ## events
 
-Fichier : `src/locales/events/de.json` (288 textes, dont 19 à relire).
+Fichier : `src/locales/events/de.json` (294 textes, dont 19 à relire).
 
 | | Clé | Français | Allemand |
 |---|---|---|---|
@@ -1215,6 +1215,12 @@ Fichier : `src/locales/events/de.json` (288 textes, dont 19 à relire).
 |  | `faits.moisBientot` | {{mois}} · dates exactes annoncées très bientôt | {{mois}} · genaue Termine folgen in Kürze |
 |  | `faits.moisOu` | En {{mois}} à {{ville}}, {{pays}} ; les dates exactes sont annoncées très bientôt. | Im {{mois}} in {{ville}}, {{pays}}; die genauen Termine werden in Kürze bekannt gegeben. |
 |  | `faits.moisSansVille` | En {{mois}}, au {{pays}} ; les dates exactes et la ville sont annoncées très bientôt. | Im {{mois}} in {{pays}}; die genauen Termine und die Stadt werden in Kürze bekannt gegeben. |
+|  | `contenu.iroko-innovation-summit-2027.titre` | IROKO Innovation Summit 2027 — Côte d’Ivoire | IROKO Innovation Summit 2027 — Côte d’Ivoire |
+|  | `contenu.iroko-innovation-summit-2027.accroche` | Ingénierie de pointe & Propriété Intellectuelle : protéger ce que l’Afrique invente. | Spitzeningenieurwesen & Geistiges Eigentum: schützen, was Afrika erfindet. |
+|  | `contenu.iroko-innovation-summit-2027.carte.etiquette` | Groupe IROKO | IROKO-Gruppe |
+|  | `contenu.iroko-innovation-summit-2027.carte.pastille` | 4 jours | 4 Tage |
+|  | `contenu.iroko-innovation-summit-2027.libelleInscription` | Me pré-inscrire | Vorab anmelden |
+|  | `contenu.iroko-innovation-summit-2027.summit.message` | Concevez-le. Simulez-le. Protégez-le. | Entwickeln. Simulieren. Schützen. |
 |  | `contenu.road-to-europe.bandeauLabel` | Les 10 pays de Road to Europe | Die 10 Länder von Road to Europe |
 |  | `contenu.road-to-europe.pastille.texte` | Après Yaoundé en avril 2026, cap sur Douala en mars 2027 | Nach Yaoundé im April 2026 geht es im März 2027 nach Douala |
 |  | `contenu.road-to-europe.titre` | Votre route vers<br>l’Europe<br>commence ici. | Ihr Weg nach<br>Europa<br>beginnt hier. |
@@ -2269,3 +2275,323 @@ Fichier : `src/locales/simulation/de.json` (251 textes, dont 9 à relire).
 |  | `contenu.faq.certifies.reponse` | _(français dans le fichier de données)_ | Nein. Sie sind Richtwerte und dienen der Ausbildung; sie ersetzen keine zertifizierte statische Berechnung. Lassen Sie sie für ein Bauwerk oder eine Anlage von einer zugelassenen Ingenieurin oder einem zugelassenen Ingenieur prüfen, oder wenden Sie sich an IROKO Engineer. |
 |  | `contenu.faq.refus.question` | _(français dans le fichier de données)_ | Was, wenn mein Projekt nicht ausgewählt wird? |
 |  | `contenu.faq.refus.reponse` | _(français dans le fichier de données)_ | Wir sagen es Ihnen, wenn möglich mit einem Hinweis: eine Quelle, eine Schulung oder IROKO Engineer für eine vollständige Studie. |
+
+## summit
+
+Fichier : `src/locales/summit/de.json` (313 textes, dont 27 à relire).
+
+| | Clé | Français | Allemand |
+|---|---|---|---|
+|  | `seoDescription` | IROKO Innovation Summit 2027 à Abidjan, en mars 2027 : 4 jours de conférences, d’ateliers de simulation, de clinique de l’innovation et de rendez-vous B2B, pour concevoir, simuler et protéger les inventions. | IROKO Innovation Summit 2027 in Abidjan, im März 2027: 4 Tage Konferenzen, Simulations-Workshops, Innovationsklinik und B2B-Termine, um Erfindungen zu entwickeln, zu simulieren und zu schützen. |
+|  | `aConfirmer` | à confirmer | zu bestätigen |
+|  | `nouvelOnglet` | (nouvel onglet) | (neuer Tab) |
+|  | `hero.organise` | Organisé par le groupe IROKO | Veranstaltet von der IROKO-Gruppe |
+| \* | `hero.preinscrire` | Me pré-inscrire | Vorab anmelden <br>_Note : « Me pré-inscrire » rendu par « Vorab anmelden »_ |
+|  | `hero.programme` | Voir le programme | Zum Programm |
+|  | `hero.moisBientot` | {{mois}} · dates exactes annoncées prochainement | {{mois}} · genaue Termine folgen in Kürze |
+|  | `hero.proposition` | Proposition : {{dates}} | Vorschlag: {{dates}} |
+|  | `hero.aVenir` | À venir | Demnächst |
+|  | `hero.fiche.titre` | Fiche technique | Eckdaten |
+|  | `hero.fiche.format` | Format | Format |
+|  | `hero.fiche.date` | Date | Datum |
+|  | `hero.fiche.lieu` | Lieu | Ort |
+|  | `hero.fiche.organisateur` | Organisateur | Veranstalter |
+|  | `hero.fiche.participants` | Participants attendus | Erwartete Teilnehmende |
+| \* | `concept.surtitre` | Le concept | Das Konzept <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `concept.titre[0]` | Concevoir, protéger, | Entwickeln, schützen, <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `concept.titre[1]` | partager. | teilen. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `concept.piece.surtitre` | La pièce fil rouge | Das Leitbauteil <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `concept.piece.titre` | Une pièce, deux protections. | Ein Bauteil, zwei Schutzrechte. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `concept.piece.choix` | Ce que l’on protège | Was geschützt wird <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `concept.piece.fonction` | Sa fonction → brevet | Seine Funktion → Patent <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `concept.piece.forme` | Sa forme → dessin et modèle | Seine Form → Muster & Modell <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `concept.piece.altFonction` | Une pièce mécanique, un dissipateur à ailettes : ses ailettes, qui la refroidissent, sont mises en évidence. C’est sa fonction, protégée par un brevet. | Ein mechanisches Bauteil, ein Kühlkörper mit Rippen: Seine Rippen, die ihn kühlen, sind hervorgehoben. Das ist seine Funktion, geschützt durch ein Patent. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `concept.piece.altForme` | Une pièce mécanique, un dissipateur à ailettes : son contour extérieur est mis en évidence. C’est sa forme, protégée par un dessin et modèle industriel. | Ein mechanisches Bauteil, ein Kühlkörper mit Rippen: Seine äußere Kontur ist hervorgehoben. Das ist seine Form, geschützt durch ein gewerbliches Muster oder Modell. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `concept.piece.legende` | Une même pièce peut cumuler deux protections. Ne divulguez jamais avant d’avoir déposé. | Ein und dasselbe Bauteil kann zwei Schutzrechte kombinieren. Niemals vor der Anmeldung offenlegen. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+|  | `pourquoi.surtitre` | Pourquoi ce sommet | Warum dieser Gipfel |
+|  | `pourquoi.titre[0]` | Bien conçue, | Gut konstruiert, |
+|  | `pourquoi.titre[1]` | bien protégée. | gut geschützt. |
+|  | `pourquoi.valeur` | Ce que le sommet apporte à l’Afrique de l’Ouest | Was der Gipfel Westafrika bringt |
+|  | `objectifs.surtitre` | Les objectifs | Die Ziele |
+|  | `objectifs.titre[0]` | Trois objectifs | Drei Ziele |
+|  | `objectifs.titre[1]` | guident le sommet. | leiten den Gipfel. |
+|  | `programme.surtitre` | Le programme | Das Programm |
+|  | `programme.titre[0]` | Quatre jours, | Vier Tage, |
+|  | `programme.titre[1]` | jour par jour. | Tag für Tag. |
+|  | `programme.onglets` | Les quatre jours du sommet | Die vier Tage des Gipfels |
+|  | `programme.jour` | Jour {{n}} | Tag {{n}} |
+|  | `programme.horaires` | Horaires indicatifs, ajustés selon la disponibilité des intervenants. | Die Uhrzeiten sind Richtwerte und werden an die Verfügbarkeit der Referenten angepasst. |
+|  | `programme.gratuit` | Gratuit pour les publics WAHHF | Kostenlos für WAHHF-Zielgruppen |
+|  | `programme.parallele` | En parallèle | Parallel |
+|  | `programme.titreJour` | {{jour}} · {{titre}} : « {{devise}} » | {{jour}} · {{titre}}: „{{devise}}“ |
+|  | `acteurs.surtitre` | Les acteurs | Die Akteure |
+|  | `acteurs.titre[0]` | Cinq acteurs, | Fünf Akteure, |
+|  | `acteurs.titre[1]` | un même message. | eine Botschaft. |
+|  | `acteurs.intro` | Chaque acteur apporte une pièce indispensable : sans l’une d’elles, le message « concevoir, protéger, partager » perd sa cohérence. | Jeder Akteur liefert ein unverzichtbares Puzzleteil: Fehlt eines davon, verliert die Botschaft „entwickeln, schützen, teilen“ ihre Stimmigkeit. |
+|  | `acteurs.contributions` | Contributions | Beiträge |
+|  | `acteurs.interventions` | Au programme | Im Programm |
+|  | `partenaires.surtitre` | Partenaires clés | Wichtigste Partner |
+|  | `partenaires.titre[0]` | Les partenaires | Die Partner |
+|  | `partenaires.titre[1]` | du sommet. | des Gipfels. |
+|  | `partenaires.institutions` | Partenaires institutionnels | Institutionelle Partner |
+|  | `billetterie.surtitre` | Billetterie | Tickets |
+|  | `billetterie.titre[0]` | Deux façons | Zwei Wege |
+|  | `billetterie.titre[1]` | de participer. | zur Teilnahme. |
+|  | `billetterie.pass` | Pass | Pass |
+|  | `billetterie.gratuit` | Gratuit | Kostenlos |
+|  | `intervenants.surtitre` | Les intervenants | Die Referenten |
+|  | `intervenants.titre[0]` | Des experts IROKO, | IROKO-Experten, |
+|  | `intervenants.titre[1]` | révélés en janvier. | vorgestellt im Januar. |
+| \* | `intervenants.carte` | Intervenant révélé en janvier | Referent wird im Januar vorgestellt <br>_Note : « Intervenant révélé en janvier » rendu par « Referent wird im Januar vorgestellt »_ |
+|  | `etapes.surtitre` | Prochaines étapes | Nächste Schritte |
+|  | `etapes.titre[0]` | D’ici au sommet. | Der Weg zum Gipfel. |
+|  | `etapes.enCours` | En ce moment | Aktuell |
+|  | `lieu.surtitre` | Le lieu | Der Ort |
+|  | `lieu.salle` | Salle annoncée prochainement. | Veranstaltungsort wird in Kürze bekannt gegeben. |
+|  | `preinscription.surtitre` | Pré-inscription | Voranmeldung |
+|  | `preinscription.titre[0]` | Restez informé. | Bleiben Sie informiert. |
+|  | `preinscription.intro` | Laissez vos coordonnées pour être prévenu de l’ouverture des inscriptions, du prix du pass et des appels à candidatures. | Hinterlassen Sie Ihre Kontaktdaten, um bei der Öffnung der Anmeldung, der Bekanntgabe des Pass-Preises und der Ausschreibungen informiert zu werden. |
+|  | `preinscription.obligatoires` | Les champs suivis de * sont obligatoires. | Mit * markierte Felder sind Pflichtfelder. |
+|  | `preinscription.choisir` | Choisir dans la liste | Bitte auswählen |
+|  | `preinscription.nom` | Nom et prénom * | Vor- und Nachname * |
+|  | `preinscription.email` | Adresse e-mail * | E-Mail-Adresse * |
+|  | `preinscription.whatsapp` | WhatsApp (facultatif) | WhatsApp (optional) |
+|  | `preinscription.whatsappAide` | Avec l’indicatif, par exemple +225 07 00 00 00 00. | Mit Ländervorwahl, zum Beispiel +225 07 00 00 00 00. |
+|  | `preinscription.pays` | Pays * | Land * |
+|  | `preinscription.profil` | Vous êtes * | Sie sind * |
+| \* | `preinscription.profils.ingenieur` | Ingénieur | Ingenieur/in <br>_Note : profils rendus avec la double forme (Ingenieur/in, Handwerker/in…) ; à valider_ |
+| \* | `preinscription.profils.industriel` | Industriel ou PME | Industrieunternehmen oder KMU <br>_Note : profils rendus avec la double forme (Ingenieur/in, Handwerker/in…) ; à valider_ |
+| \* | `preinscription.profils.startup` | Startup | Start-up <br>_Note : profils rendus avec la double forme (Ingenieur/in, Handwerker/in…) ; à valider_ |
+| \* | `preinscription.profils.artisan` | Artisan | Handwerker/in <br>_Note : profils rendus avec la double forme (Ingenieur/in, Handwerker/in…) ; à valider_ |
+| \* | `preinscription.profils.etudiant` | Étudiant | Studierende/r <br>_Note : profils rendus avec la double forme (Ingenieur/in, Handwerker/in…) ; à valider_ |
+| \* | `preinscription.profils.juriste` | Juriste | Jurist/in <br>_Note : profils rendus avec la double forme (Ingenieur/in, Handwerker/in…) ; à valider_ |
+| \* | `preinscription.profils.institution` | Institution | Institution <br>_Note : profils rendus avec la double forme (Ingenieur/in, Handwerker/in…) ; à valider_ |
+| \* | `preinscription.profils.autre` | Autre | Sonstiges <br>_Note : profils rendus avec la double forme (Ingenieur/in, Handwerker/in…) ; à valider_ |
+|  | `preinscription.interets` | Ce qui vous intéresse (facultatif) | Was Sie interessiert (optional) |
+|  | `preinscription.interetsListe.pass` | Le pass professionnel (Jours 1, 2 et 4) | Der Fachbesucher-Pass (Tag 1, 2 und 4) |
+|  | `preinscription.interetsListe.ateliers` | Les ateliers du Jour 2 | Die Workshops an Tag 2 |
+|  | `preinscription.interetsListe.jour3` | Le Jour 3 gratuit (publics WAHHF) | Der kostenlose Tag 3 (WAHHF-Zielgruppen) |
+|  | `preinscription.interetsListe.clinique` | La Clinique de l’Innovation | Die Innovationsklinik |
+|  | `preinscription.interetsListe.pitch` | Le pitch des jeunes innovateurs | Der Pitch junger Innovatoren |
+|  | `preinscription.interetsListe.b2b` | Les rendez-vous B2B | Die B2B-Termine |
+|  | `preinscription.consentement` | J’accepte que mes informations soient traitées par WAHHF Foundation pour me tenir informé du sommet, conformément à la &lt;lien>politique de confidentialité&lt;/lien>. * | Ich bin einverstanden, dass die WAHHF Foundation meine Angaben gemäß der &lt;lien>Datenschutzerklärung&lt;/lien> verarbeitet, um mich über den Gipfel zu informieren. * |
+|  | `preinscription.pot` | Laissez ce champ vide | Dieses Feld bitte leer lassen |
+|  | `preinscription.envoyerWhatsapp` | Envoyer ma pré-inscription par WhatsApp | Voranmeldung per WhatsApp senden |
+|  | `preinscription.envoyerEmail` | Envoyer par e-mail | Per E-Mail senden |
+|  | `preinscription.note` | Le site ne transmet pas encore les formulaires : WhatsApp ou votre messagerie s’ouvre avec votre pré-inscription déjà écrite, et c’est vous qui l’envoyez. | Die Website versendet noch keine Formulare: WhatsApp oder Ihr E-Mail-Programm öffnet sich mit Ihrer fertig geschriebenen Voranmeldung, und Sie senden sie selbst ab. |
+|  | `preinscription.pret.whatsapp` | Votre pré-inscription est prête dans WhatsApp. | Ihre Voranmeldung ist in WhatsApp bereit. |
+|  | `preinscription.pret.email` | Votre pré-inscription est prête dans votre messagerie. | Ihre Voranmeldung ist in Ihrem E-Mail-Programm bereit. |
+|  | `preinscription.pret.envoyer` | Elle ne nous parvient qu’une fois que vous l’avez envoyée. | Sie erreicht uns erst, wenn Sie sie abgeschickt haben. |
+|  | `preinscription.pret.rien` | Rien ne s’est ouvert ? &lt;whatsapp>Ouvrir WhatsApp&lt;/whatsapp> ou &lt;mail>écrire à {{email}}&lt;/mail>. | Hat sich nichts geöffnet? &lt;whatsapp>WhatsApp öffnen&lt;/whatsapp> oder &lt;mail>an {{email}} schreiben&lt;/mail>. |
+|  | `preinscription.erreurs.nom` | Indiquez votre nom et votre prénom. | Geben Sie Ihren Vor- und Nachnamen ein. |
+|  | `preinscription.erreurs.pays` | Indiquez votre pays, par exemple Côte d’Ivoire. | Geben Sie Ihr Land ein, zum Beispiel Côte d’Ivoire. |
+|  | `preinscription.erreurs.profil` | Choisissez ce qui vous décrit le mieux dans la liste. | Wählen Sie aus der Liste, was Sie am besten beschreibt. |
+|  | `preinscription.erreurs.consentement` | Cochez la case pour que nous puissions vous tenir informé. | Setzen Sie das Häkchen, damit wir Sie informieren können. |
+|  | `preinscription.draft.subject` | IROKO Innovation Summit 2027 : pré-inscription de {{nom}} | IROKO Innovation Summit 2027: Voranmeldung von {{nom}} |
+|  | `preinscription.draft.intro` | Je souhaite me pré-inscrire à l’IROKO Innovation Summit 2027. | Ich möchte mich für den IROKO Innovation Summit 2027 vorab anmelden. |
+|  | `preinscription.draft.nom` | Nom | Name |
+|  | `preinscription.draft.email` | E-mail | E-Mail |
+|  | `preinscription.draft.whatsapp` | WhatsApp | WhatsApp |
+|  | `preinscription.draft.pays` | Pays | Land |
+|  | `preinscription.draft.profil` | Profil | Profil |
+|  | `preinscription.draft.interets` | Intérêts | Interessen |
+|  | `preinscription.draft.consent` | J’accepte que mes informations soient traitées par WAHHF Foundation pour me tenir informé du sommet (RGPD). | Ich bin einverstanden, dass die WAHHF Foundation meine Angaben verarbeitet, um mich über den Gipfel zu informieren (DSGVO). |
+|  | `faq.surtitre` | Vos questions | Ihre Fragen |
+|  | `faq.titre[0]` | Des réponses | Klare |
+|  | `faq.titre[1]` | claires. | Antworten. |
+|  | `faq.intro` | Ce qui est arrêté, et ce qui sera annoncé prochainement. | Was feststeht und was in Kürze bekannt gegeben wird. |
+|  | `faq.action` | Nous écrire | Schreiben Sie uns |
+|  | `autres.surtitre` | Autres événements | Weitere Veranstaltungen |
+|  | `autres.titre[0]` | Les autres | Die weiteren |
+|  | `autres.titre[1]` | rendez-vous. | Termine. |
+|  | `autres.voir` | Voir l’événement | Zur Veranstaltung |
+|  | `contenu.sousTitre` | _(français dans le fichier de données)_ | Spitzeningenieurwesen & Geistiges Eigentum: schützen, was Afrika erfindet. |
+|  | `contenu.message` | _(français dans le fichier de données)_ | Entwickeln. Simulieren. Schützen. |
+|  | `contenu.datesProposees.texte` | _(français dans le fichier de données)_ | Dienstag, 16. bis Freitag, 19. März 2027 |
+|  | `contenu.fiche.format` | _(français dans le fichier de données)_ | Internationaler Gipfel, 4 Tage (Konferenzen, Workshops, Klinik, B2B) |
+|  | `contenu.fiche.lieu` | _(français dans le fichier de données)_ | Abidjan, Côte d’Ivoire |
+|  | `contenu.fiche.salle` | _(français dans le fichier de données)_ | Veranstaltungsort wird in Kürze bekannt gegeben |
+|  | `contenu.fiche.organisateur` | _(français dans le fichier de données)_ | IROKO-Gruppe: Alle Referenten sind IROKO-Experten, jeweils in ihrem Fachgebiet (Ingenieurwesen, OAPI-zugelassenes geistiges Eigentum, Hochschulforschung in Deutschland) |
+|  | `contenu.fiche.participants` | _(français dans le fichier de données)_ | 300 bis 400: Ingenieure, Industrieunternehmen, Start-ups, Handwerker, Studierende, Juristen, Institutionen |
+|  | `contenu.synthese` | _(français dans le fichier de données)_ | Der IROKO Innovation Summit 2027 verbindet digitales Ingenieurwesen mit dem rechtlichen Schutz von Innovationen. Vier Tage lang zeigt er in Abidjan, dass eine Erfindung nur dann dauerhaften Wert hat, wenn sie zugleich gut konstruiert und gut geschützt ist. |
+| \* | `contenu.concept[0].titre` | WAHHF on Wheel | Entwickeln <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `contenu.concept[0].texte` | Notre clinique mobile parcourt les zones les plus reculées du Cameroun pour offrir des soins primaires gratuits : consultations, vaccinations, dépistages et sensibilisation à l’hygiène. | IROKO Engineering zeigt live, wie numerische Simulation (FEA, CFD, Aerodynamik, Elektromagnetik, CAD) die Entwicklung zuverlässiger Produkte beschleunigt und Kosten senkt. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `contenu.concept[1].titre` | L’Académie de langues | Schützen <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `contenu.concept[1].texte` | Un programme gratuit d’apprentissage de l’allemand, de l’anglais et de l’italien, du niveau A1 au niveau C1, avec des guides d’orientation vérifiés vers 10 pays européens. | Die OAPI-zugelassene IP-Expertin von IROKO zeigt, wie diese Schöpfungen zu rechtlichen Vermögenswerten werden: Die Funktion eines mechanischen Bauteils wird durch ein Patent geschützt, seine Form durch ein gewerbliches Muster oder Modell. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `contenu.concept[2].titre` | Prochaine journée de la fondation (TODO) | Teilen <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `contenu.concept[2].texte` | _(français dans le fichier de données)_ | Die WAHHF Foundation öffnet jungen Menschen, Handwerkern und Start-ups den kostenlosen Zugang; IROKO-Experten, die an deutschen Universitäten lehren, bringen Technologietransfer ein. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+|  | `contenu.constat` | _(français dans le fichier de données)_ | In Westafrika gibt es technische Innovation, doch sie wird selten simuliert, validiert und geschützt. Erfinder verlieren ihre Schöpfungen, weil sie sie nicht anmelden; Unternehmen haben keinen Zugang zu den Ingenieurwerkzeugen, die ihre europäischen Wettbewerber nutzen. Der Gipfel bringt beide Schritte zusammen: von der Idee zum digitalen Prototyp, vom Prototyp zum OAPI-Schutzrecht, gültig in allen 17 Mitgliedstaaten. |
+|  | `contenu.valeurAjoutee[0]` | Portugal | Lokale Erfindungen, die technisch validiert und rechtlich geschützt sind – und damit finanzierbar und exportfähig. |
+|  | `contenu.valeurAjoutee[1]` | Poland | Eine direkte Brücke zwischen deutschen Universitäten und dem ivorischen Ökosystem: Hochschulen, Industrie, Start-ups. |
+|  | `contenu.valeurAjoutee[2]` | Denmark | Kostenlose Weiterbildung für Zielgruppen, die davon üblicherweise ausgeschlossen sind. |
+|  | `contenu.objectifs[0].titre` | WAHHF on Wheel | Geschäftliche Wirkung |
+|  | `contenu.objectifs[0].sousTitre` | _(français dans le fichier de données)_ | Ingenieurwesen und Schutz verbinden |
+|  | `contenu.objectifs[0].points[0]` | Portugal | Das integrierte Angebot „Ingenieurwesen + Schutz“ bei ivorischen Industrieunternehmen und KMU vorstellen. |
+|  | `contenu.objectifs[0].points[1]` | Poland | Den Weg für Simulationsaufträge und OAPI-Anmeldungen ebnen. |
+|  | `contenu.objectifs[0].points[2]` | Denmark | Partnerschaftsvereinbarungen mit Hochschulen und Institutionen unterzeichnen. |
+|  | `contenu.objectifs[1].titre` | L’Académie de langues | Kompetenztransfer |
+|  | `contenu.objectifs[1].sousTitre` | _(français dans le fichier de données)_ | Ausbilden, nicht nur zeigen |
+|  | `contenu.objectifs[1].points[0]` | Portugal | Ingenieure und Studierende in betreuten Workshops mit Simulationswerkzeugen (FEA, CFD, CAD) üben lassen. |
+|  | `contenu.objectifs[1].points[1]` | Poland | Handwerker, Start-ups und Forschende für IP-Grundregeln sensibilisieren: Vertraulichkeit, Neuheit, Anmeldung vor Offenlegung. |
+|  | `contenu.objectifs[1].points[2]` | Denmark | Teilnahmezertifikate ausstellen, die von IROKO und der WAHHF Foundation gemeinsam unterzeichnet sind. |
+|  | `contenu.objectifs[2].titre` | Prochaine journée de la fondation (TODO) | Internationale Vernetzung |
+|  | `contenu.objectifs[2].sousTitre` | _(français dans le fichier de données)_ | Deutschland und die Côte d’Ivoire verbinden |
+|  | `contenu.objectifs[2].points[0]` | Portugal | Dauerhafte Verbindungen zwischen deutschen Professoren, Ingenieurhochschulen und ivorischen Industrieunternehmen schaffen. |
+|  | `contenu.objectifs[2].points[1]` | Poland | Gemeinsame Forschungsprojekte, Praktika und Austauschprogramme identifizieren. |
+|  | `contenu.objectifs[2].points[2]` | Denmark | Gezielte B2B-Termine zwischen Projektträgern, Investoren und technischen Partnern organisieren. |
+|  | `contenu.progression` | _(français dans le fichier de données)_ | Verstehen (Tag 1), üben (Tag 2), weitergeben (Tag 3), umsetzen (Tag 4). |
+|  | `contenu.programme[0].titre` | WAHHF on Wheel | Eröffnung |
+|  | `contenu.programme[0].devise` | _(français dans le fichier de données)_ | Von der Idee zum Patent |
+|  | `contenu.programme[0].theme` | _(français dans le fichier de données)_ | Innovation existiert rechtlich erst, wenn sie geschützt ist. |
+|  | `contenu.programme[0].sequences[0].titre` | WAHHF on Wheel | Empfang & Akkreditierung |
+|  | `contenu.programme[0].sequences[0].contenu` | _(français dans le fichier de données)_ | Ausgabe der Badges und Teilnehmer-Kits, Begrüßungskaffee. |
+|  | `contenu.programme[0].sequences[1].titre` | L’Académie de langues | Eröffnungszeremonie |
+|  | `contenu.programme[0].sequences[1].contenu` | _(français dans le fichier de données)_ | Grußworte der Mitveranstalter und der geladenen Ehrengäste, offizielle Bekanntgabe der Allianz IROKO / IP. |
+|  | `contenu.programme[0].sequences[2].titre` | Prochaine journée de la fondation (TODO) | Keynote 1: „Von der Idee zum Patent“ |
+|  | `contenu.programme[0].sequences[2].contenu` | _(français dans le fichier de données)_ | Der Weg einer Erfindung: Entwicklung, digitale Validierung, OAPI-Anmeldung, Verwertung. |
+|  | `contenu.programme[0].sequences[3].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Pause & Networking |
+|  | `contenu.programme[0].sequences[3].contenu` | _(français dans le fichier de données)_ | Besuch des Demonstrationsbereichs von IROKO Engineering. |
+|  | `contenu.programme[0].sequences[4].titre` | _(français dans le fichier de données)_ | Keynote 2: „Digitales Ingenieurwesen im Dienst der afrikanischen Industrie“ |
+|  | `contenu.programme[0].sequences[4].contenu` | _(français dans le fichier de données)_ | Vortrag eines IROKO-Experten, Professor an einer deutschen Universität. |
+|  | `contenu.programme[0].sequences[5].titre` | _(français dans le fichier de données)_ | Mittagessen |
+|  | `contenu.programme[0].sequences[5].contenu` | _(français dans le fichier de données)_ | Networking-Mittagessen. |
+|  | `contenu.programme[0].sequences[6].titre` | _(français dans le fichier de données)_ | Podium: Patente vs. gewerbliche Muster & Modelle |
+|  | `contenu.programme[0].sequences[6].contenu` | _(français dans le fichier de données)_ | IP-Expertin, IROKO-Ingenieur, Vertreter einer Institution und ivorischer Industrieller. |
+|  | `contenu.programme[0].sequences[7].titre` | _(français dans le fichier de données)_ | Live-Fallstudie |
+|  | `contenu.programme[0].sequences[7].contenu` | _(français dans le fichier de données)_ | Analyse eines realen mechanischen Bauteils: Was fällt unter das Patent, was unter Muster & Modell? |
+|  | `contenu.programme[0].sequences[8].titre` | _(français dans le fichier de données)_ | Fragen & Antworten, Tagesabschluss |
+|  | `contenu.programme[0].sequences[8].contenu` | _(français dans le fichier de données)_ | Zusammenfassung durch den Moderator. |
+|  | `contenu.programme[0].sequences[9].titre` | _(français dans le fichier de données)_ | Abendessen (auf Einladung) |
+|  | `contenu.programme[0].sequences[9].contenu` | _(français dans le fichier de données)_ | Referenten, Partner und Ehrengäste. |
+|  | `contenu.programme[0].encadre.titre` | _(français dans le fichier de données)_ | Schwerpunkt des Podiums |
+|  | `contenu.programme[0].encadre.texte` | _(français dans le fichier de données)_ | Ein und dasselbe Bauteil kann zwei Schutzrechte kombinieren. Seine technische Funktion (zum Beispiel ein Rippenprofil, das die Kühlung verbessert) fällt unter das Patent. Sein Erscheinungsbild (Linien, Konturen, äußere Form) fällt unter das gewerbliche Muster oder Modell. Kernbotschaft: niemals vor der Anmeldung offenlegen. |
+|  | `contenu.programme[1].titre` | L’Académie de langues | Schwerpunkt Ingenieurwesen |
+|  | `contenu.programme[1].devise` | _(français dans le fichier de données)_ | Simulieren, um zu innovieren |
+|  | `contenu.programme[1].theme` | _(français dans le fichier de données)_ | Numerische Simulation sehen, anfassen und anwenden. |
+|  | `contenu.programme[1].sequences[0].titre` | WAHHF on Wheel | Empfang |
+|  | `contenu.programme[1].sequences[0].contenu` | _(français dans le fichier de données)_ | Start des Technik-Tages. |
+|  | `contenu.programme[1].sequences[1].titre` | L’Académie de langues | Workshop A: FEA (Finite-Elemente-Analyse) |
+|  | `contenu.programme[1].sequences[1].contenu` | _(français dans le fichier de données)_ | Spannungen, Verformungen und Ermüdung eines mechanischen Bauteils; Materialoptimierung. |
+|  | `contenu.programme[1].sequences[2].titre` | Prochaine journée de la fondation (TODO) | Workshop B: CAD |
+|  | `contenu.programme[1].sequences[2].contenu` | _(français dans le fichier de données)_ | Von der Skizze zum parametrischen 3D-Modell, bereit für Simulation und Anmeldung. |
+|  | `contenu.programme[1].sequences[3].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Pause |
+|  | `contenu.programme[1].sequences[3].contenu` | _(français dans le fichier de données)_ | Demonstrationsbereich. |
+|  | `contenu.programme[1].sequences[4].titre` | _(français dans le fichier de données)_ | Workshop C: CFD & Aerodynamik |
+|  | `contenu.programme[1].sequences[4].contenu` | _(français dans le fichier de données)_ | Strömungen, Druckverluste, Aerodynamik eines Profils oder Fahrzeugs. |
+|  | `contenu.programme[1].sequences[5].titre` | _(français dans le fichier de données)_ | Workshop D: Elektromagnetik |
+|  | `contenu.programme[1].sequences[5].contenu` | _(français dans le fichier de données)_ | Simulation von Motoren und Antennen, elektromagnetische Verträglichkeit. |
+|  | `contenu.programme[1].sequences[6].titre` | _(français dans le fichier de données)_ | Mittagessen |
+|  | `contenu.programme[1].sequences[6].contenu` | _(français dans le fichier de données)_ | Networking-Mittagessen. |
+|  | `contenu.programme[1].sequences[7].titre` | _(français dans le fichier de données)_ | Demonstrationen der deutschen Professoren |
+|  | `contenu.programme[1].sequences[7].contenu` | _(français dans le fichier de données)_ | Angewandte Forschungsarbeiten, europäische Industriefälle, Labormethoden und -werkzeuge. |
+|  | `contenu.programme[1].sequences[8].titre` | _(français dans le fichier de données)_ | Runder Tisch Technik & IP |
+|  | `contenu.programme[1].sequences[8].contenu` | _(français dans le fichier de données)_ | „Simulieren heißt bereits beweisen“: Wie Simulation eine Patentanmeldung stärkt. |
+|  | `contenu.programme[1].sequences[9].titre` | _(français dans le fichier de données)_ | Tageszusammenfassung |
+|  | `contenu.programme[1].sequences[9].contenu` | _(français dans le fichier de données)_ | Bekanntgabe der für die Klinik an Tag 3 ausgewählten Projekte. |
+|  | `contenu.programme[1].encadre.titre` | _(français dans le fichier de données)_ | Workshop-Format |
+|  | `contenu.programme[1].encadre.texte` | _(français dans le fichier de données)_ | Gruppen von 20 bis 30 Teilnehmenden, mit vorheriger Anmeldung, an Arbeitsplätzen oder mit projizierter Demonstration. In jedem Zeitfenster laufen zwei Workshops parallel. |
+|  | `contenu.programme[2].titre` | Prochaine journée de la fondation (TODO) | Soziale Wirkung & Schulungen |
+|  | `contenu.programme[2].devise` | _(français dans le fichier de données)_ | Innovation für alle |
+|  | `contenu.programme[2].theme` | _(français dans le fichier de données)_ | Die Werkzeuge und Rechte der Innovation denen öffnen, die bisher keinen Zugang haben. |
+|  | `contenu.programme[2].sequences[0].titre` | WAHHF on Wheel | Empfang |
+|  | `contenu.programme[2].sequences[0].contenu` | _(français dans le fichier de données)_ | Vorstellung des Solidaritätsprogramms durch die WAHHF Foundation. |
+|  | `contenu.programme[2].sequences[1].titre` | L’Académie de langues | Innovationsklinik |
+|  | `contenu.programme[2].sequences[1].contenu` | _(français dans le fichier de données)_ | Einzelberatungen von 20 Minuten: Ein Projektträger trifft einen IROKO-Ingenieur und einen IP-Berater. |
+|  | `contenu.programme[2].sequences[2].titre` | Prochaine journée de la fondation (TODO) | Kostenlose WAHHF-Schulungen |
+|  | `contenu.programme[2].sequences[2].contenu` | _(français dans le fichier de données)_ | Module für Handwerker und Start-ups: eigene Schöpfungen schützen, Einführung in CAD, vom Know-how zum Produkt. |
+|  | `contenu.programme[2].sequences[3].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Mittagessen |
+|  | `contenu.programme[2].sequences[3].contenu` | _(français dans le fichier de données)_ | Solidarisches Mittagessen. |
+|  | `contenu.programme[2].sequences[4].titre` | _(français dans le fichier de données)_ | B2B-Speed-Networking |
+|  | `contenu.programme[2].sequences[4].contenu` | _(français dans le fichier de données)_ | Vorab geplante 10-Minuten-Termine: Start-ups, Industrie, Investoren, Universitäten. |
+|  | `contenu.programme[2].sequences[5].titre` | _(français dans le fichier de données)_ | Pitch junger Innovatoren |
+|  | `contenu.programme[2].sequences[5].contenu` | _(français dans le fichier de données)_ | 8 bis 10 ausgewählte Projekte präsentieren vor einer deutsch-ivorischen Jury. |
+|  | `contenu.programme[2].sequences[6].titre` | _(français dans le fichier de données)_ | Erfahrungsberichte |
+|  | `contenu.programme[2].sequences[6].contenu` | _(français dans le fichier de données)_ | Handwerker und Unternehmer, die ihre Schöpfungen geschützt haben. |
+|  | `contenu.programme[2].encadre.titre` | _(français dans le fichier de données)_ | Innovationsklinik |
+|  | `contenu.programme[2].encadre.texte` | _(français dans le fichier de données)_ | Jeder Projektträger erhält eine einseitige schriftliche Diagnose: technische Machbarkeit, empfohlener Schutz (Patent, Muster & Modell, Marke) und nächste Schritte. |
+|  | `contenu.programme[3].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Ergebnisse & Abschluss |
+|  | `contenu.programme[3].devise` | _(français dans le fichier de données)_ | Perspektivwechsel |
+|  | `contenu.programme[3].theme` | _(français dans le fichier de données)_ | Vier Tage Austausch in konkrete Verpflichtungen verwandeln. |
+|  | `contenu.programme[3].sequences[0].titre` | WAHHF on Wheel | Präsentation der Ergebnisse |
+|  | `contenu.programme[3].sequences[0].contenu` | _(français dans le fichier de données)_ | Zusammenfassung der Workshops, der Klinik und des B2B durch die Berichterstatter. |
+|  | `contenu.programme[3].sequences[1].titre` | L’Académie de langues | Bekanntgabe der Preisträger |
+|  | `contenu.programme[3].sequences[1].contenu` | _(français dans le fichier de données)_ | Ergebnisse des Pitches: angebotene Begleitung (Simulation und Schutzrechtsanmeldung). |
+|  | `contenu.programme[3].sequences[2].titre` | Prochaine journée de la fondation (TODO) | Abschlusspodium: Perspektivwechsel Deutschland / Côte d’Ivoire |
+|  | `contenu.programme[3].sequences[2].contenu` | _(français dans le fichier de données)_ | Deutsche Professoren, ivorische Experten und Institutionen: Hochschulkooperation, Industrie, Schutzrechte. |
+|  | `contenu.programme[3].sequences[3].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Mittagessen |
+|  | `contenu.programme[3].sequences[3].contenu` | _(français dans le fichier de données)_ | Abschluss-Mittagessen. |
+|  | `contenu.programme[3].sequences[4].titre` | _(français dans le fichier de données)_ | Unterzeichnung der Vereinbarungen |
+|  | `contenu.programme[3].sequences[4].contenu` | _(français dans le fichier de données)_ | Partnerschaftsvereinbarungen mit Hochschulen, Institutionen und Unternehmen. |
+|  | `contenu.programme[3].sequences[5].titre` | _(français dans le fichier de données)_ | Zertifikatsverleihung |
+|  | `contenu.programme[3].sequences[5].contenu` | _(français dans le fichier de données)_ | Von IROKO / WAHHF Foundation gemeinsam unterzeichnete Zertifikate. |
+|  | `contenu.programme[3].sequences[6].titre` | _(français dans le fichier de données)_ | Abschlussrede |
+|  | `contenu.programme[3].sequences[6].contenu` | _(français dans le fichier de données)_ | Der Fahrplan der Allianz und der Termin der nächsten Ausgabe. |
+|  | `contenu.programme[3].sequences[7].titre` | _(français dans le fichier de données)_ | Abschlussempfang |
+|  | `contenu.programme[3].sequences[7].contenu` | _(français dans le fichier de données)_ | Feier, Networking, Medienberichterstattung. |
+|  | `contenu.acteurs[0].role` | Président | Technisches Schaufenster |
+|  | `contenu.acteurs[0].contributions` | _(français dans le fichier de données)_ | Demonstrationen zu FEA, CFD, Aerodynamik, Elektromagnetik und CAD; Ausstattung und Lizenzen; Ingenieure als Moderatoren. |
+|  | `contenu.acteurs[0].interventions` | _(français dans le fichier de données)_ | Demo-Bereich (Tag 1 bis 4), Workshops (Tag 2), Klinik (Tag 3). |
+|  | `contenu.acteurs[0].points[0]` | Portugal | Vier Demonstrationen, die auch für Laien verständlich sind, zum Beispiel die farbig sichtbar werdende Spannung in einem Bauteil. |
+|  | `contenu.acteurs[0].points[1]` | Poland | Das mechanische Leitbauteil des Gipfels, das auch Patent und Muster & Modell veranschaulicht. |
+|  | `contenu.acteurs[1].nom` | Wahhfjobs & Road to Europe Week | IROKO: Expertise für Geistiges Eigentum (OAPI-zugelassen) |
+|  | `contenu.acteurs[1].role` | Vice-président | Rechtliche Absicherung |
+|  | `contenu.acteurs[1].contributions` | _(français dans le fichier de données)_ | Keynote „Von der Idee zum Patent“, Moderation des Podiums Patente vs. Muster & Modelle, Schulungsmodule, Schutzdiagnosen. |
+|  | `contenu.acteurs[1].interventions` | _(français dans le fichier de données)_ | Keynote und Podium (Tag 1), runder Tisch (Tag 2), Klinik und Schulungen (Tag 3). |
+|  | `contenu.acteurs[1].points[0]` | Portugal | Das OAPI-Recht (Abkommen von Bangui) verständlich erklärt: Patent, gewerbliches Muster & Modell, Marke, Geschäftsgeheimnis. |
+|  | `contenu.acteurs[1].points[1]` | Poland | Praxisblätter für die Teilnehmenden: Was schützen? Wie? Was kostet es? |
+|  | `contenu.acteurs[2].role` | _(français dans le fichier de données)_ | Solidaritätsprogramm |
+|  | `contenu.acteurs[2].contributions` | _(français dans le fichier de données)_ | Kostenlose Schulungen, Auswahl und Empfang von jungen Menschen, Handwerkern und Start-ups, Teilnahmestipendien. |
+|  | `contenu.acteurs[2].interventions` | _(français dans le fichier de données)_ | Kostenlose Schulungen und Pitch (Tag 3), Zertifikate (Tag 4). |
+|  | `contenu.acteurs[2].points[0]` | Portugal | Kostenloser Zugang zu den Schulungen an Tag 3 für die vorrangigen Zielgruppen. |
+|  | `contenu.acteurs[2].points[1]` | Poland | Die Ausschreibungen (Handwerker, Start-ups, Studierende) und die Auswahl. |
+|  | `contenu.acteurs[2].lien.libelle` | _(français dans le fichier de données)_ | Gemeinnützige Ingenieursimulation |
+|  | `contenu.acteurs[3].nom` | _(français dans le fichier de données)_ | IROKO-Experten aus Deutschland (Universitätsprofessoren) |
+|  | `contenu.acteurs[3].role` | Secrétaire général | Internationale Glaubwürdigkeit |
+|  | `contenu.acteurs[3].contributions` | _(français dans le fichier de données)_ | Keynote, Demonstrationen angewandter Forschung, Pitch-Jury, Vorschläge zur Hochschulkooperation. |
+|  | `contenu.acteurs[3].interventions` | _(français dans le fichier de données)_ | Keynote (Tag 1), Demonstrationen (Tag 2), Jury (Tag 3), Abschlusspodium (Tag 4). |
+|  | `contenu.acteurs[3].points[0]` | Portugal | Methoden und Fälle aus der deutschen Forschung im Maschinenbau. |
+|  | `contenu.acteurs[3].points[1]` | Poland | Konkrete Perspektiven: Praktika, Promotionen, gemeinsame Projekte, Dozentenaustausch. |
+|  | `contenu.acteurs[4].nom` | _(français dans le fichier de données)_ | IROKO-Experten mit Sitz in der Côte d’Ivoire |
+|  | `contenu.acteurs[4].role` | _(français dans le fichier de données)_ | Lokale Verankerung |
+|  | `contenu.acteurs[4].contributions` | _(français dans le fichier de données)_ | Ivorische Industriefälle, Praxisblick, Mobilisierung ihrer Netzwerke. |
+|  | `contenu.acteurs[4].interventions` | _(français dans le fichier de données)_ | Podien (Tag 1 und 4), runder Tisch (Tag 2). |
+|  | `contenu.partenairesCles[0].texte` | Notre clinique mobile parcourt les zones les plus reculées du Cameroun pour offrir des soins primaires gratuits : consultations, vaccinations, dépistages et sensibilisation à l’hygiène. | Ingenieurwesen und numerische Simulation: FEA, CFD, CAD, Elektromagnetik. |
+|  | `contenu.partenairesCles[1].texte` | Un programme gratuit d’apprentissage de l’allemand, de l’anglais et de l’italien, du niveau A1 au niveau C1, avec des guides d’orientation vérifiés vers 10 pays européens. | Sozialer Arm der IROKO-Gruppe: Solidaritätsprogramm und kostenlose Schulungen. |
+|  | `contenu.partenairesCles[2].nom` | Weber | IROKO: Expertise für Geistiges Eigentum (OAPI-zugelassen) |
+|  | `contenu.partenairesCles[2].texte` | _(français dans le fichier de données)_ | Patente, gewerbliche Muster und Modelle, Marken. |
+|  | `contenu.partenairesCles[3].nom` | _(français dans le fichier de données)_ | IROKO-Experten, Professoren deutscher Universitäten |
+|  | `contenu.partenairesCles[3].texte` | _(français dans le fichier de données)_ | Technologietransfer. |
+|  | `contenu.billetterie[0].titre` | WAHHF on Wheel | Fachbesucher-Pass |
+|  | `contenu.billetterie[0].jours` | _(français dans le fichier de données)_ | Tag 1, 2 und 4 |
+|  | `contenu.billetterie[0].detail` | _(français dans le fichier de données)_ | Preis wird in Kürze bekannt gegeben. |
+|  | `contenu.billetterie[1].titre` | L’Académie de langues | Tag 3 |
+|  | `contenu.billetterie[1].jours` | _(français dans le fichier de données)_ | Soziale Wirkung & Schulungen |
+|  | `contenu.billetterie[1].detail` | _(français dans le fichier de données)_ | Kostenlos für WAHHF-Zielgruppen, nach Bewerbung. |
+|  | `contenu.etapes[0].titre` | WAHHF on Wheel | Save the Date |
+|  | `contenu.etapes[0].texte` | Notre clinique mobile parcourt les zones les plus reculées du Cameroun pour offrir des soins primaires gratuits : consultations, vaccinations, dépistages et sensibilisation à l’hygiène. | Start der Voranmeldung. |
+|  | `contenu.etapes[1].titre` | L’Académie de langues | Die Referenten |
+|  | `contenu.etapes[1].texte` | Un programme gratuit d’apprentissage de l’allemand, de l’anglais et de l’italien, du niveau A1 au niveau C1, avec des guides d’orientation vérifiés vers 10 pays européens. | Vorstellung der Referenten, Ausschreibungen für WAHHF und Pitch. |
+|  | `contenu.etapes[2].titre` | Prochaine journée de la fondation (TODO) | Die Anmeldungen |
+|  | `contenu.etapes[2].texte` | _(français dans le fichier de données)_ | Öffnung der Anmeldung für Workshops und B2B. |
+|  | `contenu.etapes[3].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Der Gipfel |
+|  | `contenu.etapes[3].texte` | _(français dans le fichier de données)_ | Vier Tage in Abidjan. |
+|  | `contenu.etapes[4].titre` | _(français dans le fichier de données)_ | Die Bilanz |
+|  | `contenu.etapes[4].texte` | _(français dans le fichier de données)_ | Rückblick-Video und Wirkungsbericht. |
+|  | `contenu.intervenantsAVenir[0].domaine` | Jeunesse & entrepreneuriat | Ingenieurwesen |
+|  | `contenu.intervenantsAVenir[1].domaine` | _(français dans le fichier de données)_ | Geistiges Eigentum |
+|  | `contenu.intervenantsAVenir[2].domaine` | _(français dans le fichier de données)_ | Deutsche Universität |
+|  | `contenu.intervenantsAVenir[3].domaine` | _(français dans le fichier de données)_ | Ivorische Expertise |
+|  | `contenu.faq[0].question` | Wie ______ Sie? — Ich heiße Marie. | Wer organisiert den Gipfel? |
+|  | `contenu.faq[0].reponse` | _(français dans le fichier de données)_ | Die IROKO-Gruppe. Alle Referenten sind IROKO-Experten, jeweils in ihrem Fachgebiet: Ingenieurwesen, OAPI-zugelassenes geistiges Eigentum, Hochschulforschung in Deutschland. Die WAHHF Foundation, der soziale Arm der Gruppe, trägt das Solidaritätsprogramm. |
+|  | `contenu.faq[1].question` | Wie ______ Sie? — Ich heiße Marie. | Wann und wo findet der Gipfel statt? |
+|  | `contenu.faq[1].reponse` | _(français dans le fichier de données)_ | Im März 2027 in Abidjan, Côte d’Ivoire, an 4 Tagen. Die genauen Termine und der Veranstaltungsort werden in Kürze bekannt gegeben. |
+|  | `contenu.faq[2].question` | Woher kommst du? — Ich komme ______ Kamerun. | Was kostet der Pass? |
+|  | `contenu.faq[2].reponse` | _(français dans le fichier de données)_ | Der Fachbesucher-Pass gilt für Tag 1, 2 und 4. Sein Preis wird in Kürze bekannt gegeben: Melden Sie sich vorab an, um informiert zu werden. |
+|  | `contenu.faq[3].question` | Ich trinke gern Wasser, aber mein Bruder ______ lieber Tee. | Ist Tag 3 kostenlos? Für wen? |
+|  | `contenu.faq[3].reponse` | _(français dans le fichier de données)_ | Ja, für die Zielgruppen der WAHHF Foundation: junge Menschen, Handwerker, Start-ups und Studierende, nach Bewerbung. Die Ausschreibungen sind für Januar 2027 geplant. |
+|  | `contenu.faq[4].question` | Am Montag habe ich ______ Zeit. | Wie kann ich an den Workshops teilnehmen? |
+|  | `contenu.faq[4].reponse` | _(français dans le fichier de données)_ | Die Workshops an Tag 2 (FEA, CAD, CFD und Aerodynamik, Elektromagnetik) finden in Gruppen von 20 bis 30 Teilnehmenden statt, mit vorheriger Anmeldung. Die Anmeldung zu den Workshops ist für Februar 2027 geplant. |
+|  | `contenu.faq[5].question` | Gestern ______ ich meine Großmutter in Douala besucht. | Wie kann ich ein Projekt in der Klinik oder beim Pitch vorstellen? |
+|  | `contenu.faq[5].reponse` | _(français dans le fichier de données)_ | Über die Ausschreibung der WAHHF Foundation, die für Januar 2027 geplant ist. Die für die Klinik ausgewählten Projekte werden am Ende von Tag 2 bekannt gegeben; 8 bis 10 Projekte werden für den Pitch an Tag 3 ausgewählt. |
+|  | `contenu.faq[6].question` | Ich lerne Deutsch, ______ ich in Deutschland studieren möchte. | Gibt es Zertifikate? |
+|  | `contenu.faq[6].reponse` | _(français dans le fichier de données)_ | Ja: Teilnahmezertifikate, gemeinsam unterzeichnet von IROKO und der WAHHF Foundation, die bei der Zeremonie an Tag 4 überreicht werden. |
