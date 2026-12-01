@@ -3911,3 +3911,28 @@ a.ac-partenaire:focus-visible .ac-partenaire-legende {
     display: none;
   }
 }
+
+/* Lot 14 : repères d'un événement sur sa carte (l'organisateur et la durée), au-dessus du titre */
+.ac-ev-reperes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+.ac-ev-etiquette {
+  font-family: var(--ac-libelle);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ac-accent);
+}
+.ac-ev-pastille {
+  padding: 0.125rem 0.75rem;
+  border: 1px solid var(--ac-bord);
+  border-radius: var(--radius-pill);
+  background: var(--ac-tache-soleil);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--ac-texte);
+}

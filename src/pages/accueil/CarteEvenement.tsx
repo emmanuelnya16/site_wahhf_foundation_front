@@ -7,6 +7,7 @@ import type { Event } from '../../data/events';
 import { eventDate, eventMonth, eventPhoto, eventStartTime, eventWhen, isShown, timeLeft } from '../../lib/events';
 import { INTL_LOCALE, langOf } from '../../lib/localize';
 import { pad2 } from '../events/ui';
+import Couverture from '../events/summit/Couverture';
 
 /** Lieu : salle, ville (ou « Ville annoncée très bientôt » sans salle), pays ; comme la liste des événements */
 export const lieuDe = (e: Event, bientot: string) =>
@@ -113,10 +114,18 @@ export function CarteEvenement({ event, paused }: { event: Event; paused: boolea
               style={CADRAGES[photo.id] ? { objectPosition: CADRAGES[photo.id] } : undefined}
             />
           )}
+          {/* Lot 14 : sans photo de l'événement, sa couverture graphique (jamais une fausse photo) */}
+          {!photo && event.couverture === 'summit' && event.summit && <Couverture message={event.summit.message} />}
         </div>
         <Ephemeride event={event} lang={lang} />
       </div>
       <div className="ac-ev-corps">
+        {event.carte && (
+          <p className="ac-ev-reperes">
+            <span className="ac-ev-etiquette">{event.carte.etiquette}</span>
+            <span className="ac-ev-pastille">{event.carte.pastille}</span>
+          </p>
+        )}
         <h3 className="ac-ev-titre">{event.nom ?? event.titre.replace(/\n/g, ' ')}</h3>
         <p className="ac-ev-lieu">
           <MapPin aria-hidden="true" />
@@ -137,11 +146,11 @@ export function CarteEvenement({ event, paused }: { event: Event; paused: boolea
           {inscription ? (
             inscription.startsWith('/') ? (
               <Link to={inscription} className="ac-btn ac-btn-nuit">
-                {t('events.hero.register')}
+                {event.libelleInscription ?? t('events.hero.register')}
               </Link>
             ) : (
               <a href={inscription} target="_blank" rel="noopener noreferrer" className="ac-btn ac-btn-nuit">
-                {t('events.hero.register')}
+                {event.libelleInscription ?? t('events.hero.register')}
                 <span className="sr-only"> {t('ui.newTab')}</span>
               </a>
             )

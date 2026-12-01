@@ -1689,3 +1689,23 @@ details[open] .ev-plus {
   color: var(--color-encre);
   box-shadow: none;
 }
+
+/* Lot 14 : repères d'un événement sur sa carte (l'organisateur et la durée), au-dessus du titre */
+.ev-reperes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+.ev-reperes-etiquette {
+  color: var(--ev-accent);
+}
+.ev-reperes-pastille {
+  padding: 0.125rem 0.75rem;
+  border: 1px solid var(--ev-bord);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-soleil) 22%, transparent);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--ev-texte);
+}

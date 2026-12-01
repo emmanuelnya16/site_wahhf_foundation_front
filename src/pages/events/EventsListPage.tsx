@@ -14,6 +14,7 @@ import { AccentTitle, HeroBackdrop } from './Hero';
 import { useNow } from './Countdown';
 import { EvButton, pad2 } from './ui';
 import { PauseButton, useLoopControl } from './motion';
+import Couverture from './summit/Couverture';
 
 const place = (e: Event, soon: string) => [e.lieu, isShown(e.ville) ? e.ville : e.lieu ? null : soon, e.pays].filter(Boolean).join(', ');
 
@@ -29,8 +30,16 @@ function UpcomingCard({ event }: { event: Event }) {
     <article ref={ref} className="ev-a-venir ev-carte-lien ev-carte-lift">
       <div className="ev-a-venir-photo">
         {photo && <Photo photo={photo} sizes="(min-width: 1024px) 30rem, 100vw" fit="cover" radius="none" priority />}
+        {/* Lot 14 : sans photo de l'événement, sa couverture graphique (jamais une fausse photo) */}
+        {!photo && event.couverture === 'summit' && event.summit && <Couverture message={event.summit.message} />}
       </div>
       <div className="ev-a-venir-corps">
+        {event.carte && (
+          <p className="ev-reperes">
+            <span className="ev-label ev-reperes-etiquette">{event.carte.etiquette}</span>
+            <span className="ev-reperes-pastille">{event.carte.pastille}</span>
+          </p>
+        )}
         <h3 className="ev-h2">
           <Link to={`/evenements/${event.slug}`} className="ev-lien-carte">
             {event.nom ?? event.titre.replace(/\n/g, ' ')}

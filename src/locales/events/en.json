@@ -137,7 +137,10 @@
         "etiquette": "IROKO Group",
         "pastille": "4 days"
       },
-      "libelleInscription": "Pre-register"
+      "libelleInscription": "Pre-register",
+    "summit": {
+      "message": "Design it. Simulate it. Protect it."
+    }
     },
     "road-to-europe": {
       "bandeauLabel": "The 10 countries of Road to Europe",

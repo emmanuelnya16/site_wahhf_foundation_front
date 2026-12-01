@@ -149,7 +149,10 @@
         "etiquette": "IROKO-Gruppe",
         "pastille": "4 Tage"
       },
-      "libelleInscription": "Vorab anmelden"
+      "libelleInscription": "Vorab anmelden",
+    "summit": {
+      "message": "Entwickeln. Simulieren. Schützen."
+    }
     },
     "road-to-europe": {
       "bandeauLabel": "Die 10 Länder von Road to Europe",
