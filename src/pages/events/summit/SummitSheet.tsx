@@ -12,6 +12,8 @@ import Programme from './Programme';
 import PreInscription from './PreInscription';
 import { Acteurs, Autres, Billetterie, Etapes, Faq, Intervenants, Lieu, Objectifs, Partenaires, Pourquoi } from './Sections';
 import { useSummit } from './donnees';
+import { useArrivee } from './arrivee';
+import { AfterFirstDisplay, EventsFrise } from '../../../effects/DeferredMotion';
 
 /**
  * Fiche de l'IROKO Innovation Summit 2027 (lot 14), /evenements/iroko-innovation-summit-2027. Le gabarit des pages
@@ -26,6 +28,7 @@ export default function SummitSheet({ event }: { event: Event }) {
   const summit = useSummit(event);
   const root = useRef<HTMLDivElement>(null);
   const loops = useLoopControl(root);
+  useArrivee(root);
   const nom = event.nom ?? event.titre;
 
   return (
@@ -45,6 +48,10 @@ export default function SummitSheet({ event }: { event: Event }) {
       <PreInscription />
       <Faq summit={summit} />
       <Autres event={event} />
+      {/* Le fil des prochaines étapes se remplit au défilement (la frise de Road to Europe), chargé après l'affichage */}
+      <AfterFirstDisplay>
+        <EventsFrise scope={root} />
+      </AfterFirstDisplay>
     </div>
   );
 }
