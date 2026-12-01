@@ -4,6 +4,7 @@ import { A_LA_UNE, EVENTS, type Event, type EventDomain, type EventSectionKey, t
 import { photoOrFallback } from './photos';
 import { INTL_LOCALE, langOf, merge } from './localize';
 import type { CatalogPhoto } from '../data/photos';
+import { VISUELS, type Visuel } from '../data/visuels';
 
 /** Aperçu de production avec les textes provisoires (captures, Lighthouse) : VITE_APERCU_EVENEMENTS=1 au build. */
 const PREVIEW = import.meta.env.VITE_APERCU_EVENEMENTS === '1';
@@ -70,10 +71,16 @@ export function pastEvents(now = Date.now()) {
 }
 export const eventBySlug = (slug: string | undefined) => EVENTS.find((e) => e.slug === slug) ?? null;
 
-/** Première photo publiable de la liste (repères du catalogue). */
-export function eventPhoto(ids: readonly string[]): CatalogPhoto | null {
+/**
+ * Première photo publiable de la liste (repères du catalogue). Lot 14 : un repère de visuel d'illustration
+ * (src/data/visuels.ts) donne ce visuel, avec son texte alternatif dans la langue de la page.
+ */
+export function eventPhoto(ids: readonly string[]): CatalogPhoto | Visuel | null {
   const [first, ...rest] = ids;
-  return first ? photoOrFallback(first, ...rest) : null;
+  if (!first) return null;
+  const visuel = VISUELS[first];
+  if (visuel) return { ...visuel, alt: visuel.alts[langOf(i18n.language)] };
+  return photoOrFallback(first, ...rest);
 }
 
 const NB = ' ';

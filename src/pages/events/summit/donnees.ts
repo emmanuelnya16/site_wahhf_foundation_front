@@ -1,4 +1,4 @@
-import { useMemo, type CSSProperties } from 'react';
+import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import i18n from '../../../i18n';
 import type { Event, SummitContenu } from '../../../data/events';
@@ -46,6 +46,3 @@ export function moisEcrit(mois: string, lang: string): string {
 export function moisCourant(now = new Date()): string {
   return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}`;
 }
-
-/** Décalage d'entrée d'un bloc (keyframes « entree », events-motion.css) */
-export const delai = (s: number) => ({ '--delai': `${s}s` }) as CSSProperties;

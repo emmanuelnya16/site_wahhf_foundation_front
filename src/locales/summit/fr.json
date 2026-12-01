@@ -1,91 +1,132 @@
 {
   "seoDescription": "IROKO Innovation Summit 2027 à Abidjan, en mars 2027 : 4 jours de conférences, d’ateliers de simulation, de clinique de l’innovation et de rendez-vous B2B, pour concevoir, simuler et protéger les inventions.",
-  "aConfirmer": "à confirmer",
   "nouvelOnglet": "(nouvel onglet)",
+  "lireSuite": "Lire la suite",
   "hero": {
-    "organise": "Organisé par le groupe IROKO",
+    "etiquette": "Le sommet a lieu à",
+    "legende": "Visuel d’illustration",
     "preinscrire": "Me pré-inscrire",
-    "programme": "Voir le programme",
-    "moisBientot": "{{mois}} · dates exactes annoncées prochainement",
-    "proposition": "Proposition : {{dates}}",
-    "aVenir": "À venir",
-    "fiche": {
-      "titre": "Fiche technique",
-      "format": "Format",
-      "date": "Date",
-      "lieu": "Lieu",
-      "organisateur": "Organisateur",
-      "participants": "Participants attendus"
-    }
+    "programme": "Voir le programme"
   },
-  "concept": {
-    "surtitre": "Le concept",
-    "titre": ["Concevoir, protéger,", "partager."],
-    "piece": {
-      "surtitre": "La pièce fil rouge",
-      "titre": "Une pièce, deux protections.",
-      "choix": "Ce que l’on protège",
-      "fonction": "Sa fonction → brevet",
-      "forme": "Sa forme → dessin et modèle",
-      "altFonction": "Une pièce mécanique, un dissipateur à ailettes : ses ailettes, qui la refroidissent, sont mises en évidence. C’est sa fonction, protégée par un brevet.",
-      "altForme": "Une pièce mécanique, un dissipateur à ailettes : son contour extérieur est mis en évidence. C’est sa forme, protégée par un dessin et modèle industriel.",
-      "legende": "Une même pièce peut cumuler deux protections. Ne divulguez jamais avant d’avoir déposé."
-    }
-  },
+  "bandeauLabel": "Les verbes et les outils du sommet",
+  "bandeau": [
+    "Concevoir",
+    "Simuler",
+    "Protéger",
+    "Partager",
+    "FEA",
+    "CFD",
+    "CAO",
+    "OAPI"
+  ],
   "pourquoi": {
+    "surtitre": "Pourquoi venir",
+    "titre": "Concevoir, simuler,\nprotéger, partager.",
+    "intro": "Un sommet international de 4 jours (conférences, ateliers, clinique, B2B), pour 300 à 400 participants : ingénieurs, industriels, startups, artisans, étudiants, juristes, institutions."
+  },
+  "piece": {
+    "surtitre": "La pièce fil rouge",
+    "titre": "Une pièce,\ndeux protections.",
+    "intro": "Une même pièce mécanique sert d’exemple tout au long du sommet. Choisissez ce que l’on protège.",
+    "choix": "Ce que l’on protège",
+    "fonction": "Sa fonction → brevet",
+    "forme": "Sa forme → dessin et modèle",
+    "altFonction": "Une pièce mécanique, un dissipateur à ailettes : ses ailettes, qui la refroidissent, sont mises en évidence. C’est sa fonction, protégée par un brevet.",
+    "altForme": "Une pièce mécanique, un dissipateur à ailettes : son contour extérieur est mis en évidence. C’est sa forme, protégée par un dessin et modèle industriel.",
+    "legende": "Une même pièce peut cumuler deux protections. Ne divulguez jamais avant d’avoir déposé."
+  },
+  "constat": {
     "surtitre": "Pourquoi ce sommet",
-    "titre": ["Bien conçue,", "bien protégée."],
-    "valeur": "Ce que le sommet apporte à l’Afrique de l’Ouest"
+    "titre": "Bien conçue,\nbien protégée.",
+    "valeur": "Ce que le sommet apporte"
   },
   "objectifs": {
     "surtitre": "Les objectifs",
-    "titre": ["Trois objectifs", "guident le sommet."]
+    "titre": "Trois objectifs\nguident le sommet."
   },
   "programme": {
     "surtitre": "Le programme",
-    "titre": ["Quatre jours,", "jour par jour."],
-    "onglets": "Les quatre jours du sommet",
+    "titre": "Quatre jours,\nde l’idée au brevet.",
+    "intro": "Comprendre (Jour 1), pratiquer (Jour 2), transmettre (Jour 3), concrétiser (Jour 4).",
+    "action": "Programme complet",
     "jour": "Jour {{n}}",
+    "carte": "{{titre}} : « {{devise}} »",
+    "titreJour": "{{jour}} · {{titre}} : « {{devise}} »",
+    "completSurtitre": "Le programme complet",
+    "completTitre": "Jour par jour.",
     "horaires": "Horaires indicatifs, ajustés selon la disponibilité des intervenants.",
     "gratuit": "Gratuit pour les publics WAHHF",
-    "parallele": "En parallèle",
-    "titreJour": "{{jour}} · {{titre}} : « {{devise}} »"
-  },
-  "acteurs": {
-    "surtitre": "Les acteurs",
-    "titre": ["Cinq acteurs,", "un même message."],
-    "intro": "Chaque acteur apporte une pièce indispensable : sans l’une d’elles, le message « concevoir, protéger, partager » perd sa cohérence.",
-    "contributions": "Contributions",
-    "interventions": "Au programme"
-  },
-  "partenaires": {
-    "surtitre": "Partenaires clés",
-    "titre": ["Les partenaires", "du sommet."],
-    "institutions": "Partenaires institutionnels"
-  },
-  "billetterie": {
-    "surtitre": "Billetterie",
-    "titre": ["Deux façons", "de participer."],
-    "pass": "Pass",
-    "gratuit": "Gratuit"
-  },
-  "intervenants": {
-    "surtitre": "Les intervenants",
-    "titre": ["Des experts IROKO,", "révélés en janvier."],
-    "carte": "Intervenant révélé en janvier"
+    "parallele": "En parallèle"
   },
   "etapes": {
     "surtitre": "Prochaines étapes",
-    "titre": ["D’ici au sommet."],
-    "enCours": "En ce moment"
+    "titre": "D’ici au sommet.",
+    "intro": "Le calendrier public, de l’annonce au bilan.",
+    "enCours": "En ce moment",
+    "proposition": "Proposition : {{dates}}"
   },
-  "lieu": {
-    "surtitre": "Le lieu",
-    "salle": "Salle annoncée prochainement."
+  "partenaires": {
+    "surtitre": "Partenaires clés",
+    "titre": "Le groupe IROKO\net ses experts.",
+    "intro": "Tous les intervenants sont des experts IROKO, chacun dans son domaine.",
+    "institutions": "Partenaires institutionnels"
+  },
+  "acteurs": {
+    "surtitre": "Les acteurs",
+    "titre": "Cinq acteurs,\nun même message.",
+    "intro": "Chaque acteur apporte une pièce indispensable : sans l’une d’elles, le message « concevoir, protéger, partager » perd sa cohérence.",
+    "interventions": "Au programme"
+  },
+  "billetterie": {
+    "surtitre": "Billetterie",
+    "titre": "Deux façons\nde participer.",
+    "intro": "Le prix du pass est annoncé prochainement : pré-inscrivez-vous pour être prévenu."
+  },
+  "faq": {
+    "surtitre": "Vos questions",
+    "titre": "Des réponses\nclaires.",
+    "intro": "Ce qui est arrêté, et ce qui sera annoncé prochainement.",
+    "action": "Nous écrire"
+  },
+  "autres": {
+    "surtitre": "À voir aussi",
+    "titre": "Les autres\nrendez-vous.",
+    "guides": [
+      {
+        "icon": "parcours",
+        "surtitre": "Événement",
+        "titre": "Wahhfjobs & Road to Europe Week",
+        "texte": "Douala, mars 2027 : cinq jours pour préparer son départ, son installation ou son expatriation.",
+        "lien": "Voir l’événement",
+        "to": "/evenements/road-to-europe"
+      },
+      {
+        "icon": "logiciel",
+        "surtitre": "Programme solidaire",
+        "titre": "La simulation numérique solidaire",
+        "texte": "Des simulations gratuites pour les petites structures du Cameroun.",
+        "lien": "Découvrir le programme",
+        "to": "/simulation"
+      },
+      {
+        "icon": "presentation",
+        "surtitre": "Édition passée",
+        "titre": "Journée du 25 avril 2026",
+        "texte": "À l’Albatros Hotel de Yaoundé.",
+        "lien": "Voir la journée",
+        "to": "/evenements/journee-2026-04-25"
+      }
+    ]
+  },
+  "final": {
+    "titre": "Concevez-le.\nSimulez-le.\nProtégez-le.",
+    "intro": "Pré-inscrivez-vous pour être prévenu de l’ouverture des inscriptions et de l’annonce du prix du pass.",
+    "action": "Me pré-inscrire",
+    "action2": "Nous écrire"
   },
   "preinscription": {
     "surtitre": "Pré-inscription",
-    "titre": ["Restez informé."],
+    "titre": "Restez informé.",
     "intro": "Laissez vos coordonnées pour être prévenu de l’ouverture des inscriptions, du prix du pass et des appels à candidatures.",
     "obligatoires": "Les champs suivis de * sont obligatoires.",
     "choisir": "Choisir dans la liste",
@@ -142,16 +183,5 @@
       "interets": "Intérêts",
       "consent": "J’accepte que mes informations soient traitées par WAHHF Foundation pour me tenir informé du sommet (RGPD)."
     }
-  },
-  "faq": {
-    "surtitre": "Vos questions",
-    "titre": ["Des réponses", "claires."],
-    "intro": "Ce qui est arrêté, et ce qui sera annoncé prochainement.",
-    "action": "Nous écrire"
-  },
-  "autres": {
-    "surtitre": "Autres événements",
-    "titre": ["Les autres", "rendez-vous."],
-    "voir": "Voir l’événement"
   }
 }

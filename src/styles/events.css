@@ -1709,3 +1709,17 @@ details[open] .ev-plus {
   font-weight: 600;
   color: var(--ev-texte);
 }
+
+/* Lot 14 : mention « Visuel d'illustration » sur la photo du hero (un visuel n'est pas une photo de l'événement), en
+   haut à gauche : le panneau lieu couvre le bas */
+.ev-photo-legende {
+  position: absolute;
+  left: 1.5rem;
+  top: 1.5rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-nuit) 78%, transparent);
+  color: var(--color-brume);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}

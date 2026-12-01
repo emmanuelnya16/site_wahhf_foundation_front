@@ -104,6 +104,12 @@ export interface EventSectionText {
   action2?: string;
   /** Libellé du panneau lieu (hero) */
   etiquette?: string;
+  /** Lot 14 : mention posée sur la photo du hero (« Visuel d'illustration ») */
+  legende?: string;
+  /** Lot 14 : cible du premier bouton (programme : « #deroule » par défaut) */
+  lien?: string;
+  /** Lot 14 : cible du second bouton ; null : pas de second bouton */
+  lien2?: string | null;
 }
 export type EventSectionKey = 'hero' | 'compte' | 'pourquoi' | 'route' | 'voies' | 'programme' | 'partenaires' | 'parents' | 'faq' | 'blog' | 'final';
 
@@ -174,30 +180,27 @@ export interface SummitActeur {
   lien?: { libelle: string; to: string };
 }
 export interface SummitContenu {
-  sousTitre: string;
+  /** « Concevez-le. Simulez-le. Protégez-le. » : la pastille du hero et l'appel final */
   message: string;
   /** Dates proposées par le document : jamais en ligne tant qu'elles ne sont pas confirmées */
   datesProposees: { texte: string; confirme: boolean };
-  /** Fiche technique (tickets de l'en-tête) */
-  fiche: { format: string; lieu: string; salle: string; organisateur: string; participants: string };
-  synthese: string;
-  concept: { id: 'concevoir' | 'proteger' | 'partager'; titre: string; texte: string }[];
+  /** « Pourquoi venir » : les 4 cartes de la fiche Road to Europe */
+  pourquoi: EventCard[];
   constat: string;
   valeurAjoutee: string[];
   objectifs: { id: 'business' | 'competences' | 'reseau'; titre: string; sousTitre: string; points: string[] }[];
-  progression: string;
   /** true : « Horaires indicatifs, ajustés selon la disponibilité des intervenants » */
   horairesIndicatifs: boolean;
   programme: SummitJour[];
   acteurs: SummitActeur[];
-  partenairesCles: { id: string; nom: string; texte: string; logo: string | null }[];
+  /** Partenaires clés : les cartes couleur de la fiche Road to Europe (Activities) */
+  partenairesCles: { id: string; nom: string; role: string; texte: string; icon: EventIcon }[];
   /** Institutions confirmées par écrit ; vide : le bloc « Partenaires institutionnels » ne s'affiche pas */
   institutionsConfirmees: string[];
+  /** Billetterie : les deux cartes couleur de la fiche Road to Europe (Support) */
   billetterie: { id: 'pass' | 'jour3'; titre: string; jours: string; detail: string; prix: TexteTraduit | null; gratuit: boolean }[];
-  /** Calendrier public (section 6 du document) : mois 'AAAA-MM' */
+  /** Calendrier public (section 6 du document), sur la frise : mois 'AAAA-MM' */
   etapes: { mois: string; titre: string; texte: string }[];
-  /** Les profils des intervenants à venir (révélés en janvier) : jamais un nom ni un visage avant */
-  intervenantsAVenir: { id: string; domaine: string }[];
   faq: EventFaq[];
 }
 
@@ -222,6 +225,8 @@ export interface Event {
   mois?: string | null;
   /** Fuseau du lieu : Douala (UTC+1), Abidjan (UTC+0) */
   fuseau: 'Africa/Douala' | 'Africa/Abidjan';
+  /** Lot 14 : false : pas de drapeau du Cameroun sur le panneau lieu (événement hors du Cameroun) */
+  drapeau?: boolean;
   /** Nom de la salle ; null : inconnu */
   lieu: string | null;
   /** null tant qu'elle n'est pas confirmée */
@@ -601,8 +606,9 @@ const IROKO_SUMMIT_2027: Event = frAll({
   gabarit: 'summit',
   couverture: 'summit',
   statut: 'a-venir',
-  titre: "IROKO Innovation Summit 2027 — Côte d'Ivoire",
-  motAccent: '',
+  // Le h1 sur trois lignes, le pays souligné (mot accent), comme « Votre route vers / l'Europe / commence ici. »
+  titre: "IROKO Innovation\nSummit 2027\nCôte d'Ivoire",
+  motAccent: "Côte d'Ivoire",
   accroche: "Ingénierie de pointe & Propriété Intellectuelle : protéger ce que l'Afrique invente.",
   date: null,
   fin: null,
@@ -611,12 +617,14 @@ const IROKO_SUMMIT_2027: Event = frAll({
   lieu: null,
   ville: 'Abidjan',
   pays: "Côte d'Ivoire",
+  drapeau: false,
   placesRestantes: null,
   lienInscription: '/evenements/iroko-innovation-summit-2027#preinscription',
   libelleInscription: 'Me pré-inscrire',
   prix: null,
   carte: { etiquette: 'Groupe IROKO', pastille: '4 jours' },
-  photoHero: [],
+  // Visuel d'illustration envoyé par la fondation le 1er décembre 2026 (src/data/visuels.ts), hors galerie
+  photoHero: ['visuel-summit-2027'],
   organisateurs: [{ nom: 'IROKO Group', logo: '/logos-partenaires/iroko.webp' }],
   pourquoi: [],
   deroule: [],
@@ -629,38 +637,13 @@ const IROKO_SUMMIT_2027: Event = frAll({
   photoFinale: [],
   galerieAlbum: null,
   summit: {
-    sousTitre: "Ingénierie de pointe & Propriété Intellectuelle : protéger ce que l'Afrique invente.",
     message: 'Concevez-le. Simulez-le. Protégez-le.',
     datesProposees: { texte: 'Du mardi 16 au vendredi 19 mars 2027', confirme: false },
-    fiche: {
-      format: 'Sommet international, 4 jours (conférences, ateliers, clinique, B2B)',
-      lieu: "Abidjan, Côte d'Ivoire",
-      salle: 'Salle annoncée prochainement',
-      organisateur:
-        'Groupe IROKO : tous les intervenants sont des experts IROKO, chacun dans son domaine (ingénierie, propriété intellectuelle agréée OAPI, recherche universitaire en Allemagne)',
-      participants: '300 à 400 : ingénieurs, industriels, startups, artisans, étudiants, juristes, institutions',
-    },
-    synthese:
-      "L'IROKO Innovation Summit 2027 réunit l'ingénierie numérique et la protection juridique de l'innovation. Pendant 4 jours à Abidjan, il montre qu'une invention n'a de valeur durable que si elle est à la fois bien conçue et bien protégée.",
-    concept: [
-      {
-        id: 'concevoir',
-        titre: 'Concevoir',
-        texte:
-          'IROKO Engineering montre en direct comment la simulation numérique (FEA, CFD, aérodynamique, électromagnétisme, CAO) accélère la création de produits fiables, à moindre coût.',
-      },
-      {
-        id: 'proteger',
-        titre: 'Protéger',
-        texte:
-          "L'experte en propriété intellectuelle d'IROKO, agréée OAPI, montre comment transformer ces créations en actifs juridiques : la fonction d'une pièce mécanique se protège par un brevet, sa forme par un dessin ou modèle industriel.",
-      },
-      {
-        id: 'partager',
-        titre: 'Partager',
-        texte:
-          "La WAHHF Foundation ouvre l'accès gratuit aux jeunes, aux artisans et aux startups ; les experts IROKO, professeurs d'universités allemandes, apportent le transfert de technologie.",
-      },
+    pourquoi: [
+      { icon: 'logiciel', titre: 'Concevoir', texte: 'IROKO Engineering montre en direct comment la simulation numérique accélère la création de produits fiables, à moindre coût.' },
+      { icon: 'ecoute', titre: 'Protéger', texte: "L'experte en propriété intellectuelle d'IROKO, agréée OAPI, montre comment une création devient un actif juridique." },
+      { icon: 'gratuit', titre: 'Partager', texte: "La WAHHF Foundation ouvre l'accès gratuit aux jeunes, aux artisans et aux startups." },
+      { icon: 'reseau', titre: 'Rencontrer', texte: 'Professeurs allemands, écoles et industriels ivoiriens, investisseurs : des rendez-vous B2B ciblés.' },
     ],
     constat:
       "En Afrique de l'Ouest, l'innovation technique existe, mais elle est rarement simulée, validée et protégée. Les inventeurs perdent leurs créations faute de dépôt ; les entreprises n'ont pas accès aux outils d'ingénierie qu'utilisent leurs concurrents européens. Le sommet réunit les deux étapes : de l'idée au prototype numérique, du prototype au titre de propriété OAPI, valable dans les 17 États membres.",
@@ -701,7 +684,6 @@ const IROKO_SUMMIT_2027: Event = frAll({
         ],
       },
     ],
-    progression: 'Comprendre (Jour 1), pratiquer (Jour 2), transmettre (Jour 3), concrétiser (Jour 4).',
     horairesIndicatifs: true,
     programme: [
       {
@@ -844,10 +826,10 @@ const IROKO_SUMMIT_2027: Event = frAll({
       },
     ],
     partenairesCles: [
-      { id: 'engineering', nom: 'IROKO Engineering', texte: 'Ingénierie et simulation numérique : FEA, CFD, CAO, électromagnétisme.', logo: null },
-      { id: 'wahhf', nom: 'WAHHF Foundation', texte: 'Branche sociale du groupe IROKO : volet solidaire et formations gratuites.', logo: 'wahhf' },
-      { id: 'pi', nom: 'IROKO : expertise Propriété Intellectuelle (agréée OAPI)', texte: 'Brevets, dessins et modèles industriels, marques.', logo: null },
-      { id: 'allemagne', nom: "Experts IROKO, professeurs d'universités allemandes", texte: 'Transfert de technologie.', logo: null },
+      { id: 'engineering', nom: 'IROKO Engineering', role: 'Vitrine technique', texte: 'Ingénierie et simulation numérique : FEA, CFD, CAO, électromagnétisme.', icon: 'logiciel' },
+      { id: 'wahhf', nom: 'WAHHF Foundation', role: 'Volet solidaire', texte: 'Branche sociale du groupe IROKO : formations gratuites et accès des jeunes, des artisans et des startups.', icon: 'communaute' },
+      { id: 'pi', nom: 'IROKO : expertise Propriété Intellectuelle', role: 'Caution juridique', texte: 'Agréée OAPI : brevets, dessins et modèles industriels, marques.', icon: 'ecoute' },
+      { id: 'allemagne', nom: "Experts IROKO, professeurs d'universités allemandes", role: 'Crédibilité internationale', texte: 'Transfert de technologie.', icon: 'professeur' },
     ],
     institutionsConfirmees: [],
     billetterie: [
@@ -860,12 +842,6 @@ const IROKO_SUMMIT_2027: Event = frAll({
       { mois: '2027-02', titre: 'Les inscriptions', texte: 'Ouverture des inscriptions aux ateliers et au B2B.' },
       { mois: '2027-03', titre: 'Le sommet', texte: "Quatre jours à Abidjan." },
       { mois: '2027-04', titre: 'Le bilan', texte: 'Vidéo récapitulative et rapport d’impact.' },
-    ],
-    intervenantsAVenir: [
-      { id: 'ingenierie', domaine: 'Ingénierie' },
-      { id: 'pi', domaine: 'Propriété intellectuelle' },
-      { id: 'universite', domaine: 'Université allemande' },
-      { id: 'cote-ivoire', domaine: 'Expertise ivoirienne' },
     ],
     faq: [
       {

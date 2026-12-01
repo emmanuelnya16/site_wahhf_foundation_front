@@ -8,7 +8,7 @@ import { richText } from '../../../lib/richText';
 import { buildDraft, mailtoHref, whatsappHref } from '../../../lib/contactDraft';
 import { emailError, focusFirstError, phoneError, requiredError } from '../../../lib/formValidation';
 import { CHECK_LABEL_CLASS, CHECKBOX_CLASS, FIELD_CLASS, FieldError, LABEL_CLASS, fieldErrorId } from '../../../components/wahhf/FormField';
-import { Tete } from './ui';
+import { Lines } from '../ui';
 
 const PROFILS = ['ingenieur', 'industriel', 'startup', 'artisan', 'etudiant', 'juriste', 'institution', 'autre'] as const;
 const INTERETS = ['pass', 'ateliers', 'jour3', 'clinique', 'pitch', 'b2b'] as const;
@@ -71,7 +71,7 @@ function Champ({
 }
 
 /**
- * 12. Pré-inscription (forêt) : nom, e-mail, WhatsApp, pays, profil, intérêts, consentement, champ piège. Le site n'a
+ * Pré-inscription (sur brume, la mise en page de la FAQ de Road to Europe : texte à gauche, carte à droite) : nom, e-mail, WhatsApp, pays, profil, intérêts, consentement, champ piège. Le site n'a
  * pas de serveur d'envoi (comme le formulaire de Contact) : jamais de faux succès. « Envoyer ma pré-inscription par
  * WhatsApp » ouvre WhatsApp avec le message déjà écrit ; « Envoyer par e-mail » ouvre la messagerie. Le cadre qui
  * s'affiche dit que la pré-inscription est prête, et qu'elle ne parvient qu'une fois envoyée.
@@ -141,10 +141,16 @@ export default function PreInscription() {
     setInterets((prev) => (coche ? [...prev, i] : prev.filter((x) => x !== i)));
 
   return (
-    <section id="preinscription" className="ev-section sm-preinscription scroll-mt-24" aria-labelledby="sm-preinscription">
-      <div className="ev-container sm-preinscription-grille">
-        <Tete id="sm-preinscription" cle="preinscription" lead={p('intro')} />
-        <div className="sm-formulaire-carte" data-reveal="ev">
+    <section id="preinscription" className="ev-section scroll-mt-24" aria-labelledby="sm-preinscription">
+      <div className="ev-container ev-faq">
+        <div className="grid justify-items-start gap-5" data-reveal="ev">
+          <p className="ev-eyebrow">{p('surtitre')}</p>
+          <h2 id="sm-preinscription" className="ev-h2">
+            <Lines text={p('titre')} />
+          </h2>
+          <p className="ev-lead">{p('intro')}</p>
+        </div>
+        <div className="ev-carte sm-formulaire-carte" data-reveal="ev">
           <p className="sm-champ-aide">{p('obligatoires')}</p>
           <form onSubmit={envoyer} noValidate className="sm-formulaire">
             <div className="sm-champs">

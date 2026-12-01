@@ -1,126 +1,139 @@
 {
   "_relire": [
-    "concept.piece.surtitre : « La pièce fil rouge » rendu par « Das Leitbauteil » (terme du document allemand)",
-    "intervenants.carte : « Intervenant révélé en janvier » rendu par « Referent wird im Januar vorgestellt »",
+    "piece.surtitre : « La pièce fil rouge » rendu par « Das Leitbauteil » (terme du document allemand)",
     "hero.preinscrire : « Me pré-inscrire » rendu par « Vorab anmelden »",
     "preinscription.profils : profils rendus avec la double forme (Ingenieur/in, Handwerker/in…) ; à valider",
-    "contenu.concept : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »"
+    "contenu.pourquoi : « Teilen » (Partager) et « Begegnen » (Rencontrer)",
+    "bandeau : « Entwickeln » pour « Concevoir », « CAD » pour « CAO »"
   ],
   "seoDescription": "IROKO Innovation Summit 2027 in Abidjan, im März 2027: 4 Tage Konferenzen, Simulations-Workshops, Innovationsklinik und B2B-Termine, um Erfindungen zu entwickeln, zu simulieren und zu schützen.",
-  "aConfirmer": "zu bestätigen",
   "nouvelOnglet": "(neuer Tab)",
+  "lireSuite": "Weiterlesen",
   "hero": {
-    "organise": "Veranstaltet von der IROKO-Gruppe",
+    "etiquette": "Der Gipfel findet statt in",
+    "legende": "Illustration",
     "preinscrire": "Vorab anmelden",
-    "programme": "Zum Programm",
-    "moisBientot": "{{mois}} · genaue Termine folgen in Kürze",
-    "proposition": "Vorschlag: {{dates}}",
-    "aVenir": "Demnächst",
-    "fiche": {
-      "titre": "Eckdaten",
-      "format": "Format",
-      "date": "Datum",
-      "lieu": "Ort",
-      "organisateur": "Veranstalter",
-      "participants": "Erwartete Teilnehmende"
-    }
+    "programme": "Zum Programm"
   },
-  "concept": {
-    "surtitre": "Das Konzept",
-    "titre": [
-      "Entwickeln, schützen,",
-      "teilen."
-    ],
-    "piece": {
-      "surtitre": "Das Leitbauteil",
-      "titre": "Ein Bauteil, zwei Schutzrechte.",
-      "choix": "Was geschützt wird",
-      "fonction": "Seine Funktion → Patent",
-      "forme": "Seine Form → Muster & Modell",
-      "altFonction": "Ein mechanisches Bauteil, ein Kühlkörper mit Rippen: Seine Rippen, die ihn kühlen, sind hervorgehoben. Das ist seine Funktion, geschützt durch ein Patent.",
-      "altForme": "Ein mechanisches Bauteil, ein Kühlkörper mit Rippen: Seine äußere Kontur ist hervorgehoben. Das ist seine Form, geschützt durch ein gewerbliches Muster oder Modell.",
-      "legende": "Ein und dasselbe Bauteil kann zwei Schutzrechte kombinieren. Niemals vor der Anmeldung offenlegen."
-    }
-  },
+  "bandeauLabel": "Die Verben und Werkzeuge des Gipfels",
+  "bandeau": [
+    "Entwickeln",
+    "Simulieren",
+    "Schützen",
+    "Teilen",
+    "FEA",
+    "CFD",
+    "CAD",
+    "OAPI"
+  ],
   "pourquoi": {
+    "surtitre": "Warum kommen",
+    "titre": "Entwickeln, simulieren,\nschützen, teilen.",
+    "intro": "Ein internationaler Gipfel über 4 Tage (Konferenzen, Workshops, Klinik, B2B) für 300 bis 400 Teilnehmende: Ingenieure, Industrieunternehmen, Start-ups, Handwerker, Studierende, Juristen, Institutionen."
+  },
+  "piece": {
+    "surtitre": "Das Leitbauteil",
+    "titre": "Ein Bauteil,\nzwei Schutzrechte.",
+    "intro": "Ein und dasselbe mechanische Bauteil dient während des ganzen Gipfels als Beispiel. Wählen Sie, was geschützt wird.",
+    "choix": "Was geschützt wird",
+    "fonction": "Seine Funktion → Patent",
+    "forme": "Seine Form → Muster & Modell",
+    "altFonction": "Ein mechanisches Bauteil, ein Kühlkörper mit Rippen: Seine Rippen, die ihn kühlen, sind hervorgehoben. Das ist seine Funktion, geschützt durch ein Patent.",
+    "altForme": "Ein mechanisches Bauteil, ein Kühlkörper mit Rippen: Seine äußere Kontur ist hervorgehoben. Das ist seine Form, geschützt durch ein gewerbliches Muster oder Modell.",
+    "legende": "Ein und dasselbe Bauteil kann zwei Schutzrechte kombinieren. Niemals vor der Anmeldung offenlegen."
+  },
+  "constat": {
     "surtitre": "Warum dieser Gipfel",
-    "titre": [
-      "Gut konstruiert,",
-      "gut geschützt."
-    ],
-    "valeur": "Was der Gipfel Westafrika bringt"
+    "titre": "Gut konstruiert,\ngut geschützt.",
+    "valeur": "Was der Gipfel bringt"
   },
   "objectifs": {
     "surtitre": "Die Ziele",
-    "titre": [
-      "Drei Ziele",
-      "leiten den Gipfel."
-    ]
+    "titre": "Drei Ziele\nleiten den Gipfel."
   },
   "programme": {
     "surtitre": "Das Programm",
-    "titre": [
-      "Vier Tage,",
-      "Tag für Tag."
-    ],
-    "onglets": "Die vier Tage des Gipfels",
+    "titre": "Vier Tage,\nvon der Idee zum Patent.",
+    "intro": "Verstehen (Tag 1), üben (Tag 2), weitergeben (Tag 3), umsetzen (Tag 4).",
+    "action": "Vollständiges Programm",
     "jour": "Tag {{n}}",
+    "carte": "{{titre}}: „{{devise}}“",
+    "titreJour": "{{jour}} · {{titre}}: „{{devise}}“",
+    "completSurtitre": "Das vollständige Programm",
+    "completTitre": "Tag für Tag.",
     "horaires": "Die Uhrzeiten sind Richtwerte und werden an die Verfügbarkeit der Referenten angepasst.",
     "gratuit": "Kostenlos für WAHHF-Zielgruppen",
-    "parallele": "Parallel",
-    "titreJour": "{{jour}} · {{titre}}: „{{devise}}“"
-  },
-  "acteurs": {
-    "surtitre": "Die Akteure",
-    "titre": [
-      "Fünf Akteure,",
-      "eine Botschaft."
-    ],
-    "intro": "Jeder Akteur liefert ein unverzichtbares Puzzleteil: Fehlt eines davon, verliert die Botschaft „entwickeln, schützen, teilen“ ihre Stimmigkeit.",
-    "contributions": "Beiträge",
-    "interventions": "Im Programm"
-  },
-  "partenaires": {
-    "surtitre": "Wichtigste Partner",
-    "titre": [
-      "Die Partner",
-      "des Gipfels."
-    ],
-    "institutions": "Institutionelle Partner"
-  },
-  "billetterie": {
-    "surtitre": "Tickets",
-    "titre": [
-      "Zwei Wege",
-      "zur Teilnahme."
-    ],
-    "pass": "Pass",
-    "gratuit": "Kostenlos"
-  },
-  "intervenants": {
-    "surtitre": "Die Referenten",
-    "titre": [
-      "IROKO-Experten,",
-      "vorgestellt im Januar."
-    ],
-    "carte": "Referent wird im Januar vorgestellt"
+    "parallele": "Parallel"
   },
   "etapes": {
     "surtitre": "Nächste Schritte",
-    "titre": [
-      "Der Weg zum Gipfel."
-    ],
-    "enCours": "Aktuell"
+    "titre": "Der Weg zum Gipfel.",
+    "intro": "Der öffentliche Zeitplan, von der Ankündigung bis zur Bilanz.",
+    "enCours": "Aktuell",
+    "proposition": "Vorschlag: {{dates}}"
   },
-  "lieu": {
-    "surtitre": "Der Ort",
-    "salle": "Veranstaltungsort wird in Kürze bekannt gegeben."
+  "partenaires": {
+    "surtitre": "Wichtigste Partner",
+    "titre": "Die IROKO-Gruppe\nund ihre Experten.",
+    "intro": "Alle Referenten sind IROKO-Experten, jeweils in ihrem Fachgebiet.",
+    "institutions": "Institutionelle Partner"
+  },
+  "acteurs": {
+    "surtitre": "Die Akteure",
+    "titre": "Fünf Akteure,\neine Botschaft.",
+    "intro": "Jeder Akteur liefert ein unverzichtbares Puzzleteil: Fehlt eines davon, verliert die Botschaft „entwickeln, schützen, teilen“ ihre Stimmigkeit.",
+    "interventions": "Im Programm"
+  },
+  "billetterie": {
+    "surtitre": "Tickets",
+    "titre": "Zwei Wege\nzur Teilnahme.",
+    "intro": "Der Preis des Passes wird in Kürze bekannt gegeben: Melden Sie sich vorab an, um informiert zu werden."
+  },
+  "faq": {
+    "surtitre": "Ihre Fragen",
+    "titre": "Klare\nAntworten.",
+    "intro": "Was feststeht und was in Kürze bekannt gegeben wird.",
+    "action": "Schreiben Sie uns"
+  },
+  "autres": {
+    "surtitre": "Siehe auch",
+    "titre": "Die weiteren\nTermine.",
+    "guides": [
+      {
+        "icon": "parcours",
+        "surtitre": "Veranstaltung",
+        "titre": "Wahhfjobs & Road to Europe Week",
+        "texte": "Douala, März 2027: fünf Tage, um Ausreise, Ankommen oder Auswanderung vorzubereiten.",
+        "lien": "Zur Veranstaltung",
+        "to": "/evenements/road-to-europe"
+      },
+      {
+        "icon": "logiciel",
+        "surtitre": "Gemeinnütziges Programm",
+        "titre": "Gemeinnützige Ingenieursimulation",
+        "texte": "Kostenlose Simulationen für kleine Organisationen in Kamerun.",
+        "lien": "Zum Programm",
+        "to": "/simulation"
+      },
+      {
+        "icon": "presentation",
+        "surtitre": "Vergangene Ausgabe",
+        "titre": "Aktionstag am 25. April 2026",
+        "texte": "Im Albatros Hotel in Yaoundé.",
+        "lien": "Zum Aktionstag",
+        "to": "/evenements/journee-2026-04-25"
+      }
+    ]
+  },
+  "final": {
+    "titre": "Entwickeln.\nSimulieren.\nSchützen.",
+    "intro": "Melden Sie sich vorab an, um bei der Öffnung der Anmeldung und der Bekanntgabe des Pass-Preises informiert zu werden.",
+    "action": "Vorab anmelden",
+    "action2": "Schreiben Sie uns"
   },
   "preinscription": {
     "surtitre": "Voranmeldung",
-    "titre": [
-      "Bleiben Sie informiert."
-    ],
+    "titre": "Bleiben Sie informiert.",
     "intro": "Hinterlassen Sie Ihre Kontaktdaten, um bei der Öffnung der Anmeldung, der Bekanntgabe des Pass-Preises und der Ausschreibungen informiert zu werden.",
     "obligatoires": "Mit * markierte Felder sind Pflichtfelder.",
     "choisir": "Bitte auswählen",
@@ -178,39 +191,28 @@
       "consent": "Ich bin einverstanden, dass die WAHHF Foundation meine Angaben verarbeitet, um mich über den Gipfel zu informieren (DSGVO)."
     }
   },
-  "faq": {
-    "surtitre": "Ihre Fragen",
-    "titre": [
-      "Klare",
-      "Antworten."
-    ],
-    "intro": "Was feststeht und was in Kürze bekannt gegeben wird.",
-    "action": "Schreiben Sie uns"
-  },
-  "autres": {
-    "surtitre": "Weitere Veranstaltungen",
-    "titre": [
-      "Die weiteren",
-      "Termine."
-    ],
-    "voir": "Zur Veranstaltung"
-  },
   "contenu": {
-    "sousTitre": "Spitzeningenieurwesen & Geistiges Eigentum: schützen, was Afrika erfindet.",
     "message": "Entwickeln. Simulieren. Schützen.",
-    "datesProposees": { "texte": "Dienstag, 16. bis Freitag, 19. März 2027" },
-    "fiche": {
-      "format": "Internationaler Gipfel, 4 Tage (Konferenzen, Workshops, Klinik, B2B)",
-      "lieu": "Abidjan, Côte d’Ivoire",
-      "salle": "Veranstaltungsort wird in Kürze bekannt gegeben",
-      "organisateur": "IROKO-Gruppe: Alle Referenten sind IROKO-Experten, jeweils in ihrem Fachgebiet (Ingenieurwesen, OAPI-zugelassenes geistiges Eigentum, Hochschulforschung in Deutschland)",
-      "participants": "300 bis 400: Ingenieure, Industrieunternehmen, Start-ups, Handwerker, Studierende, Juristen, Institutionen"
+    "datesProposees": {
+      "texte": "Dienstag, 16. bis Freitag, 19. März 2027"
     },
-    "synthese": "Der IROKO Innovation Summit 2027 verbindet digitales Ingenieurwesen mit dem rechtlichen Schutz von Innovationen. Vier Tage lang zeigt er in Abidjan, dass eine Erfindung nur dann dauerhaften Wert hat, wenn sie zugleich gut konstruiert und gut geschützt ist.",
-    "concept": [
-      { "titre": "Entwickeln", "texte": "IROKO Engineering zeigt live, wie numerische Simulation (FEA, CFD, Aerodynamik, Elektromagnetik, CAD) die Entwicklung zuverlässiger Produkte beschleunigt und Kosten senkt." },
-      { "titre": "Schützen", "texte": "Die OAPI-zugelassene IP-Expertin von IROKO zeigt, wie diese Schöpfungen zu rechtlichen Vermögenswerten werden: Die Funktion eines mechanischen Bauteils wird durch ein Patent geschützt, seine Form durch ein gewerbliches Muster oder Modell." },
-      { "titre": "Teilen", "texte": "Die WAHHF Foundation öffnet jungen Menschen, Handwerkern und Start-ups den kostenlosen Zugang; IROKO-Experten, die an deutschen Universitäten lehren, bringen Technologietransfer ein." }
+    "pourquoi": [
+      {
+        "titre": "Entwickeln",
+        "texte": "IROKO Engineering zeigt live, wie numerische Simulation die Entwicklung zuverlässiger Produkte beschleunigt und Kosten senkt."
+      },
+      {
+        "titre": "Schützen",
+        "texte": "Die OAPI-zugelassene IP-Expertin von IROKO zeigt, wie eine Schöpfung zu einem rechtlichen Vermögenswert wird."
+      },
+      {
+        "titre": "Teilen",
+        "texte": "Die WAHHF Foundation öffnet jungen Menschen, Handwerkern und Start-ups den kostenlosen Zugang."
+      },
+      {
+        "titre": "Begegnen",
+        "texte": "Deutsche Professoren, ivorische Hochschulen und Industrieunternehmen, Investoren: gezielte B2B-Termine."
+      }
     ],
     "constat": "In Westafrika gibt es technische Innovation, doch sie wird selten simuliert, validiert und geschützt. Erfinder verlieren ihre Schöpfungen, weil sie sie nicht anmelden; Unternehmen haben keinen Zugang zu den Ingenieurwerkzeugen, die ihre europäischen Wettbewerber nutzen. Der Gipfel bringt beide Schritte zusammen: von der Idee zum digitalen Prototyp, vom Prototyp zum OAPI-Schutzrecht, gültig in allen 17 Mitgliedstaaten.",
     "valeurAjoutee": [
@@ -247,23 +249,52 @@
         ]
       }
     ],
-    "progression": "Verstehen (Tag 1), üben (Tag 2), weitergeben (Tag 3), umsetzen (Tag 4).",
     "programme": [
       {
         "titre": "Eröffnung",
         "devise": "Von der Idee zum Patent",
         "theme": "Innovation existiert rechtlich erst, wenn sie geschützt ist.",
         "sequences": [
-          { "titre": "Empfang & Akkreditierung", "contenu": "Ausgabe der Badges und Teilnehmer-Kits, Begrüßungskaffee." },
-          { "titre": "Eröffnungszeremonie", "contenu": "Grußworte der Mitveranstalter und der geladenen Ehrengäste, offizielle Bekanntgabe der Allianz IROKO / IP." },
-          { "titre": "Keynote 1: „Von der Idee zum Patent“", "contenu": "Der Weg einer Erfindung: Entwicklung, digitale Validierung, OAPI-Anmeldung, Verwertung." },
-          { "titre": "Pause & Networking", "contenu": "Besuch des Demonstrationsbereichs von IROKO Engineering." },
-          { "titre": "Keynote 2: „Digitales Ingenieurwesen im Dienst der afrikanischen Industrie“", "contenu": "Vortrag eines IROKO-Experten, Professor an einer deutschen Universität." },
-          { "titre": "Mittagessen", "contenu": "Networking-Mittagessen." },
-          { "titre": "Podium: Patente vs. gewerbliche Muster & Modelle", "contenu": "IP-Expertin, IROKO-Ingenieur, Vertreter einer Institution und ivorischer Industrieller." },
-          { "titre": "Live-Fallstudie", "contenu": "Analyse eines realen mechanischen Bauteils: Was fällt unter das Patent, was unter Muster & Modell?" },
-          { "titre": "Fragen & Antworten, Tagesabschluss", "contenu": "Zusammenfassung durch den Moderator." },
-          { "titre": "Abendessen (auf Einladung)", "contenu": "Referenten, Partner und Ehrengäste." }
+          {
+            "titre": "Empfang & Akkreditierung",
+            "contenu": "Ausgabe der Badges und Teilnehmer-Kits, Begrüßungskaffee."
+          },
+          {
+            "titre": "Eröffnungszeremonie",
+            "contenu": "Grußworte der Mitveranstalter und der geladenen Ehrengäste, offizielle Bekanntgabe der Allianz IROKO / IP."
+          },
+          {
+            "titre": "Keynote 1: „Von der Idee zum Patent“",
+            "contenu": "Der Weg einer Erfindung: Entwicklung, digitale Validierung, OAPI-Anmeldung, Verwertung."
+          },
+          {
+            "titre": "Pause & Networking",
+            "contenu": "Besuch des Demonstrationsbereichs von IROKO Engineering."
+          },
+          {
+            "titre": "Keynote 2: „Digitales Ingenieurwesen im Dienst der afrikanischen Industrie“",
+            "contenu": "Vortrag eines IROKO-Experten, Professor an einer deutschen Universität."
+          },
+          {
+            "titre": "Mittagessen",
+            "contenu": "Networking-Mittagessen."
+          },
+          {
+            "titre": "Podium: Patente vs. gewerbliche Muster & Modelle",
+            "contenu": "IP-Expertin, IROKO-Ingenieur, Vertreter einer Institution und ivorischer Industrieller."
+          },
+          {
+            "titre": "Live-Fallstudie",
+            "contenu": "Analyse eines realen mechanischen Bauteils: Was fällt unter das Patent, was unter Muster & Modell?"
+          },
+          {
+            "titre": "Fragen & Antworten, Tagesabschluss",
+            "contenu": "Zusammenfassung durch den Moderator."
+          },
+          {
+            "titre": "Abendessen (auf Einladung)",
+            "contenu": "Referenten, Partner und Ehrengäste."
+          }
         ],
         "encadre": {
           "titre": "Schwerpunkt des Podiums",
@@ -275,16 +306,46 @@
         "devise": "Simulieren, um zu innovieren",
         "theme": "Numerische Simulation sehen, anfassen und anwenden.",
         "sequences": [
-          { "titre": "Empfang", "contenu": "Start des Technik-Tages." },
-          { "titre": "Workshop A: FEA (Finite-Elemente-Analyse)", "contenu": "Spannungen, Verformungen und Ermüdung eines mechanischen Bauteils; Materialoptimierung." },
-          { "titre": "Workshop B: CAD", "contenu": "Von der Skizze zum parametrischen 3D-Modell, bereit für Simulation und Anmeldung." },
-          { "titre": "Pause", "contenu": "Demonstrationsbereich." },
-          { "titre": "Workshop C: CFD & Aerodynamik", "contenu": "Strömungen, Druckverluste, Aerodynamik eines Profils oder Fahrzeugs." },
-          { "titre": "Workshop D: Elektromagnetik", "contenu": "Simulation von Motoren und Antennen, elektromagnetische Verträglichkeit." },
-          { "titre": "Mittagessen", "contenu": "Networking-Mittagessen." },
-          { "titre": "Demonstrationen der deutschen Professoren", "contenu": "Angewandte Forschungsarbeiten, europäische Industriefälle, Labormethoden und -werkzeuge." },
-          { "titre": "Runder Tisch Technik & IP", "contenu": "„Simulieren heißt bereits beweisen“: Wie Simulation eine Patentanmeldung stärkt." },
-          { "titre": "Tageszusammenfassung", "contenu": "Bekanntgabe der für die Klinik an Tag 3 ausgewählten Projekte." }
+          {
+            "titre": "Empfang",
+            "contenu": "Start des Technik-Tages."
+          },
+          {
+            "titre": "Workshop A: FEA (Finite-Elemente-Analyse)",
+            "contenu": "Spannungen, Verformungen und Ermüdung eines mechanischen Bauteils; Materialoptimierung."
+          },
+          {
+            "titre": "Workshop B: CAD",
+            "contenu": "Von der Skizze zum parametrischen 3D-Modell, bereit für Simulation und Anmeldung."
+          },
+          {
+            "titre": "Pause",
+            "contenu": "Demonstrationsbereich."
+          },
+          {
+            "titre": "Workshop C: CFD & Aerodynamik",
+            "contenu": "Strömungen, Druckverluste, Aerodynamik eines Profils oder Fahrzeugs."
+          },
+          {
+            "titre": "Workshop D: Elektromagnetik",
+            "contenu": "Simulation von Motoren und Antennen, elektromagnetische Verträglichkeit."
+          },
+          {
+            "titre": "Mittagessen",
+            "contenu": "Networking-Mittagessen."
+          },
+          {
+            "titre": "Demonstrationen der deutschen Professoren",
+            "contenu": "Angewandte Forschungsarbeiten, europäische Industriefälle, Labormethoden und -werkzeuge."
+          },
+          {
+            "titre": "Runder Tisch Technik & IP",
+            "contenu": "„Simulieren heißt bereits beweisen“: Wie Simulation eine Patentanmeldung stärkt."
+          },
+          {
+            "titre": "Tageszusammenfassung",
+            "contenu": "Bekanntgabe der für die Klinik an Tag 3 ausgewählten Projekte."
+          }
         ],
         "encadre": {
           "titre": "Workshop-Format",
@@ -296,13 +357,34 @@
         "devise": "Innovation für alle",
         "theme": "Die Werkzeuge und Rechte der Innovation denen öffnen, die bisher keinen Zugang haben.",
         "sequences": [
-          { "titre": "Empfang", "contenu": "Vorstellung des Solidaritätsprogramms durch die WAHHF Foundation." },
-          { "titre": "Innovationsklinik", "contenu": "Einzelberatungen von 20 Minuten: Ein Projektträger trifft einen IROKO-Ingenieur und einen IP-Berater." },
-          { "titre": "Kostenlose WAHHF-Schulungen", "contenu": "Module für Handwerker und Start-ups: eigene Schöpfungen schützen, Einführung in CAD, vom Know-how zum Produkt." },
-          { "titre": "Mittagessen", "contenu": "Solidarisches Mittagessen." },
-          { "titre": "B2B-Speed-Networking", "contenu": "Vorab geplante 10-Minuten-Termine: Start-ups, Industrie, Investoren, Universitäten." },
-          { "titre": "Pitch junger Innovatoren", "contenu": "8 bis 10 ausgewählte Projekte präsentieren vor einer deutsch-ivorischen Jury." },
-          { "titre": "Erfahrungsberichte", "contenu": "Handwerker und Unternehmer, die ihre Schöpfungen geschützt haben." }
+          {
+            "titre": "Empfang",
+            "contenu": "Vorstellung des Solidaritätsprogramms durch die WAHHF Foundation."
+          },
+          {
+            "titre": "Innovationsklinik",
+            "contenu": "Einzelberatungen von 20 Minuten: Ein Projektträger trifft einen IROKO-Ingenieur und einen IP-Berater."
+          },
+          {
+            "titre": "Kostenlose WAHHF-Schulungen",
+            "contenu": "Module für Handwerker und Start-ups: eigene Schöpfungen schützen, Einführung in CAD, vom Know-how zum Produkt."
+          },
+          {
+            "titre": "Mittagessen",
+            "contenu": "Solidarisches Mittagessen."
+          },
+          {
+            "titre": "B2B-Speed-Networking",
+            "contenu": "Vorab geplante 10-Minuten-Termine: Start-ups, Industrie, Investoren, Universitäten."
+          },
+          {
+            "titre": "Pitch junger Innovatoren",
+            "contenu": "8 bis 10 ausgewählte Projekte präsentieren vor einer deutsch-ivorischen Jury."
+          },
+          {
+            "titre": "Erfahrungsberichte",
+            "contenu": "Handwerker und Unternehmer, die ihre Schöpfungen geschützt haben."
+          }
         ],
         "encadre": {
           "titre": "Innovationsklinik",
@@ -314,14 +396,38 @@
         "devise": "Perspektivwechsel",
         "theme": "Vier Tage Austausch in konkrete Verpflichtungen verwandeln.",
         "sequences": [
-          { "titre": "Präsentation der Ergebnisse", "contenu": "Zusammenfassung der Workshops, der Klinik und des B2B durch die Berichterstatter." },
-          { "titre": "Bekanntgabe der Preisträger", "contenu": "Ergebnisse des Pitches: angebotene Begleitung (Simulation und Schutzrechtsanmeldung)." },
-          { "titre": "Abschlusspodium: Perspektivwechsel Deutschland / Côte d’Ivoire", "contenu": "Deutsche Professoren, ivorische Experten und Institutionen: Hochschulkooperation, Industrie, Schutzrechte." },
-          { "titre": "Mittagessen", "contenu": "Abschluss-Mittagessen." },
-          { "titre": "Unterzeichnung der Vereinbarungen", "contenu": "Partnerschaftsvereinbarungen mit Hochschulen, Institutionen und Unternehmen." },
-          { "titre": "Zertifikatsverleihung", "contenu": "Von IROKO / WAHHF Foundation gemeinsam unterzeichnete Zertifikate." },
-          { "titre": "Abschlussrede", "contenu": "Der Fahrplan der Allianz und der Termin der nächsten Ausgabe." },
-          { "titre": "Abschlussempfang", "contenu": "Feier, Networking, Medienberichterstattung." }
+          {
+            "titre": "Präsentation der Ergebnisse",
+            "contenu": "Zusammenfassung der Workshops, der Klinik und des B2B durch die Berichterstatter."
+          },
+          {
+            "titre": "Bekanntgabe der Preisträger",
+            "contenu": "Ergebnisse des Pitches: angebotene Begleitung (Simulation und Schutzrechtsanmeldung)."
+          },
+          {
+            "titre": "Abschlusspodium: Perspektivwechsel Deutschland / Côte d’Ivoire",
+            "contenu": "Deutsche Professoren, ivorische Experten und Institutionen: Hochschulkooperation, Industrie, Schutzrechte."
+          },
+          {
+            "titre": "Mittagessen",
+            "contenu": "Abschluss-Mittagessen."
+          },
+          {
+            "titre": "Unterzeichnung der Vereinbarungen",
+            "contenu": "Partnerschaftsvereinbarungen mit Hochschulen, Institutionen und Unternehmen."
+          },
+          {
+            "titre": "Zertifikatsverleihung",
+            "contenu": "Von IROKO / WAHHF Foundation gemeinsam unterzeichnete Zertifikate."
+          },
+          {
+            "titre": "Abschlussrede",
+            "contenu": "Der Fahrplan der Allianz und der Termin der nächsten Ausgabe."
+          },
+          {
+            "titre": "Abschlussempfang",
+            "contenu": "Feier, Networking, Medienberichterstattung."
+          }
         ]
       }
     ],
@@ -353,7 +459,9 @@
           "Kostenloser Zugang zu den Schulungen an Tag 3 für die vorrangigen Zielgruppen.",
           "Die Ausschreibungen (Handwerker, Start-ups, Studierende) und die Auswahl."
         ],
-        "lien": { "libelle": "Gemeinnützige Ingenieursimulation" }
+        "lien": {
+          "libelle": "Gemeinnützige Ingenieursimulation"
+        }
       },
       {
         "nom": "IROKO-Experten aus Deutschland (Universitätsprofessoren)",
@@ -373,27 +481,58 @@
       }
     ],
     "partenairesCles": [
-      { "texte": "Ingenieurwesen und numerische Simulation: FEA, CFD, CAD, Elektromagnetik." },
-      { "texte": "Sozialer Arm der IROKO-Gruppe: Solidaritätsprogramm und kostenlose Schulungen." },
-      { "nom": "IROKO: Expertise für Geistiges Eigentum (OAPI-zugelassen)", "texte": "Patente, gewerbliche Muster und Modelle, Marken." },
-      { "nom": "IROKO-Experten, Professoren deutscher Universitäten", "texte": "Technologietransfer." }
+      {
+        "role": "Technisches Schaufenster",
+        "texte": "Ingenieurwesen und numerische Simulation: FEA, CFD, CAD, Elektromagnetik."
+      },
+      {
+        "role": "Solidaritätsprogramm",
+        "texte": "Sozialer Arm der IROKO-Gruppe: kostenlose Schulungen und Zugang für junge Menschen, Handwerker und Start-ups."
+      },
+      {
+        "nom": "IROKO: Expertise für Geistiges Eigentum",
+        "role": "Rechtliche Absicherung",
+        "texte": "OAPI-zugelassen: Patente, gewerbliche Muster und Modelle, Marken."
+      },
+      {
+        "nom": "IROKO-Experten, Professoren deutscher Universitäten",
+        "role": "Internationale Glaubwürdigkeit",
+        "texte": "Technologietransfer."
+      }
     ],
     "billetterie": [
-      { "titre": "Fachbesucher-Pass", "jours": "Tag 1, 2 und 4", "detail": "Preis wird in Kürze bekannt gegeben." },
-      { "titre": "Tag 3", "jours": "Soziale Wirkung & Schulungen", "detail": "Kostenlos für WAHHF-Zielgruppen, nach Bewerbung." }
+      {
+        "titre": "Fachbesucher-Pass",
+        "jours": "Tag 1, 2 und 4",
+        "detail": "Preis wird in Kürze bekannt gegeben."
+      },
+      {
+        "titre": "Tag 3",
+        "jours": "Soziale Wirkung & Schulungen",
+        "detail": "Kostenlos für WAHHF-Zielgruppen, nach Bewerbung."
+      }
     ],
     "etapes": [
-      { "titre": "Save the Date", "texte": "Start der Voranmeldung." },
-      { "titre": "Die Referenten", "texte": "Vorstellung der Referenten, Ausschreibungen für WAHHF und Pitch." },
-      { "titre": "Die Anmeldungen", "texte": "Öffnung der Anmeldung für Workshops und B2B." },
-      { "titre": "Der Gipfel", "texte": "Vier Tage in Abidjan." },
-      { "titre": "Die Bilanz", "texte": "Rückblick-Video und Wirkungsbericht." }
-    ],
-    "intervenantsAVenir": [
-      { "domaine": "Ingenieurwesen" },
-      { "domaine": "Geistiges Eigentum" },
-      { "domaine": "Deutsche Universität" },
-      { "domaine": "Ivorische Expertise" }
+      {
+        "titre": "Save the Date",
+        "texte": "Start der Voranmeldung."
+      },
+      {
+        "titre": "Die Referenten",
+        "texte": "Vorstellung der Referenten, Ausschreibungen für WAHHF und Pitch."
+      },
+      {
+        "titre": "Die Anmeldungen",
+        "texte": "Öffnung der Anmeldung für Workshops und B2B."
+      },
+      {
+        "titre": "Der Gipfel",
+        "texte": "Vier Tage in Abidjan."
+      },
+      {
+        "titre": "Die Bilanz",
+        "texte": "Rückblick-Video und Wirkungsbericht."
+      }
     ],
     "faq": [
       {

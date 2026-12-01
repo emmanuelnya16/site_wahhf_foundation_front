@@ -77,7 +77,8 @@ export function Parents({ event }: { event: Event }) {
 /** FAQ (référence : rtg-10) : texte et bouton contour à gauche ; à droite, une carte de six questions dépliables */
 export function Faq({ event }: { event: Event }) {
   const { t, i18n } = useTranslation();
-  const items = shownItems(event.faq, (f) => [f.question, f.reponse]).slice(0, 6);
+  // Six questions pour Road to Europe ; jusqu'à huit (lot 14 : sept pour l'IROKO Innovation Summit)
+  const items = shownItems(event.faq, (f) => [f.question, f.reponse]).slice(0, 8);
   if (!items.length) return null;
   const head = event.sections?.faq;
   return (

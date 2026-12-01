@@ -149,6 +149,8 @@ export default function Hero({
           <div className="ev-visuel ev-entree" style={delay(0.1)}>
             <div className="ev-photo">
               <Photo photo={photo} sizes="(min-width: 1024px) 32rem, (min-width: 640px) 32rem, calc(100vw - 2.5rem)" priority fit="cover" radius="none" />
+              {/* Lot 14 : un visuel d'illustration le dit (ce n'est pas une photo de l'événement) */}
+              {hero?.legende && <span className="ev-photo-legende">{hero.legende}</span>}
             </div>
             <span className="ev-lisere" aria-hidden="true">
               <span />
@@ -170,7 +172,7 @@ export default function Hero({
                   <span className="ev-panneau-ville is-bientot">{t('events.faits.villeBientot')}</span>
                 )}
                 <span className="ev-panneau-pays">
-                  <CameroonFlag />
+                  {event.drapeau !== false && <CameroonFlag />}
                   {event.pays}
                 </span>
               </span>

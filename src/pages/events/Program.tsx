@@ -90,13 +90,16 @@ export function Program({ event, status, scheduleShown }: { event: Event; status
             </div>
             <div className="flex flex-wrap gap-3">
               {scheduleShown && (
-                <EvButton to="#deroule" variant="soleil" arrow>
+                <EvButton to={head?.lien ?? '#deroule'} variant="soleil" arrow>
                   {head?.action ?? t('events.program.schedule')}
                 </EvButton>
               )}
-              <EvButton to="/qui-sommes-nous#organigramme" variant="contour">
-                {head?.action2 ?? t('events.program.team')}
-              </EvButton>
+              {/* Lot 14 : lien2 à null retire le second bouton (l'équipe de la fondation n'est pas celle d'un sommet) */}
+              {head?.lien2 !== null && (
+                <EvButton to={head?.lien2 ?? '/qui-sommes-nous#organigramme'} variant="contour">
+                  {head?.action2 ?? t('events.program.team')}
+                </EvButton>
+              )}
             </div>
           </div>
         )}

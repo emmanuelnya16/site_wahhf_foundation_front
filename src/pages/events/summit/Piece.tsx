@@ -1,3 +1,4 @@
+import '../../../styles/summit-couverture.css';
 import { useId } from 'react';
 import { cn } from '../../../lib/utils';
 
