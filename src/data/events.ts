@@ -133,6 +133,74 @@ export interface TexteTraduit {
   de: string;
 }
 
+/**
+ * Lot 14 : contenu d'une fiche « sommet » (IROKO Innovation Summit 2027), au gabarit propre
+ * (src/pages/events/summit/). Tiré du document de cadrage (sections 0 à 4 et calendrier public de la section 6),
+ * sans ce qui est interne à l'organisation : budget, indicateurs chiffrés, sponsoring, feuille de route, signatures.
+ * confirme: false : affiché seulement en développement (et dans l'aperçu VITE_APERCU_EVENEMENTS=1), jamais en ligne.
+ */
+export interface SummitSequence {
+  /** « 08:00 » (heure locale) ; affichée « 8 h » en français, « 8:00 » en anglais et en allemand */
+  debut: string;
+  fin?: string;
+  titre: string;
+  contenu: string;
+  /** Séquence qui a lieu en même temps que la précédente (ateliers, formations) */
+  parallele?: boolean;
+}
+export interface SummitJour {
+  id: 'j1' | 'j2' | 'j3' | 'j4';
+  /** « Ouverture » */
+  titre: string;
+  /** « De l'idée au brevet » */
+  devise: string;
+  theme: string;
+  sequences: SummitSequence[];
+  /** Encadré propre au jour : focus du panel, format des ateliers, Clinique de l'Innovation */
+  encadre?: { titre: string; texte: string };
+  /** Pastille « Gratuit pour les publics WAHHF » */
+  gratuit?: boolean;
+}
+export interface SummitActeur {
+  id: 'engineering' | 'pi' | 'wahhf' | 'allemagne' | 'cote-ivoire';
+  nom: string;
+  role: string;
+  contributions: string;
+  /** Interventions au programme, jour par jour */
+  interventions: string;
+  /** Ce que l'acteur prépare pour le sommet (section 4 du document) */
+  points: string[];
+  /** Lien vers une page du site (la Simulation solidaire pour la WAHHF Foundation) */
+  lien?: { libelle: string; to: string };
+}
+export interface SummitContenu {
+  sousTitre: string;
+  message: string;
+  /** Dates proposées par le document : jamais en ligne tant qu'elles ne sont pas confirmées */
+  datesProposees: { texte: string; confirme: boolean };
+  /** Fiche technique (tickets de l'en-tête) */
+  fiche: { format: string; lieu: string; salle: string; organisateur: string; participants: string };
+  synthese: string;
+  concept: { id: 'concevoir' | 'proteger' | 'partager'; titre: string; texte: string }[];
+  constat: string;
+  valeurAjoutee: string[];
+  objectifs: { id: 'business' | 'competences' | 'reseau'; titre: string; sousTitre: string; points: string[] }[];
+  progression: string;
+  /** true : « Horaires indicatifs, ajustés selon la disponibilité des intervenants » */
+  horairesIndicatifs: boolean;
+  programme: SummitJour[];
+  acteurs: SummitActeur[];
+  partenairesCles: { id: string; nom: string; texte: string; logo: string | null }[];
+  /** Institutions confirmées par écrit ; vide : le bloc « Partenaires institutionnels » ne s'affiche pas */
+  institutionsConfirmees: string[];
+  billetterie: { id: 'pass' | 'jour3'; titre: string; jours: string; detail: string; prix: TexteTraduit | null; gratuit: boolean }[];
+  /** Calendrier public (section 6 du document) : mois 'AAAA-MM' */
+  etapes: { mois: string; titre: string; texte: string }[];
+  /** Les profils des intervenants à venir (révélés en janvier) : jamais un nom ni un visage avant */
+  intervenantsAVenir: { id: string; domaine: string }[];
+  faq: EventFaq[];
+}
+
 export interface Event {
   slug: string;
   /** Nom court de l'événement (liste, titre de l'onglet) ; à défaut, le titre */
@@ -152,7 +220,8 @@ export interface Event {
   fin: string | null;
   /** Mois prévu quand le jour n'est pas encore fixé (date null) : 'AAAA-MM'. Affiché « mars 2027 », jamais un faux jour */
   mois?: string | null;
-  fuseau: 'Africa/Douala';
+  /** Fuseau du lieu : Douala (UTC+1), Abidjan (UTC+0) */
+  fuseau: 'Africa/Douala' | 'Africa/Abidjan';
   /** Nom de la salle ; null : inconnu */
   lieu: string | null;
   /** null tant qu'elle n'est pas confirmée */
@@ -194,6 +263,16 @@ export interface Event {
   galerieAlbum: PhotoAlbumId | null;
   /** Événement de démonstration (développement seulement) */
   demo?: boolean;
+  /** Lot 14 : fiche au gabarit propre (src/pages/events/summit/) à la place de la fiche commune */
+  gabarit?: 'summit';
+  /** Lot 14 : couverture graphique en SVG à la place d'une photo (aucune photo de l'événement : jamais de fausse photo) */
+  couverture?: 'summit';
+  /** Lot 14 : sur les cartes (liste, /accueil) : étiquette (l'organisateur) et pastille (la durée) */
+  carte?: { etiquette: string; pastille: string };
+  /** Libellé du bouton d'inscription des cartes, à la place de « S'inscrire » (« Me pré-inscrire ») */
+  libelleInscription?: string;
+  /** Lot 14 : contenu de la fiche « sommet » */
+  summit?: SummitContenu;
 }
 
 /**
@@ -505,4 +584,331 @@ const ROAD_TO_EUROPE: Event = frAll({
   galerieAlbum: null,
 });
 
-export const EVENTS: Event[] = [ROAD_TO_EUROPE, ...(SHOW_DEMO ? [DEMO] : []), JOURNEE_2026_04_25];
+/**
+ * IROKO Innovation Summit 2027 (lot 14, brief du 1er décembre 2026). Source : le document de cadrage et de briefing
+ * (FR, EN, DE), dans docs/references/evenement/summit/ : confidentiel, jamais versionné (.gitignore). Repris : la
+ * description de l'événement (sections 0 à 4) et le calendrier public (section 6). Jamais repris : le budget et sa
+ * répartition, les indicateurs chiffrés, le sponsoring, la feuille de route des 30 jours, les questions ouvertes, les
+ * signatures ; ni le nom des institutions seulement sollicitées (institutionsConfirmees reste vide tant qu'aucune n'a
+ * confirmé par écrit). Superlatifs du document retirés, le sens gardé.
+ * Faits à confirmer (docs/contenus-a-fournir.md, bloc « IROKO Innovation Summit ») : dates exactes (16 au 19 mars 2027
+ * proposés : en développement seulement), salle, intervenants, prix du pass, ouverture des candidatures.
+ * Anglais et allemand : la carte dans src/locales/events/*.json (contenu), la fiche dans src/locales/summit/*.json.
+ */
+const IROKO_SUMMIT_2027: Event = frAll({
+  slug: 'iroko-innovation-summit-2027',
+  nom: 'IROKO Innovation Summit 2027',
+  gabarit: 'summit',
+  couverture: 'summit',
+  statut: 'a-venir',
+  titre: "IROKO Innovation Summit 2027 — Côte d'Ivoire",
+  motAccent: '',
+  accroche: "Ingénierie de pointe & Propriété Intellectuelle : protéger ce que l'Afrique invente.",
+  date: null,
+  fin: null,
+  mois: '2027-03',
+  fuseau: 'Africa/Abidjan',
+  lieu: null,
+  ville: 'Abidjan',
+  pays: "Côte d'Ivoire",
+  placesRestantes: null,
+  lienInscription: '/evenements/iroko-innovation-summit-2027#preinscription',
+  libelleInscription: 'Me pré-inscrire',
+  prix: null,
+  carte: { etiquette: 'Groupe IROKO', pastille: '4 jours' },
+  photoHero: [],
+  organisateurs: [{ nom: 'IROKO Group', logo: '/logos-partenaires/iroko.webp' }],
+  pourquoi: [],
+  deroule: [],
+  activites: [],
+  tempsForts: [],
+  intervenants: [],
+  parents: { promesses: [], jamais: [] },
+  photoParents: [],
+  faq: [],
+  photoFinale: [],
+  galerieAlbum: null,
+  summit: {
+    sousTitre: "Ingénierie de pointe & Propriété Intellectuelle : protéger ce que l'Afrique invente.",
+    message: 'Concevez-le. Simulez-le. Protégez-le.',
+    datesProposees: { texte: 'Du mardi 16 au vendredi 19 mars 2027', confirme: false },
+    fiche: {
+      format: 'Sommet international, 4 jours (conférences, ateliers, clinique, B2B)',
+      lieu: "Abidjan, Côte d'Ivoire",
+      salle: 'Salle annoncée prochainement',
+      organisateur:
+        'Groupe IROKO : tous les intervenants sont des experts IROKO, chacun dans son domaine (ingénierie, propriété intellectuelle agréée OAPI, recherche universitaire en Allemagne)',
+      participants: '300 à 400 : ingénieurs, industriels, startups, artisans, étudiants, juristes, institutions',
+    },
+    synthese:
+      "L'IROKO Innovation Summit 2027 réunit l'ingénierie numérique et la protection juridique de l'innovation. Pendant 4 jours à Abidjan, il montre qu'une invention n'a de valeur durable que si elle est à la fois bien conçue et bien protégée.",
+    concept: [
+      {
+        id: 'concevoir',
+        titre: 'Concevoir',
+        texte:
+          'IROKO Engineering montre en direct comment la simulation numérique (FEA, CFD, aérodynamique, électromagnétisme, CAO) accélère la création de produits fiables, à moindre coût.',
+      },
+      {
+        id: 'proteger',
+        titre: 'Protéger',
+        texte:
+          "L'experte en propriété intellectuelle d'IROKO, agréée OAPI, montre comment transformer ces créations en actifs juridiques : la fonction d'une pièce mécanique se protège par un brevet, sa forme par un dessin ou modèle industriel.",
+      },
+      {
+        id: 'partager',
+        titre: 'Partager',
+        texte:
+          "La WAHHF Foundation ouvre l'accès gratuit aux jeunes, aux artisans et aux startups ; les experts IROKO, professeurs d'universités allemandes, apportent le transfert de technologie.",
+      },
+    ],
+    constat:
+      "En Afrique de l'Ouest, l'innovation technique existe, mais elle est rarement simulée, validée et protégée. Les inventeurs perdent leurs créations faute de dépôt ; les entreprises n'ont pas accès aux outils d'ingénierie qu'utilisent leurs concurrents européens. Le sommet réunit les deux étapes : de l'idée au prototype numérique, du prototype au titre de propriété OAPI, valable dans les 17 États membres.",
+    valeurAjoutee: [
+      'Des inventions locales validées techniquement et protégées juridiquement, donc finançables et exportables.',
+      'Un pont direct entre universités allemandes et écosystème ivoirien : écoles, industrie, startups.',
+      'Une montée en compétences gratuite pour les publics qui en sont habituellement exclus.',
+    ],
+    objectifs: [
+      {
+        id: 'business',
+        titre: 'Impact business',
+        sousTitre: "Relier l'ingénierie et la protection",
+        points: [
+          "Présenter l'offre intégrée « Ingénierie + Protection » aux industriels et aux PME ivoiriennes.",
+          'Ouvrir la voie à des missions de simulation et à des dépôts OAPI.',
+          'Signer des accords de partenariat avec des écoles et des institutions.',
+        ],
+      },
+      {
+        id: 'competences',
+        titre: 'Transfert de compétences',
+        sousTitre: 'Former, pas seulement montrer',
+        points: [
+          'Faire pratiquer les outils de simulation (FEA, CFD, CAO) à des ingénieurs et à des étudiants, en ateliers encadrés.',
+          'Sensibiliser artisans, startups et chercheurs aux réflexes de la propriété intellectuelle : confidentialité, nouveauté, dépôt avant divulgation.',
+          'Remettre des certificats de participation co-signés par IROKO et la WAHHF Foundation.',
+        ],
+      },
+      {
+        id: 'reseau',
+        titre: 'Réseautage international',
+        sousTitre: "Relier l'Allemagne et la Côte d'Ivoire",
+        points: [
+          'Créer des liens durables entre professeurs allemands, écoles d’ingénieurs et industriels ivoiriens.',
+          'Identifier des projets de recherche conjoints, des stages et des programmes d’échange.',
+          'Organiser des rendez-vous B2B ciblés entre porteurs de projets, investisseurs et partenaires techniques.',
+        ],
+      },
+    ],
+    progression: 'Comprendre (Jour 1), pratiquer (Jour 2), transmettre (Jour 3), concrétiser (Jour 4).',
+    horairesIndicatifs: true,
+    programme: [
+      {
+        id: 'j1',
+        titre: 'Ouverture',
+        devise: "De l'idée au brevet",
+        theme: "L'innovation n'existe juridiquement que lorsqu'elle est protégée.",
+        sequences: [
+          { debut: '08:00', fin: '09:00', titre: 'Accueil & accréditation', contenu: 'Remise des badges et des kits participants, café d’accueil.' },
+          { debut: '09:00', fin: '10:00', titre: "Cérémonie d'ouverture", contenu: 'Mots de bienvenue des co-organisateurs et des autorités invitées, annonce officielle de l’alliance IROKO / PI.' },
+          { debut: '10:00', fin: '10:45', titre: "Keynote 1 : « De l'idée au brevet »", contenu: 'Le parcours d’une invention : conception, validation numérique, dépôt OAPI, exploitation.' },
+          { debut: '10:45', fin: '11:15', titre: 'Pause & réseautage', contenu: 'Visite de l’espace démonstrations IROKO Engineering.' },
+          { debut: '11:15', fin: '12:00', titre: "Keynote 2 : « L'ingénierie numérique au service de l'industrie africaine »", contenu: 'Intervention d’un expert IROKO, professeur d’université allemande.' },
+          { debut: '12:00', fin: '13:30', titre: 'Déjeuner', contenu: 'Déjeuner réseautage.' },
+          { debut: '13:30', fin: '15:00', titre: 'Panel : Brevets vs Dessins & Modèles industriels', contenu: 'Experte en propriété intellectuelle, ingénieur IROKO, représentant institutionnel et industriel ivoirien.' },
+          { debut: '15:00', fin: '16:00', titre: 'Étude de cas en direct', contenu: 'Une pièce mécanique réelle analysée : ce qui relève du brevet, ce qui relève du dessin et modèle.' },
+          { debut: '16:00', fin: '17:00', titre: 'Questions-réponses & clôture de la journée', contenu: 'Synthèse par le maître de cérémonie.' },
+          { debut: '19:00', titre: 'Dîner (sur invitation)', contenu: 'Intervenants, partenaires et autorités.' },
+        ],
+        encadre: {
+          titre: 'Focus du panel',
+          texte:
+            "Une même pièce peut cumuler deux protections. Sa fonction technique (par exemple un profil d'ailette qui améliore le refroidissement) relève du brevet. Son apparence (lignes, contours, forme extérieure) relève du dessin ou modèle industriel. Message clé : ne jamais divulguer avant d'avoir déposé.",
+        },
+      },
+      {
+        id: 'j2',
+        titre: 'Focus Ingénierie',
+        devise: 'Simuler pour innover',
+        theme: 'Voir, toucher et pratiquer la simulation numérique.',
+        sequences: [
+          { debut: '08:30', fin: '09:00', titre: 'Accueil', contenu: 'Lancement de la journée technique.' },
+          { debut: '09:00', fin: '10:30', titre: 'Atelier A : FEA (analyse par éléments finis)', contenu: 'Contraintes, déformations et fatigue d’une pièce mécanique ; optimisation de matière.' },
+          { debut: '09:00', fin: '10:30', titre: 'Atelier B : CAO', contenu: 'De l’esquisse au modèle 3D paramétrique, prêt à simuler et à déposer.', parallele: true },
+          { debut: '10:30', fin: '11:00', titre: 'Pause', contenu: 'Espace démonstrations.' },
+          { debut: '11:00', fin: '12:30', titre: 'Atelier C : CFD & aérodynamique', contenu: 'Écoulements, pertes de charge, aérodynamique d’un profil ou d’un véhicule.' },
+          { debut: '11:00', fin: '12:30', titre: 'Atelier D : électromagnétisme', contenu: 'Simulation de moteurs et d’antennes, compatibilité électromagnétique.', parallele: true },
+          { debut: '12:30', fin: '14:00', titre: 'Déjeuner', contenu: 'Déjeuner réseautage.' },
+          { debut: '14:00', fin: '15:30', titre: 'Démonstrations des professeurs allemands', contenu: 'Travaux de recherche appliquée, cas industriels européens, outils et méthodes de laboratoire.' },
+          { debut: '15:30', fin: '16:45', titre: 'Table ronde Tech & PI', contenu: '« Simuler, c’est déjà prouver » : comment la simulation renforce un dossier de brevet.' },
+          { debut: '16:45', fin: '17:15', titre: 'Synthèse de la journée', contenu: 'Annonce des projets retenus pour la Clinique du Jour 3.' },
+        ],
+        encadre: {
+          titre: 'Format des ateliers',
+          texte:
+            'Groupes de 20 à 30 participants, sur inscription préalable, avec postes de travail ou démonstration projetée. Deux ateliers ont lieu en parallèle sur chaque créneau.',
+        },
+      },
+      {
+        id: 'j3',
+        titre: 'Impact social & Formations',
+        devise: "L'innovation pour tous",
+        theme: "Ouvrir les outils et les droits de l'innovation à ceux qui en sont éloignés.",
+        gratuit: true,
+        sequences: [
+          { debut: '08:30', fin: '09:00', titre: 'Accueil', contenu: 'Présentation du volet solidaire par la WAHHF Foundation.' },
+          { debut: '09:00', fin: '12:00', titre: "Clinique de l'Innovation", contenu: 'Consultations individuelles de 20 minutes : un porteur de projet face à un ingénieur IROKO et un conseil en propriété intellectuelle.' },
+          { debut: '09:00', fin: '12:00', titre: 'Formations gratuites WAHHF', contenu: 'Modules pour artisans et startups : protéger ses créations, initiation à la CAO, du savoir-faire au produit.', parallele: true },
+          { debut: '12:00', fin: '13:30', titre: 'Déjeuner', contenu: 'Déjeuner solidaire.' },
+          { debut: '13:30', fin: '15:30', titre: 'Speed-networking B2B', contenu: 'Rendez-vous de 10 minutes programmés à l’avance : startups, industriels, investisseurs, universités.' },
+          { debut: '15:30', fin: '16:30', titre: 'Pitch des jeunes innovateurs', contenu: '8 à 10 projets sélectionnés présentés devant un jury germano-ivoirien.' },
+          { debut: '16:30', fin: '17:00', titre: 'Témoignages', contenu: 'Des artisans et des entrepreneurs qui ont protégé leurs créations.' },
+        ],
+        encadre: {
+          titre: "Clinique de l'Innovation",
+          texte:
+            'Chaque porteur de projet repart avec un diagnostic écrit d’une page : faisabilité technique, protection recommandée (brevet, dessin et modèle, marque) et prochaines étapes.',
+        },
+      },
+      {
+        id: 'j4',
+        titre: 'Restitution & Clôture',
+        devise: 'Regards croisés',
+        theme: "Transformer quatre jours d'échanges en engagements concrets.",
+        sequences: [
+          { debut: '09:00', fin: '10:30', titre: 'Restitution des travaux', contenu: 'Synthèse des ateliers, de la Clinique et du B2B par les rapporteurs.' },
+          { debut: '10:30', fin: '11:00', titre: 'Annonce des lauréats', contenu: 'Résultats du pitch : accompagnement offert (simulation et dépôt de protection).' },
+          { debut: '11:00', fin: '12:30', titre: "Panel de clôture : regards croisés Allemagne / Côte d'Ivoire", contenu: 'Professeurs allemands, experts ivoiriens et institutions : coopération universitaire, industrie, protection.' },
+          { debut: '12:30', fin: '14:00', titre: 'Déjeuner', contenu: 'Déjeuner de clôture.' },
+          { debut: '14:00', fin: '15:00', titre: 'Signature des conventions', contenu: 'Accords de partenariat avec des écoles, des institutions et des entreprises.' },
+          { debut: '15:00', fin: '16:30', titre: 'Cérémonie de remise des certificats', contenu: 'Certificats co-signés IROKO / WAHHF Foundation.' },
+          { debut: '16:30', fin: '17:00', titre: 'Discours de clôture', contenu: 'La feuille de route de l’alliance et le rendez-vous de l’édition suivante.' },
+          { debut: '18:00', fin: '21:00', titre: 'Cocktail de clôture', contenu: 'Célébration, réseautage, couverture média.' },
+        ],
+      },
+    ],
+    acteurs: [
+      {
+        id: 'engineering',
+        nom: 'IROKO Engineering',
+        role: 'Vitrine technique',
+        contributions: 'Démonstrations FEA, CFD, aérodynamique, électromagnétisme et CAO ; matériel et licences ; ingénieurs animateurs.',
+        interventions: 'Espace démonstrations (Jours 1 à 4), ateliers (Jour 2), Clinique (Jour 3).',
+        points: [
+          'Quatre démonstrations compréhensibles par un non-spécialiste, par exemple la contrainte qui apparaît en couleur sur une pièce.',
+          'La pièce mécanique fil rouge du sommet, qui sert aussi à expliquer le brevet et le dessin et modèle.',
+        ],
+      },
+      {
+        id: 'pi',
+        nom: 'IROKO : expertise Propriété Intellectuelle (agréée OAPI)',
+        role: 'Caution juridique',
+        contributions: 'Keynote « De l’idée au brevet », animation du panel Brevets vs Dessins & Modèles, modules de formation, diagnostics de protection.',
+        interventions: 'Keynote et panel (Jour 1), table ronde (Jour 2), Clinique et formations (Jour 3).',
+        points: [
+          'Le droit OAPI (Accord de Bangui) expliqué simplement : brevet, dessin et modèle industriel, marque, secret.',
+          'Des fiches pratiques pour les participants : que protéger ? comment ? combien ça coûte ?',
+        ],
+      },
+      {
+        id: 'wahhf',
+        nom: 'WAHHF Foundation',
+        role: 'Volet solidaire',
+        contributions: 'Gratuité des formations, sélection et accueil des jeunes, des artisans et des startups, bourses de participation.',
+        interventions: 'Formations gratuites et pitch (Jour 3), certificats (Jour 4).',
+        points: [
+          'L’accès gratuit aux formations du Jour 3 pour les publics prioritaires.',
+          'Les appels à candidatures (artisans, startups, étudiants) et la sélection.',
+        ],
+        lien: { libelle: 'La simulation numérique solidaire', to: '/simulation' },
+      },
+      {
+        id: 'allemagne',
+        nom: "Experts IROKO venant d'Allemagne (professeurs d'université)",
+        role: 'Crédibilité internationale',
+        contributions: 'Keynote, démonstrations de recherche appliquée, jury du pitch, propositions de coopération universitaire.',
+        interventions: 'Keynote (Jour 1), démonstrations (Jour 2), jury (Jour 3), panel de clôture (Jour 4).',
+        points: [
+          'Des méthodes et des cas issus de la recherche allemande en ingénierie mécanique.',
+          'Des pistes concrètes : stages, doctorats, projets conjoints, échanges d’enseignants.',
+        ],
+      },
+      {
+        id: 'cote-ivoire',
+        nom: "Experts IROKO basés en Côte d'Ivoire",
+        role: 'Ancrage local',
+        contributions: 'Cas industriels ivoiriens, regard du terrain, mobilisation de leurs réseaux.',
+        interventions: 'Panels (Jours 1 et 4), table ronde (Jour 2).',
+        points: [],
+      },
+    ],
+    partenairesCles: [
+      { id: 'engineering', nom: 'IROKO Engineering', texte: 'Ingénierie et simulation numérique : FEA, CFD, CAO, électromagnétisme.', logo: null },
+      { id: 'wahhf', nom: 'WAHHF Foundation', texte: 'Branche sociale du groupe IROKO : volet solidaire et formations gratuites.', logo: 'wahhf' },
+      { id: 'pi', nom: 'IROKO : expertise Propriété Intellectuelle (agréée OAPI)', texte: 'Brevets, dessins et modèles industriels, marques.', logo: null },
+      { id: 'allemagne', nom: "Experts IROKO, professeurs d'universités allemandes", texte: 'Transfert de technologie.', logo: null },
+    ],
+    institutionsConfirmees: [],
+    billetterie: [
+      { id: 'pass', titre: 'Pass professionnel', jours: 'Jours 1, 2 et 4', detail: 'Prix annoncé prochainement.', prix: null, gratuit: false },
+      { id: 'jour3', titre: 'Jour 3', jours: 'Impact social & Formations', detail: 'Gratuit pour les publics WAHHF, sur candidature.', prix: null, gratuit: true },
+    ],
+    etapes: [
+      { mois: '2026-12', titre: 'Save the date', texte: 'Ouverture des pré-inscriptions.' },
+      { mois: '2027-01', titre: 'Les intervenants', texte: 'Révélation des intervenants, appel à candidatures WAHHF et pitch.' },
+      { mois: '2027-02', titre: 'Les inscriptions', texte: 'Ouverture des inscriptions aux ateliers et au B2B.' },
+      { mois: '2027-03', titre: 'Le sommet', texte: "Quatre jours à Abidjan." },
+      { mois: '2027-04', titre: 'Le bilan', texte: 'Vidéo récapitulative et rapport d’impact.' },
+    ],
+    intervenantsAVenir: [
+      { id: 'ingenierie', domaine: 'Ingénierie' },
+      { id: 'pi', domaine: 'Propriété intellectuelle' },
+      { id: 'universite', domaine: 'Université allemande' },
+      { id: 'cote-ivoire', domaine: 'Expertise ivoirienne' },
+    ],
+    faq: [
+      {
+        question: 'Qui organise le sommet ?',
+        reponse:
+          'Le groupe IROKO. Tous les intervenants sont des experts IROKO, chacun dans son domaine : ingénierie, propriété intellectuelle agréée OAPI, recherche universitaire en Allemagne. La WAHHF Foundation, branche sociale du groupe, porte le volet solidaire.',
+      },
+      {
+        question: 'Quand et où a lieu le sommet ?',
+        reponse: "En mars 2027, à Abidjan, en Côte d'Ivoire, pendant 4 jours. Les dates exactes et la salle sont annoncées prochainement.",
+      },
+      {
+        question: 'Combien coûte le pass ?',
+        reponse: 'Le pass professionnel donne accès aux Jours 1, 2 et 4. Son prix est annoncé prochainement : pré-inscrivez-vous pour être prévenu.',
+      },
+      {
+        question: 'Le Jour 3 est-il gratuit ? Pour qui ?',
+        reponse:
+          'Oui, pour les publics de la WAHHF Foundation : jeunes, artisans, startups et étudiants, sur candidature. Les appels à candidatures sont prévus en janvier 2027.',
+      },
+      {
+        question: 'Comment participer aux ateliers ?',
+        reponse:
+          'Les ateliers du Jour 2 (FEA, CAO, CFD et aérodynamique, électromagnétisme) se font en groupes de 20 à 30 participants, sur inscription préalable. Les inscriptions aux ateliers sont prévues en février 2027.',
+      },
+      {
+        question: 'Comment présenter un projet à la Clinique ou au pitch ?',
+        reponse:
+          "Par l'appel à candidatures de la WAHHF Foundation, prévu en janvier 2027. Les projets retenus pour la Clinique sont annoncés à la fin du Jour 2 ; 8 à 10 projets sont sélectionnés pour le pitch du Jour 3.",
+      },
+      {
+        question: 'Y a-t-il des certificats ?',
+        reponse: 'Oui : des certificats de participation co-signés par IROKO et la WAHHF Foundation, remis lors de la cérémonie du Jour 4.',
+      },
+    ],
+  },
+});
+
+/**
+ * Ordre « à la une » des événements à venir (lot 14) : ceux de cette liste passent d'abord, dans cet ordre, sur la page
+ * Événements et dans la section Événements de /accueil (qui n'en montre qu'un, le premier). Pour inverser : échanger
+ * les deux lignes. Les autres suivent, triés par date.
+ */
+export const A_LA_UNE: string[] = ['iroko-innovation-summit-2027', 'road-to-europe'];
+
+export const EVENTS: Event[] = [IROKO_SUMMIT_2027, ROAD_TO_EUROPE, ...(SHOW_DEMO ? [DEMO] : []), JOURNEE_2026_04_25];

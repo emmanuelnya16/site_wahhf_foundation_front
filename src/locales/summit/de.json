@@ -1,0 +1,233 @@
+{
+  "contenu": {
+    "sousTitre": "Spitzeningenieurwesen & Geistiges Eigentum: schützen, was Afrika erfindet.",
+    "message": "Entwickeln. Simulieren. Schützen.",
+    "datesProposees": { "texte": "Dienstag, 16. bis Freitag, 19. März 2027" },
+    "fiche": {
+      "format": "Internationaler Gipfel, 4 Tage (Konferenzen, Workshops, Klinik, B2B)",
+      "lieu": "Abidjan, Côte d’Ivoire",
+      "salle": "Veranstaltungsort wird in Kürze bekannt gegeben",
+      "organisateur": "IROKO-Gruppe: Alle Referenten sind IROKO-Experten, jeweils in ihrem Fachgebiet (Ingenieurwesen, OAPI-zugelassenes geistiges Eigentum, Hochschulforschung in Deutschland)",
+      "participants": "300 bis 400: Ingenieure, Industrieunternehmen, Start-ups, Handwerker, Studierende, Juristen, Institutionen"
+    },
+    "synthese": "Der IROKO Innovation Summit 2027 verbindet digitales Ingenieurwesen mit dem rechtlichen Schutz von Innovationen. Vier Tage lang zeigt er in Abidjan, dass eine Erfindung nur dann dauerhaften Wert hat, wenn sie zugleich gut konstruiert und gut geschützt ist.",
+    "concept": [
+      { "titre": "Entwickeln", "texte": "IROKO Engineering zeigt live, wie numerische Simulation (FEA, CFD, Aerodynamik, Elektromagnetik, CAD) die Entwicklung zuverlässiger Produkte beschleunigt und Kosten senkt." },
+      { "titre": "Schützen", "texte": "Die OAPI-zugelassene IP-Expertin von IROKO zeigt, wie diese Schöpfungen zu rechtlichen Vermögenswerten werden: Die Funktion eines mechanischen Bauteils wird durch ein Patent geschützt, seine Form durch ein gewerbliches Muster oder Modell." },
+      { "titre": "Teilen", "texte": "Die WAHHF Foundation öffnet jungen Menschen, Handwerkern und Start-ups den kostenlosen Zugang; IROKO-Experten, die an deutschen Universitäten lehren, bringen Technologietransfer ein." }
+    ],
+    "constat": "In Westafrika gibt es technische Innovation, doch sie wird selten simuliert, validiert und geschützt. Erfinder verlieren ihre Schöpfungen, weil sie sie nicht anmelden; Unternehmen haben keinen Zugang zu den Ingenieurwerkzeugen, die ihre europäischen Wettbewerber nutzen. Der Gipfel bringt beide Schritte zusammen: von der Idee zum digitalen Prototyp, vom Prototyp zum OAPI-Schutzrecht, gültig in allen 17 Mitgliedstaaten.",
+    "valeurAjoutee": [
+      "Lokale Erfindungen, die technisch validiert und rechtlich geschützt sind – und damit finanzierbar und exportfähig.",
+      "Eine direkte Brücke zwischen deutschen Universitäten und dem ivorischen Ökosystem: Hochschulen, Industrie, Start-ups.",
+      "Kostenlose Weiterbildung für Zielgruppen, die davon üblicherweise ausgeschlossen sind."
+    ],
+    "objectifs": [
+      {
+        "titre": "Geschäftliche Wirkung",
+        "sousTitre": "Ingenieurwesen und Schutz verbinden",
+        "points": [
+          "Das integrierte Angebot „Ingenieurwesen + Schutz“ bei ivorischen Industrieunternehmen und KMU vorstellen.",
+          "Den Weg für Simulationsaufträge und OAPI-Anmeldungen ebnen.",
+          "Partnerschaftsvereinbarungen mit Hochschulen und Institutionen unterzeichnen."
+        ]
+      },
+      {
+        "titre": "Kompetenztransfer",
+        "sousTitre": "Ausbilden, nicht nur zeigen",
+        "points": [
+          "Ingenieure und Studierende in betreuten Workshops mit Simulationswerkzeugen (FEA, CFD, CAD) üben lassen.",
+          "Handwerker, Start-ups und Forschende für IP-Grundregeln sensibilisieren: Vertraulichkeit, Neuheit, Anmeldung vor Offenlegung.",
+          "Teilnahmezertifikate ausstellen, die von IROKO und der WAHHF Foundation gemeinsam unterzeichnet sind."
+        ]
+      },
+      {
+        "titre": "Internationale Vernetzung",
+        "sousTitre": "Deutschland und die Côte d’Ivoire verbinden",
+        "points": [
+          "Dauerhafte Verbindungen zwischen deutschen Professoren, Ingenieurhochschulen und ivorischen Industrieunternehmen schaffen.",
+          "Gemeinsame Forschungsprojekte, Praktika und Austauschprogramme identifizieren.",
+          "Gezielte B2B-Termine zwischen Projektträgern, Investoren und technischen Partnern organisieren."
+        ]
+      }
+    ],
+    "progression": "Verstehen (Tag 1), üben (Tag 2), weitergeben (Tag 3), umsetzen (Tag 4).",
+    "programme": [
+      {
+        "titre": "Eröffnung",
+        "devise": "Von der Idee zum Patent",
+        "theme": "Innovation existiert rechtlich erst, wenn sie geschützt ist.",
+        "sequences": [
+          { "titre": "Empfang & Akkreditierung", "contenu": "Ausgabe der Badges und Teilnehmer-Kits, Begrüßungskaffee." },
+          { "titre": "Eröffnungszeremonie", "contenu": "Grußworte der Mitveranstalter und der geladenen Ehrengäste, offizielle Bekanntgabe der Allianz IROKO / IP." },
+          { "titre": "Keynote 1: „Von der Idee zum Patent“", "contenu": "Der Weg einer Erfindung: Entwicklung, digitale Validierung, OAPI-Anmeldung, Verwertung." },
+          { "titre": "Pause & Networking", "contenu": "Besuch des Demonstrationsbereichs von IROKO Engineering." },
+          { "titre": "Keynote 2: „Digitales Ingenieurwesen im Dienst der afrikanischen Industrie“", "contenu": "Vortrag eines IROKO-Experten, Professor an einer deutschen Universität." },
+          { "titre": "Mittagessen", "contenu": "Networking-Mittagessen." },
+          { "titre": "Podium: Patente vs. gewerbliche Muster & Modelle", "contenu": "IP-Expertin, IROKO-Ingenieur, Vertreter einer Institution und ivorischer Industrieller." },
+          { "titre": "Live-Fallstudie", "contenu": "Analyse eines realen mechanischen Bauteils: Was fällt unter das Patent, was unter Muster & Modell?" },
+          { "titre": "Fragen & Antworten, Tagesabschluss", "contenu": "Zusammenfassung durch den Moderator." },
+          { "titre": "Abendessen (auf Einladung)", "contenu": "Referenten, Partner und Ehrengäste." }
+        ],
+        "encadre": {
+          "titre": "Schwerpunkt des Podiums",
+          "texte": "Ein und dasselbe Bauteil kann zwei Schutzrechte kombinieren. Seine technische Funktion (zum Beispiel ein Rippenprofil, das die Kühlung verbessert) fällt unter das Patent. Sein Erscheinungsbild (Linien, Konturen, äußere Form) fällt unter das gewerbliche Muster oder Modell. Kernbotschaft: niemals vor der Anmeldung offenlegen."
+        }
+      },
+      {
+        "titre": "Schwerpunkt Ingenieurwesen",
+        "devise": "Simulieren, um zu innovieren",
+        "theme": "Numerische Simulation sehen, anfassen und anwenden.",
+        "sequences": [
+          { "titre": "Empfang", "contenu": "Start des Technik-Tages." },
+          { "titre": "Workshop A: FEA (Finite-Elemente-Analyse)", "contenu": "Spannungen, Verformungen und Ermüdung eines mechanischen Bauteils; Materialoptimierung." },
+          { "titre": "Workshop B: CAD", "contenu": "Von der Skizze zum parametrischen 3D-Modell, bereit für Simulation und Anmeldung." },
+          { "titre": "Pause", "contenu": "Demonstrationsbereich." },
+          { "titre": "Workshop C: CFD & Aerodynamik", "contenu": "Strömungen, Druckverluste, Aerodynamik eines Profils oder Fahrzeugs." },
+          { "titre": "Workshop D: Elektromagnetik", "contenu": "Simulation von Motoren und Antennen, elektromagnetische Verträglichkeit." },
+          { "titre": "Mittagessen", "contenu": "Networking-Mittagessen." },
+          { "titre": "Demonstrationen der deutschen Professoren", "contenu": "Angewandte Forschungsarbeiten, europäische Industriefälle, Labormethoden und -werkzeuge." },
+          { "titre": "Runder Tisch Technik & IP", "contenu": "„Simulieren heißt bereits beweisen“: Wie Simulation eine Patentanmeldung stärkt." },
+          { "titre": "Tageszusammenfassung", "contenu": "Bekanntgabe der für die Klinik an Tag 3 ausgewählten Projekte." }
+        ],
+        "encadre": {
+          "titre": "Workshop-Format",
+          "texte": "Gruppen von 20 bis 30 Teilnehmenden, mit vorheriger Anmeldung, an Arbeitsplätzen oder mit projizierter Demonstration. In jedem Zeitfenster laufen zwei Workshops parallel."
+        }
+      },
+      {
+        "titre": "Soziale Wirkung & Schulungen",
+        "devise": "Innovation für alle",
+        "theme": "Die Werkzeuge und Rechte der Innovation denen öffnen, die bisher keinen Zugang haben.",
+        "sequences": [
+          { "titre": "Empfang", "contenu": "Vorstellung des Solidaritätsprogramms durch die WAHHF Foundation." },
+          { "titre": "Innovationsklinik", "contenu": "Einzelberatungen von 20 Minuten: Ein Projektträger trifft einen IROKO-Ingenieur und einen IP-Berater." },
+          { "titre": "Kostenlose WAHHF-Schulungen", "contenu": "Module für Handwerker und Start-ups: eigene Schöpfungen schützen, Einführung in CAD, vom Know-how zum Produkt." },
+          { "titre": "Mittagessen", "contenu": "Solidarisches Mittagessen." },
+          { "titre": "B2B-Speed-Networking", "contenu": "Vorab geplante 10-Minuten-Termine: Start-ups, Industrie, Investoren, Universitäten." },
+          { "titre": "Pitch junger Innovatoren", "contenu": "8 bis 10 ausgewählte Projekte präsentieren vor einer deutsch-ivorischen Jury." },
+          { "titre": "Erfahrungsberichte", "contenu": "Handwerker und Unternehmer, die ihre Schöpfungen geschützt haben." }
+        ],
+        "encadre": {
+          "titre": "Innovationsklinik",
+          "texte": "Jeder Projektträger erhält eine einseitige schriftliche Diagnose: technische Machbarkeit, empfohlener Schutz (Patent, Muster & Modell, Marke) und nächste Schritte."
+        }
+      },
+      {
+        "titre": "Ergebnisse & Abschluss",
+        "devise": "Perspektivwechsel",
+        "theme": "Vier Tage Austausch in konkrete Verpflichtungen verwandeln.",
+        "sequences": [
+          { "titre": "Präsentation der Ergebnisse", "contenu": "Zusammenfassung der Workshops, der Klinik und des B2B durch die Berichterstatter." },
+          { "titre": "Bekanntgabe der Preisträger", "contenu": "Ergebnisse des Pitches: angebotene Begleitung (Simulation und Schutzrechtsanmeldung)." },
+          { "titre": "Abschlusspodium: Perspektivwechsel Deutschland / Côte d’Ivoire", "contenu": "Deutsche Professoren, ivorische Experten und Institutionen: Hochschulkooperation, Industrie, Schutzrechte." },
+          { "titre": "Mittagessen", "contenu": "Abschluss-Mittagessen." },
+          { "titre": "Unterzeichnung der Vereinbarungen", "contenu": "Partnerschaftsvereinbarungen mit Hochschulen, Institutionen und Unternehmen." },
+          { "titre": "Zertifikatsverleihung", "contenu": "Von IROKO / WAHHF Foundation gemeinsam unterzeichnete Zertifikate." },
+          { "titre": "Abschlussrede", "contenu": "Der Fahrplan der Allianz und der Termin der nächsten Ausgabe." },
+          { "titre": "Abschlussempfang", "contenu": "Feier, Networking, Medienberichterstattung." }
+        ]
+      }
+    ],
+    "acteurs": [
+      {
+        "role": "Technisches Schaufenster",
+        "contributions": "Demonstrationen zu FEA, CFD, Aerodynamik, Elektromagnetik und CAD; Ausstattung und Lizenzen; Ingenieure als Moderatoren.",
+        "interventions": "Demo-Bereich (Tag 1 bis 4), Workshops (Tag 2), Klinik (Tag 3).",
+        "points": [
+          "Vier Demonstrationen, die auch für Laien verständlich sind, zum Beispiel die farbig sichtbar werdende Spannung in einem Bauteil.",
+          "Das mechanische Leitbauteil des Gipfels, das auch Patent und Muster & Modell veranschaulicht."
+        ]
+      },
+      {
+        "nom": "IROKO: Expertise für Geistiges Eigentum (OAPI-zugelassen)",
+        "role": "Rechtliche Absicherung",
+        "contributions": "Keynote „Von der Idee zum Patent“, Moderation des Podiums Patente vs. Muster & Modelle, Schulungsmodule, Schutzdiagnosen.",
+        "interventions": "Keynote und Podium (Tag 1), runder Tisch (Tag 2), Klinik und Schulungen (Tag 3).",
+        "points": [
+          "Das OAPI-Recht (Abkommen von Bangui) verständlich erklärt: Patent, gewerbliches Muster & Modell, Marke, Geschäftsgeheimnis.",
+          "Praxisblätter für die Teilnehmenden: Was schützen? Wie? Was kostet es?"
+        ]
+      },
+      {
+        "role": "Solidaritätsprogramm",
+        "contributions": "Kostenlose Schulungen, Auswahl und Empfang von jungen Menschen, Handwerkern und Start-ups, Teilnahmestipendien.",
+        "interventions": "Kostenlose Schulungen und Pitch (Tag 3), Zertifikate (Tag 4).",
+        "points": [
+          "Kostenloser Zugang zu den Schulungen an Tag 3 für die vorrangigen Zielgruppen.",
+          "Die Ausschreibungen (Handwerker, Start-ups, Studierende) und die Auswahl."
+        ],
+        "lien": { "libelle": "Gemeinnützige Ingenieursimulation" }
+      },
+      {
+        "nom": "IROKO-Experten aus Deutschland (Universitätsprofessoren)",
+        "role": "Internationale Glaubwürdigkeit",
+        "contributions": "Keynote, Demonstrationen angewandter Forschung, Pitch-Jury, Vorschläge zur Hochschulkooperation.",
+        "interventions": "Keynote (Tag 1), Demonstrationen (Tag 2), Jury (Tag 3), Abschlusspodium (Tag 4).",
+        "points": [
+          "Methoden und Fälle aus der deutschen Forschung im Maschinenbau.",
+          "Konkrete Perspektiven: Praktika, Promotionen, gemeinsame Projekte, Dozentenaustausch."
+        ]
+      },
+      {
+        "nom": "IROKO-Experten mit Sitz in der Côte d’Ivoire",
+        "role": "Lokale Verankerung",
+        "contributions": "Ivorische Industriefälle, Praxisblick, Mobilisierung ihrer Netzwerke.",
+        "interventions": "Podien (Tag 1 und 4), runder Tisch (Tag 2)."
+      }
+    ],
+    "partenairesCles": [
+      { "texte": "Ingenieurwesen und numerische Simulation: FEA, CFD, CAD, Elektromagnetik." },
+      { "texte": "Sozialer Arm der IROKO-Gruppe: Solidaritätsprogramm und kostenlose Schulungen." },
+      { "nom": "IROKO: Expertise für Geistiges Eigentum (OAPI-zugelassen)", "texte": "Patente, gewerbliche Muster und Modelle, Marken." },
+      { "nom": "IROKO-Experten, Professoren deutscher Universitäten", "texte": "Technologietransfer." }
+    ],
+    "billetterie": [
+      { "titre": "Fachbesucher-Pass", "jours": "Tag 1, 2 und 4", "detail": "Preis wird in Kürze bekannt gegeben." },
+      { "titre": "Tag 3", "jours": "Soziale Wirkung & Schulungen", "detail": "Kostenlos für WAHHF-Zielgruppen, nach Bewerbung." }
+    ],
+    "etapes": [
+      { "titre": "Save the Date", "texte": "Start der Voranmeldung." },
+      { "titre": "Die Referenten", "texte": "Vorstellung der Referenten, Ausschreibungen für WAHHF und Pitch." },
+      { "titre": "Die Anmeldungen", "texte": "Öffnung der Anmeldung für Workshops und B2B." },
+      { "titre": "Der Gipfel", "texte": "Vier Tage in Abidjan." },
+      { "titre": "Die Bilanz", "texte": "Rückblick-Video und Wirkungsbericht." }
+    ],
+    "intervenantsAVenir": [
+      { "domaine": "Ingenieurwesen" },
+      { "domaine": "Geistiges Eigentum" },
+      { "domaine": "Deutsche Universität" },
+      { "domaine": "Ivorische Expertise" }
+    ],
+    "faq": [
+      {
+        "question": "Wer organisiert den Gipfel?",
+        "reponse": "Die IROKO-Gruppe. Alle Referenten sind IROKO-Experten, jeweils in ihrem Fachgebiet: Ingenieurwesen, OAPI-zugelassenes geistiges Eigentum, Hochschulforschung in Deutschland. Die WAHHF Foundation, der soziale Arm der Gruppe, trägt das Solidaritätsprogramm."
+      },
+      {
+        "question": "Wann und wo findet der Gipfel statt?",
+        "reponse": "Im März 2027 in Abidjan, Côte d’Ivoire, an 4 Tagen. Die genauen Termine und der Veranstaltungsort werden in Kürze bekannt gegeben."
+      },
+      {
+        "question": "Was kostet der Pass?",
+        "reponse": "Der Fachbesucher-Pass gilt für Tag 1, 2 und 4. Sein Preis wird in Kürze bekannt gegeben: Melden Sie sich vorab an, um informiert zu werden."
+      },
+      {
+        "question": "Ist Tag 3 kostenlos? Für wen?",
+        "reponse": "Ja, für die Zielgruppen der WAHHF Foundation: junge Menschen, Handwerker, Start-ups und Studierende, nach Bewerbung. Die Ausschreibungen sind für Januar 2027 geplant."
+      },
+      {
+        "question": "Wie kann ich an den Workshops teilnehmen?",
+        "reponse": "Die Workshops an Tag 2 (FEA, CAD, CFD und Aerodynamik, Elektromagnetik) finden in Gruppen von 20 bis 30 Teilnehmenden statt, mit vorheriger Anmeldung. Die Anmeldung zu den Workshops ist für Februar 2027 geplant."
+      },
+      {
+        "question": "Wie kann ich ein Projekt in der Klinik oder beim Pitch vorstellen?",
+        "reponse": "Über die Ausschreibung der WAHHF Foundation, die für Januar 2027 geplant ist. Die für die Klinik ausgewählten Projekte werden am Ende von Tag 2 bekannt gegeben; 8 bis 10 Projekte werden für den Pitch an Tag 3 ausgewählt."
+      },
+      {
+        "question": "Gibt es Zertifikate?",
+        "reponse": "Ja: Teilnahmezertifikate, gemeinsam unterzeichnet von IROKO und der WAHHF Foundation, die bei der Zeremonie an Tag 4 überreicht werden."
+      }
+    ]
+  }
+}

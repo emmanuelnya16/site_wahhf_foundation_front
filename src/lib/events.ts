@@ -1,6 +1,6 @@
 import type { TFunction } from 'i18next';
 import i18n from '../i18n';
-import { EVENTS, type Event, type EventDomain, type EventSectionKey, type EventSectionText, type EventStatus } from '../data/events';
+import { A_LA_UNE, EVENTS, type Event, type EventDomain, type EventSectionKey, type EventSectionText, type EventStatus } from '../data/events';
 import { photoOrFallback } from './photos';
 import { INTL_LOCALE, langOf, merge } from './localize';
 import type { CatalogPhoto } from '../data/photos';
@@ -50,9 +50,20 @@ const startOf = (e: Event, missing: number) => {
   return debut ? Date.parse(debut) : missing;
 };
 
-/** Tous les événements, le plus proche d'abord pour ceux à venir, le plus récent d'abord pour les passés. */
+/** Rang « à la une » (A_LA_UNE, src/data/events.ts) : ceux de la liste d'abord, dans son ordre ; les autres ensuite */
+const rangUne = (e: Event) => {
+  const i = A_LA_UNE.indexOf(e.slug);
+  return i < 0 ? A_LA_UNE.length : i;
+};
+
+/**
+ * Tous les événements : à venir, ceux « à la une » d'abord (lot 14), puis le plus proche ; passés, le plus récent
+ * d'abord.
+ */
 export function upcomingEvents(now = Date.now()) {
-  return EVENTS.filter((e) => eventStatus(e, now) === 'a-venir').sort((a, b) => startOf(a, Infinity) - startOf(b, Infinity));
+  return EVENTS.filter((e) => eventStatus(e, now) === 'a-venir').sort(
+    (a, b) => rangUne(a) - rangUne(b) || startOf(a, Infinity) - startOf(b, Infinity)
+  );
 }
 export function pastEvents(now = Date.now()) {
   return EVENTS.filter((e) => eventStatus(e, now) === 'passe').sort((a, b) => startOf(b, -Infinity) - startOf(a, -Infinity));

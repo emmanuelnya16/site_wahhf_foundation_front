@@ -142,6 +142,15 @@
     "moisSansVille": "Im {{mois}} in {{pays}}; die genauen Termine und die Stadt werden in Kürze bekannt gegeben."
   },
   "contenu": {
+    "iroko-innovation-summit-2027": {
+      "titre": "IROKO Innovation Summit 2027 — Côte d’Ivoire",
+      "accroche": "Spitzeningenieurwesen & Geistiges Eigentum: schützen, was Afrika erfindet.",
+      "carte": {
+        "etiquette": "IROKO-Gruppe",
+        "pastille": "4 Tage"
+      },
+      "libelleInscription": "Vorab anmelden"
+    },
     "road-to-europe": {
       "bandeauLabel": "Die 10 Länder von Road to Europe",
       "pastille": {
