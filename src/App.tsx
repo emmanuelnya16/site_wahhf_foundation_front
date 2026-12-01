@@ -1,4 +1,4 @@
-import { lazy, Suspense, type ComponentType } from 'react';
+import { lazy, Suspense, useEffect, type ComponentType } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 // framer-motion : le même paquet que motion/react (14.14), importé sans passer par le fichier d'entrée de motion/react,
 // qui embarque toujours motion.div complet : le premier chargement n'a que m, AnimatePresence et LazyMotion (lot 7).
@@ -7,7 +7,7 @@ import { loadMotionFeatures } from './lib/motionEngine';
 import Layout from './components/Layout';
 import PageTransition, { routeKey } from './effects/PageTransition';
 import ChunkErrorBoundary from './components/wahhf/ChunkErrorBoundary';
-// L'ancien accueil (src/pages/Home.tsx) reste dans le code, mais / mène désormais à /accueil (26 novembre 2026).
+// / : à l'ouverture du site, la page Accueil ; au clic sur le logo, l'ancien accueil, Home (voir Racine, plus bas).
 import { bundlesReady } from './i18n';
 
 /**
@@ -62,6 +62,23 @@ const NotFoundPage = page(() => import('./pages/NotFoundPage'));
 const ContactPage = page(() => import('./pages/ContactPage'));
 const VkiBusiness = page(() => import('./pages/VkiBusiness'));
 
+/** L'ancien accueil : on y arrive en cliquant sur le logo (en-tête, menu mobile, pied de page) */
+const Home = page(() => import('./pages/Home'));
+
+/**
+ * Faux tant que l'application n'a pas fini son premier affichage. Le premier affichage, c'est l'ouverture du site :
+ * adresse tapée, lien venu d'ailleurs ou actualisation de la page.
+ */
+const demarrage = { fini: false };
+
+/**
+ * « / » (demande du 28 novembre 2026) : à l'ouverture du site ou à l'actualisation, la page Accueil (/accueil) ; une
+ * fois sur le site, le logo mène à « / », qui affiche alors Home, l'ancien accueil.
+ */
+function Racine() {
+  return demarrage.fini ? <Home /> : <Navigate to="/accueil" replace />;
+}
+
 /** Espace réservé pendant le chargement d'une page : garde la hauteur, aucun saut de mise en page. */
 function PageFallback() {
   return <div className="min-h-screen" aria-busy="true" />;
@@ -73,6 +90,10 @@ function PageFallback() {
  */
 function AppRoutes() {
   const location = useLocation();
+  // Le premier affichage est fait : la prochaine visite de « / » (par le logo) montre Home
+  useEffect(() => {
+    demarrage.fini = true;
+  }, []);
   return (
     // Filet : une page qui ne se télécharge pas affiche « Réessayer » au lieu d'une page blanche
     <ChunkErrorBoundary key={routeKey(location.pathname)} variant="page">
@@ -82,7 +103,7 @@ function AppRoutes() {
         {/* =================================================================
             ROUTES PRINCIPALES WAHHF FOUNDATION (PROMPT 1 & PROMPT 2)
            ================================================================= */}
-        <Route path="/" element={<Navigate to="/accueil" replace />} />
+        <Route path="/" element={<Racine />} />
         <Route path="/accueil" element={<AccueilPage />} />
         <Route path="/qui-sommes-nous" element={<QuiSommesNousPage />} />
         <Route path="/nos-actions" element={<NosActionsPage />} />

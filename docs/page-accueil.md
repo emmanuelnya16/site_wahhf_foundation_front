@@ -1,6 +1,6 @@
 # Page Accueil (/accueil)
 
-La nouvelle page d'accueil, construite à côté de l'ancien accueil. Depuis le 26 novembre 2026, / mène à /accueil (redirection dans `src/App.tsx`) ; l'ancien accueil reste dans le code (`src/pages/Home.tsx`), il n'est plus affiché. Ce guide dit où se trouve chaque section et comment mettre à jour ce qui dépend de la fondation. Le détail du design est dans `docs/design-contract.md` (§16).
+La nouvelle page d'accueil, construite à côté de l'ancien accueil. À l'ouverture du site et à l'actualisation, / mène à /accueil (redirection dans `src/App.tsx`, composant `Racine`). Une fois sur le site, le logo mène à /, qui affiche l'ancien accueil (`src/pages/Home.tsx`) : demande de la fondation du 28 novembre 2026. Ce guide dit où se trouve chaque section et comment mettre à jour ce qui dépend de la fondation. Le détail du design est dans `docs/design-contract.md` (§16).
 
 ## Les 12 sections
 
@@ -82,14 +82,16 @@ Le compte à rebours, la page d'éphéméride et les liens se mettent à jour se
 
 ## Ajouter un partenaire
 
-Fichier : `src/data/partners.ts`. Aujourd'hui, quatre partenaires s'affichent : IROKO Group, CRTV, L'Eldorado Digital Academy et Wahhf bio délices (logos donnés le 26 novembre 2026), sans lien ni pays tant qu'ils ne sont pas confirmés (question 212).
+Fichier : `src/data/partners.ts`. Aujourd'hui, sept partenaires s'affichent, sans lien ni pays tant qu'ils ne sont pas confirmés (question 212) :
+- IROKO Group, CRTV, L'Eldorado Digital Academy et Wahhf bio délices (logos donnés le 26 novembre 2026) ;
+- Nsayi App, Nsayi Event et Womens Amputee Football Association-Cameroon (logos donnés le 28 novembre 2026).
 
 1. Ajoutez une ligne : `{ id: 'goethe', nom: 'Goethe-Institut', logo: '/logos-partenaires/goethe.webp', lien: 'https://…', pays: 'Allemagne', confirme: false }`.
 2. Logo : à partir du fichier fourni (SVG, ou PNG d'au moins 400 px de large sur fond transparent), un WebP de 160 px de haut dans `public/logos-partenaires/`. Il s'affiche en niveaux de gris, en couleur au survol. Sans logo (`logo: null`), la carte montre le nom en texte.
 3. Lien : seulement le site officiel confirmé ; sinon `lien: null`, et la carte n'est pas un lien.
 4. Passez `confirme: true` quand la fondation a confirmé le partenariat et l'accord pour l'afficher. Avant, il ne s'affiche qu'en développement.
 
-Moins de 6 partenaires : une grille fixe centrée. À partir de 6, les logos défilent sur deux rangées en sens opposés ; la bande s'arrête au survol, au focus, au bouton pause du site, hors de l'écran et en mouvement réduit.
+Moins de 6 partenaires : une grille fixe centrée. À partir de 6, les logos défilent sur deux rangées en sens opposés ; la bande s'arrête au survol, au focus, au bouton pause du site, hors de l'écran et en mouvement réduit. Chaque moitié de la boucle compte au moins 5 cartes, pour rester plus large que la rangée visible (744 px au plus) : une rangée plus courte est répétée. Les répétitions sont cachées aux lecteurs d'écran, au clavier et en mouvement réduit.
 
 ## Mettre le film en ligne
 
@@ -149,4 +151,4 @@ Numéros de `docs/contenus-a-fournir.md` :
 - **Direction :** 145 : l'orthographe des noms (celle de Christian Willberg est confirmée) ; 144 et 149 : portraits et accords écrits (en attendant, les initiales).
 - **Partenaires :** 212 : la liste, les logos, les liens, les pays et l'accord pour les afficher.
 - **Nom de la fondation :** 170 : le nom complet officiel derrière WAHHF (en attendant, « WAHHF Foundation » seulement).
-- **Mise en ligne :** 188 : / mène à /accueil depuis le 26 novembre 2026 ; reste à décider quand retirer l'ancien accueil du code.
+- **Mise en ligne :** 188 : à l'ouverture du site, / mène à /accueil ; le logo mène à l'ancien accueil (28 novembre 2026). Reste à décider quand retirer l'ancien accueil du code.
