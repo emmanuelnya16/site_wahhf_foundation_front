@@ -3703,7 +3703,8 @@ a.ac-partenaire:focus-visible .ac-partenaire-legende {
     flex-wrap: wrap;
     padding-right: 0;
   }
-  .is-bande .is-copie {
+  .is-bande .is-copie,
+  .is-bande .ac-partenaires-liste > li[aria-hidden='true'] {
     display: none;
   }
 }

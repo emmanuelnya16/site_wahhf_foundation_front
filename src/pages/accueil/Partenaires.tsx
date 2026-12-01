@@ -10,6 +10,13 @@ import Entree from './Entree';
 const delai = (i: number) => ({ '--delai': `${(i * 0.06).toFixed(2)}s` }) as CSSProperties;
 
 /**
+ * Bande : chaque moitié de la boucle doit être plus large que la rangée visible (744 px au plus), sinon un vide passe à
+ * droite. Une carte fait 184 px avec son écart : il en faut au moins 5 par moitié. Une rangée plus courte est répétée ;
+ * les répétitions sont décoratives (cachées aux lecteurs d'écran et au clavier), le vrai contenu n'est lu qu'une fois.
+ */
+const CARTES_PAR_MOITIE = 5;
+
+/**
  * Une carte coin feuille : le logo en niveaux de gris (en couleur au survol) et le nom du partenaire dessous, ou le nom
  * seul, en grand, s'il n'y a pas encore de logo. Le nom est écrit : le logo n'a pas besoin de texte alternatif.
  * Un lien vers le site du partenaire seulement s'il est confirmé (nouvel onglet, dit dans le nom du lien).
@@ -66,28 +73,41 @@ export default function Partenaires() {
         </div>
 
         <Entree className={cn('ac-partenaires-logos', bande && 'is-bande')}>
-          {rangees.map((rangee, r) => (
-            <div key={r} className={cn('ac-partenaires-rangee', r === 1 && 'is-inverse')}>
-              <div className="ac-partenaires-piste">
-                <ul className="ac-partenaires-liste">
-                  {rangee.map((p, i) => (
-                    <li key={p.id} className="ac-app" style={delai(r + i * rangees.length)}>
-                      <Carte partenaire={p} />
-                    </li>
-                  ))}
-                </ul>
-                {bande && (
-                  <ul className="ac-partenaires-liste is-copie" aria-hidden="true">
-                    {rangee.map((p, i) => (
-                      <li key={p.id} className="ac-app" style={delai(r + (i + rangee.length) * rangees.length)}>
-                        <Carte partenaire={p} decor />
-                      </li>
-                    ))}
+          {rangees.map((rangee, r) => {
+            // La moitié de la boucle : la rangée, répétée jusqu'à 5 cartes au moins (bande seulement)
+            const tours = bande ? Math.max(1, Math.ceil(CARTES_PAR_MOITIE / rangee.length)) : 1;
+            const moitie = Array.from({ length: tours }, () => rangee).flat();
+            return (
+              <div key={r} className={cn('ac-partenaires-rangee', r === 1 && 'is-inverse')}>
+                <div className="ac-partenaires-piste">
+                  <ul className="ac-partenaires-liste">
+                    {moitie.map((p, i) => {
+                      const repetition = i >= rangee.length;
+                      return (
+                        <li
+                          key={`${p.id}-${i}`}
+                          className="ac-app"
+                          style={delai(r + i * rangees.length)}
+                          aria-hidden={repetition || undefined}
+                        >
+                          <Carte partenaire={p} decor={repetition} />
+                        </li>
+                      );
+                    })}
                   </ul>
-                )}
+                  {bande && (
+                    <ul className="ac-partenaires-liste is-copie" aria-hidden="true">
+                      {moitie.map((p, i) => (
+                        <li key={`${p.id}-${i}`} className="ac-app" style={delai(r + (i + moitie.length) * rangees.length)}>
+                          <Carte partenaire={p} decor />
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </Entree>
 
         <aside className="ac-partenaires-encadre" aria-labelledby="ac-partenaires-devenir">

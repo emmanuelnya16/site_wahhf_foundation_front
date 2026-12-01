@@ -32,6 +32,18 @@ export const PARTENAIRES: Partenaire[] = [
   { id: 'crtv', nom: 'CRTV', logo: '/logos-partenaires/crtv.webp', lien: null, pays: null, confirme: true },
   { id: 'eldorado', nom: 'L’Eldorado Digital Academy', logo: '/logos-partenaires/eldorado.webp', lien: null, pays: null, confirme: true },
   { id: 'wahhf-bio-delices', nom: 'Wahhf bio délices', logo: '/logos-partenaires/wahhf-bio-delices.webp', lien: null, pays: null, confirme: true },
+  // Logos donnés le 27 novembre 2026 (dossier logo_partenaire/). Noms lus sur les logos ; nom exact, site et pays à
+  // confirmer, logo plus grand pour Nsayi Event (128 px) (question 212)
+  { id: 'nsayi-app', nom: 'Nsayi App', logo: '/logos-partenaires/nsayi-app.webp', lien: null, pays: null, confirme: true },
+  { id: 'nsayi-event', nom: 'Nsayi Event', logo: '/logos-partenaires/nsayi-event.webp', lien: null, pays: null, confirme: true },
+  {
+    id: 'womens-amputee-football-cameroon',
+    nom: 'Womens Amputee Football Association-Cameroon',
+    logo: '/logos-partenaires/womens-amputee-football-cameroon.webp',
+    lien: null,
+    pays: null,
+    confirme: true,
+  },
 ];
 
 /** Les partenaires affichés : confirmés en ligne, tous en développement. */
