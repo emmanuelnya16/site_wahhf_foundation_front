@@ -46,7 +46,7 @@ Ces composants n'ont reçu que des réglages facultatifs, sans effet sur les aut
 | 4 | La boîte (signature) | **nouveau** : `solarbox/Boite.tsx` | La vision, puis la scène : la liste (numéro, nom, phrase) et la SolarBox dessinée, qui s'ouvre au défilement ; « Illustration de principe » | sauge |
 | 5 | Ce qu'elle pourra alimenter | `Activities` (variante sans photo) | 4 cartes : une école, un centre de santé, un village, un jeune entrepreneur ; chacune mène au domaine de la fondation | brume |
 | 6 | Les jeunes | `Parents`, avec son lien | Texte court, lien « Découvrir l'entrepreneuriat des jeunes », carte de coches « Ce que le projet veut leur apporter ». En ligne, pas de photo (question 243) | brume |
-| 7 | Qui porte le projet | `Support`, avec les logos | Carte soleil « Porté par » IROKO Ventures (logo, sans lien : question 241). Carte nuit « Présenté avec » WAHHF Foundation (logo, lien vers Qui sommes-nous) | brume |
+| 7 | Qui porte le projet | `Support`, avec les logos | Carte soleil « Porté par » IROKO Ventures (son logo ; sans lien, question 241). Carte nuit « Présenté avec » WAHHF Foundation (logo, lien vers Qui sommes-nous) | brume |
 | 8 | Le chemin | `Schedule` (frise remplie au défilement) | Un prototype → un premier site pilote → d'autres lieux, sans dates | sauge |
 | — | Programme (à confirmer) | `Program` | En développement seulement : présentation, démonstration d'un prototype, échanges | nuit |
 | 9 | Être prévenu | `summit/PreInscription` | Nom, e-mail, WhatsApp, profil (école, centre de santé, collectivité, entrepreneur, partenaire, autre), consentement. Le même envoi que Contact : WhatsApp ou e-mail préparé | brume |
@@ -86,7 +86,7 @@ Toutes les réponses se reportent dans `src/data/events.ts`, sur l'objet `SOLARB
 - **Lieu** : `lieu`, `ville`, `pays` ; le ticket « Lieu » et les cartes les affichent dès que `pays` est rempli.
 - **Programme** : `solarbox.programme.confirme = true`, après avoir ajusté les trois temps. La section nuit s'affiche alors en ligne.
 - **Rôle de WAHHF Foundation** : `solarbox.roles.wahhfDetail.confirme = true` ajoute le volet solidaire au texte de la carte « Présenté avec ».
-- **Logo d'IROKO Ventures** : remplacer l'adresse du logo dans `organisateurs` ; le ticket « Porté par » et la carte le reprennent.
+- **Logo d'IROKO Ventures** (fait au lot 15 bis) : `public/logos-partenaires/iroko-ventures.svg`, déclaré dans `organisateurs`. Le ticket « Porté par » et la carte le reprennent. C'est une copie de `IROKO-10-ventures.svg` (dossier des logos des pôles IROKO, à ne jamais modifier), nettoyée par SVGO 4 : préréglage par défaut sans `mergePaths` ni `convertPathData`, attributs `pathLength` retirés (ils ne servent qu'aux animations du site IROKO). Le rendu est identique au pixel près à l'original ; le SVG garde ses dimensions (1 254 × 1 340) et son `viewBox`. Pour un nouveau logo : refaire la copie de la même façon, ou changer l'adresse dans `organisateurs`.
 - **Page SolarBox d'IROKO** : la carte « IROKO Ventures » est construite dans `useVue` (`SolarBoxSheet.tsx`). Lui ajouter `to: 'https://…'`.
 - **Photo des jeunes** : un repère du catalogue publiable dans `photoParents`.
 - **Traductions** : chaque texte changé en français se reporte dans `contenu.solarbox` de `src/locales/events/en.json` et `de.json`. Les tableaux s'y suivent dans le même ordre que le français.
@@ -130,3 +130,7 @@ Puis lancer `npm run check` (les trois langues sont exigées) et `npm run i18n:r
   - la fiche complète à 1 440 et 390 px, en clair (FR) et en sombre (DE), en mouvement réduit (la boîte ouverte) ;
   - la boîte en 4 étapes d'ouverture, à 1 440 px (clair, FR) et à 390 px (sombre, DE) ;
   - l'en-tête ; la carte sur la liste et sur /accueil.
+
+## Lot 15 bis (5 décembre 2026)
+
+- **Logo d'IROKO Ventures** : il remplace celui du groupe sur la carte « IROKO Ventures » et dans le ticket « Porté par » (question 241). Vérifié en build de production à 390 et 1 440 px, en clair et en sombre : le logo se charge (affiché sur 44 px dans la carte, 36 px dans le ticket, sur sa pastille papier), la carte n'est pas un lien, aucune couleur violette ou orange hors du logo dans la section et les tickets, aucun défilement horizontal, console propre. Captures : `docs/references/solarbox-captures/logo-ventures-*.jpg`.

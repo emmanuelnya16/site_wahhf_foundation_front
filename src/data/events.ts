@@ -974,7 +974,8 @@ const SOLARBOX: Event = frAll({
   // Image d'illustration jointe au brief du lot 15 (src/data/visuels.ts) : jamais une photo de l'événement
   photoHero: ['visuel-solarbox'],
   organisateurs: [
-    { nom: 'IROKO Ventures', logo: '/logos-partenaires/iroko.webp' },
+    // Le logo propre à IROKO Ventures (question 241, lot 15 bis) : copie nettoyée par SVGO de IROKO-10-ventures.svg
+    { nom: 'IROKO Ventures', logo: '/logos-partenaires/iroko-ventures.svg' },
     { nom: 'WAHHF Foundation', logo: 'wahhf' },
   ],
   pourquoi: [],
