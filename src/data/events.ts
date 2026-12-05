@@ -1059,7 +1059,7 @@ const SOLARBOX: Event = frAll({
       etapes: [
         { titre: 'Un prototype', texte: 'Construire une première boîte et la mettre à l’essai.' },
         { titre: 'Un premier site pilote', texte: "Installer une boîte dans un premier lieu et observer ce qu'elle change au quotidien." },
-        { titre: "D'autres lieux", texte: "Installer d'autres boîtes, là où elles seront le plus utiles." },
+        { titre: "D'autres lieux", texte: "Installer d'autres boîtes, là où elles répondront à un besoin." },
       ],
     },
     programme: {

@@ -6,7 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { CalendarDays, MapPin, Presentation } from 'lucide-react';
 import SEO from '../../../components/wahhf/SEO';
 import type { Event, EventGuideCard, EventSupportCard, SolarBoxContenu } from '../../../data/events';
-import { DOMAIN_LINKS, eventStatus } from '../../../lib/events';
+import { DOMAIN_LINKS, eventStatus, eventWhen, isShown } from '../../../lib/events';
 import { langOf } from '../../../lib/localize';
 import { cn } from '../../../lib/utils';
 import { AfterFirstDisplay, EventsFrise } from '../../../effects/DeferredMotion';
@@ -76,16 +76,20 @@ function useVue(event: Event, sb: SolarBoxContenu): Event {
 }
 
 /**
- * La fiche pratique du hero, en tickets (la forme des tickets de /accueil, jetons des pages Événements) : type, date,
- * lieu (annoncés prochainement), porté par (le logo d'IROKO Ventures).
+ * La fiche pratique du hero, en tickets (la forme des tickets de /accueil, jetons des pages Événements) : type, date et
+ * lieu (« annoncé prochainement » tant qu'ils ne sont pas dans les données), porté par (le logo d'IROKO Ventures).
  */
 function Tickets({ event, sb }: { event: Event; sb: SolarBoxContenu }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const logo = event.organisateurs.find((o) => o.nom === sb.porteur)?.logo;
+  const quand = event.date || event.mois ? eventWhen(event, i18n.language, t) : t('events.faits.dateProchainement');
+  const ou = event.pays
+    ? [event.lieu, isShown(event.ville) ? event.ville : null, event.pays].filter(Boolean).join(', ')
+    : t('events.faits.lieuProchainement');
   const tickets = [
     { cle: 'type', icone: <Presentation />, valeur: sb.type },
-    { cle: 'date', icone: <CalendarDays />, valeur: t('events.faits.dateProchainement') },
-    { cle: 'lieu', icone: <MapPin />, valeur: t('events.faits.lieuProchainement') },
+    { cle: 'date', icone: <CalendarDays />, valeur: quand },
+    { cle: 'lieu', icone: <MapPin />, valeur: ou },
     { cle: 'porte', icone: logo ? <img src={logo} alt="" width={40} height={40} /> : <Presentation />, valeur: sb.porteur },
   ];
   return (

@@ -1299,7 +1299,7 @@ Fichier : `src/locales/events/de.json` (395 textes, dont 25 à relire).
 |  | `contenu.solarbox.solarbox.chemin.etapes[1].titre` | Un premier site pilote | Ein erster Pilotstandort |
 |  | `contenu.solarbox.solarbox.chemin.etapes[1].texte` | Installer une boîte dans un premier lieu et observer ce qu’elle change au quotidien. | Eine Box an einem ersten Ort aufstellen und beobachten, was sie im Alltag verändert. |
 |  | `contenu.solarbox.solarbox.chemin.etapes[2].titre` | D’autres lieux | Weitere Orte |
-|  | `contenu.solarbox.solarbox.chemin.etapes[2].texte` | Installer d’autres boîtes, là où elles seront le plus utiles. | Weitere Boxen aufstellen, dort, wo sie am meisten nützen. |
+|  | `contenu.solarbox.solarbox.chemin.etapes[2].texte` | Installer d’autres boîtes, là où elles répondront à un besoin. | Weitere Boxen aufstellen, dort, wo sie gebraucht werden. |
 |  | `contenu.solarbox.solarbox.programme.surtitre` | Le programme | Das Programm |
 |  | `contenu.solarbox.solarbox.programme.titre` | La présentation<br>en un coup d’œil | Die Vorstellung<br>auf einen Blick |
 |  | `contenu.solarbox.solarbox.programme.intro` | Programme proposé, à confirmer. | Vorgeschlagenes Programm, noch zu bestätigen. |
