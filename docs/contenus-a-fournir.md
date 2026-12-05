@@ -565,3 +565,35 @@ La fiche /evenements/iroko-innovation-summit-2027 reprend le document de cadrage
 232. Pré-inscriptions : à quelle adresse doivent-elles arriver, et qui y répond ? Le formulaire prépare aujourd'hui un message WhatsApp ou e-mail vers les coordonnées de la fondation (+49 1521 8956743, contact@wahhf-foundation.org) ; le site n'envoie aucun formulaire lui-même (voir la question 223).
 233. Noms exacts des partenaires clés tels qu'ils doivent s'écrire : « IROKO Engineering », « IROKO : expertise Propriété Intellectuelle (agréée OAPI) », « Experts IROKO, professeurs d'universités allemandes ». Logos de IROKO Engineering et de l'expertise PI, si vous voulez les afficher.
 234. Le visuel envoyé le 1er décembre 2026 (skyline d'Abidjan, pièce à ailettes en simulation, certificat) est en ligne sur la fiche et sur les cartes, marqué « Visuel d'illustration ». C'est une image de synthèse : les textes du certificat et des écrans sont illisibles, et l'échelle de couleurs de la simulation contient du violet. Pouvez-vous confirmer que vous avez le droit de l'utiliser, et qu'elle peut rester telle quelle jusqu'à ce que des photos du sommet la remplacent ?
+
+## SolarBox (lot 15, 5 décembre 2026)
+
+La fiche /evenements/solarbox présente un projet en préparation, porté par IROKO Ventures et présenté avec WAHHF Foundation. Aucun fait n'est inventé : ce qui manque s'écrit « annoncé prochainement » ou ne s'affiche pas. Les réponses se reportent dans `src/data/events.ts` (`SOLARBOX`), voir docs/page-solarbox.md, « Confirmer un fait ».
+
+### Textes à relire par IROKO Ventures et la fondation (affichés en ligne)
+
+Ce sont des intentions, écrites au futur ou au conditionnel, jamais des résultats. Anglais et allemand : docs/traductions-de-a-relire.md (clés `contenu.solarbox…`).
+
+- **Nom** : « SolarBox — l'énergie solaire, prête à poser ». Étiquette : « Projet IROKO Ventures · présenté avec WAHHF Foundation ». Sur les cartes : « IROKO Ventures × WAHHF », « Présentation du projet ».
+- **Phrase d'accroche** : « Un projet pour apporter l'énergie solaire là où le réseau n'arrive pas. »
+- **Le constat** : « Dans beaucoup de villages, d'écoles et de centres de santé en Afrique, l'électricité manque ou coupe souvent. » Trois cartes : « La nuit sans lumière » (sans lumière, on étudie moins le soir) ; « Les médicaments sans froid » (sans froid, on conserve mal les médicaments) ; « Le téléphone sans recharge » (on ne recharge pas son téléphone, on ne travaille pas sur un ordinateur).
+- **La vision** : « SolarBox veut apporter une énergie propre et autonome là où le réseau n'arrive pas, sous la forme d'une boîte prête à poser : des panneaux solaires sur le toit, des batteries pour la nuit, et à l'intérieur ce qu'il faut pour éclairer, recharger et faire fonctionner des appareils utiles. »
+- **La boîte** (illustration de principe) : Panneaux solaires · Batteries · Prises et recharge · Éclairage · Ce qu'elle alimente, chacun avec une ligne d'explication.
+- **Ce qu'elle pourra alimenter** : une école (lumière, ordinateurs, coin numérique) ; un centre de santé (lumière, froid pour les médicaments et les vaccins) ; un village (point de recharge, éclairage d'un lieu commun) ; un jeune entrepreneur (atelier, petit commerce, service de recharge). Chaque carte mène au domaine de la fondation : Éducation, Santé, Environnement, Entrepreneuriat des jeunes.
+- **Les jeunes au cœur du projet** : « SolarBox veut former des jeunes à l'installation, à l'entretien et à la gestion des boîtes, pour que l'énergie crée aussi des emplois locaux. »
+- **Qui porte le projet** : « Le projet SolarBox est porté par IROKO Ventures, du groupe IROKO. » ; « La branche sociale du groupe IROKO présentera SolarBox avec IROKO Ventures. »
+- **Le chemin** (sans dates) : un prototype → un premier site pilote → d'autres lieux.
+- **Questions fréquentes** : cinq réponses prudentes (qu'est-ce que SolarBox, qui le porte, quand et où, proposer un lieu, soutenir le projet).
+
+### Questions
+
+235. Date de la présentation. En ligne : « Date annoncée prochainement », sans compte à rebours. Le compte à rebours ne s'affichera qu'avec une date confirmée.
+236. Lieu de la présentation (salle, ville, pays) et l'accord pour l'afficher. En ligne : « Lieu annoncé prochainement ».
+237. Programme de la présentation. Proposé dans le brief, affiché en développement seulement : présentation du projet, démonstration d'un prototype, échanges avec le public. Existe-t-il déjà un prototype à montrer ?
+238. Rôle de WAHHF Foundation. En ligne, seulement « présenté avec WAHHF Foundation ». Le rôle détaillé (le volet solidaire : choix des lieux d'intérêt général, formation des jeunes, suivi) reste en développement tant qu'IROKO Ventures et la fondation ne l'ont pas confirmé.
+239. Chiffres : puissance, autonomie, nombre de boîtes, prix, nombre de bénéficiaires. Aucun n'est affiché ; à fournir seulement s'ils sont établis.
+240. Partenaires et sites pilotes : aucun n'est nommé. À confirmer par écrit, avec l'accord d'afficher leur nom et leur logo.
+241. Logo d'IROKO Ventures : la fiche montre aujourd'hui le logo du groupe IROKO (`/logos-partenaires/iroko.webp`) à côté du nom « IROKO Ventures ». Existe-t-il un logo propre à IROKO Ventures ? Et une fiche SolarBox sur le site d'IROKO, vers laquelle la carte « IROKO Ventures » pourrait mener ?
+242. L'image jointe au brief (conteneur vert, panneaux sur le toit, batteries, prises, téléphone en charge) est en ligne sur la fiche et sur les cartes, marquée « Image d'illustration ». C'est une image de synthèse, pas une photo de la boîte. Pouvez-vous confirmer que vous avez le droit de l'utiliser ?
+243. Photo de jeunes en formation pour la section « Les jeunes au cœur du projet » : aucune photo publiable du catalogue ne convient (celles qui montrent des jeunes attendent l'accord des parents). En ligne, la section s'affiche sans photo. Une photo de jeunes non reconnaissables (de dos, floues ou de loin), ou avec l'accord écrit des parents, la complétera.
+244. Inscriptions « Être prévenu » : comme la pré-inscription du Summit, le formulaire prépare un message WhatsApp ou e-mail vers les coordonnées de la fondation ; le site n'envoie rien lui-même (questions 223 et 232). Qui répond, et faut-il prévenir aussi IROKO Ventures ?

@@ -138,9 +138,197 @@
         "pastille": "4 days"
       },
       "libelleInscription": "Pre-register",
-    "summit": {
-      "message": "Design it. Simulate it. Protect it."
-    }
+      "summit": {
+        "message": "Design it. Simulate it. Protect it."
+      }
+    },
+    "solarbox": {
+      "titre": "SolarBox —\nsolar power,\nready to install",
+      "motAccent": "ready to install",
+      "accroche": "A project to bring solar power where the grid does not reach.",
+      "carte": {
+        "etiquette": "IROKO Ventures × WAHHF",
+        "pastille": "Project presentation"
+      },
+      "libelleInscription": "Keep me informed",
+      "solarbox": {
+        "etiquette": "An IROKO Ventures project · presented with WAHHF Foundation",
+        "type": "Project presentation",
+        "porteur": "IROKO Ventures",
+        "bandeau": [
+          "Solar power",
+          "Light",
+          "Charging",
+          "Cold storage for medicines",
+          "Computers",
+          "Local jobs"
+        ],
+        "constat": {
+          "surtitre": "The situation",
+          "titre": "When the power\nis missing",
+          "intro": "In many villages, schools and health centres in Africa, electricity is missing or often cuts out.",
+          "cartes": [
+            {
+              "titre": "Nights without light",
+              "texte": "Without light, people study less in the evening."
+            },
+            {
+              "titre": "Medicines without cold storage",
+              "texte": "Without cold storage, medicines are hard to keep."
+            },
+            {
+              "titre": "Phones without charging",
+              "texte": "You cannot charge your phone or work on a computer."
+            }
+          ]
+        },
+        "boite": {
+          "surtitre": "The vision",
+          "titre": "A box,\nready to install",
+          "intro": "SolarBox aims to bring clean, self-sufficient energy where the grid does not reach, in the form of a box ready to install: solar panels on the roof, batteries for the night, and inside, everything needed to light, charge and run useful equipment.",
+          "elements": [
+            {
+              "nom": "Solar panels",
+              "texte": "On the roof, to capture sunlight."
+            },
+            {
+              "nom": "Batteries",
+              "texte": "To store the day’s energy and release it at night."
+            },
+            {
+              "nom": "Sockets and charging",
+              "texte": "To charge a phone or plug in a computer."
+            },
+            {
+              "nom": "Lighting",
+              "texte": "To light a classroom, a health centre, a shared space."
+            },
+            {
+              "nom": "What it powers",
+              "texte": "A school, a health centre, a village, a workshop."
+            }
+          ]
+        },
+        "usages": {
+          "surtitre": "What it could power",
+          "titre": "Four places,\nfour uses",
+          "intro": "The uses planned for a box, depending on where it would be installed.",
+          "cartes": [
+            {
+              "titre": "A school",
+              "texte": "Light, computers, a digital corner."
+            },
+            {
+              "titre": "A health centre",
+              "texte": "Light, and cold storage for medicines and vaccines."
+            },
+            {
+              "titre": "A village",
+              "texte": "A charging point and lighting for a shared space."
+            },
+            {
+              "titre": "A young entrepreneur",
+              "texte": "A workshop, a small shop, a charging service."
+            }
+          ]
+        },
+        "jeunes": {
+          "surtitre": "Young people at the heart of the project",
+          "titre": "Energy,\nalso a trade",
+          "intro": "SolarBox aims to train young people to install, maintain and manage the boxes, so that energy also creates local jobs.",
+          "titrePoints": "What the project aims to offer them",
+          "points": [
+            "Learning to install a box",
+            "Learning to maintain it",
+            "Learning to manage it",
+            "A job close to home"
+          ],
+          "lien": "Discover youth entrepreneurship"
+        },
+        "roles": {
+          "surtitre": "Who is behind the project",
+          "titre": "One project,\ntwo players",
+          "intro": "SolarBox is a project in preparation. It will be presented to the public by IROKO Ventures and WAHHF Foundation.",
+          "iroko": {
+            "surtitre": "Led by",
+            "texte": "The SolarBox project is led by IROKO Ventures, part of the IROKO Group."
+          },
+          "wahhf": {
+            "surtitre": "Presented with",
+            "texte": "The social branch of the IROKO Group will present SolarBox with IROKO Ventures.",
+            "lien": "About us"
+          },
+          "wahhfDetail": {
+            "texte": "It would lead the solidarity side: choosing sites of public interest, training young people and follow-up."
+          }
+        },
+        "chemin": {
+          "surtitre": "The path",
+          "titre": "Step\nby step",
+          "intro": "The main steps planned. Dates will be announced once they are set.",
+          "etapes": [
+            {
+              "titre": "A prototype",
+              "texte": "Build a first box and put it to the test."
+            },
+            {
+              "titre": "A first pilot site",
+              "texte": "Install a box in a first place and see what it changes day to day."
+            },
+            {
+              "titre": "Other places",
+              "texte": "Install more boxes, where they will be most useful."
+            }
+          ]
+        },
+        "programme": {
+          "surtitre": "The programme",
+          "titre": "The presentation\nat a glance",
+          "intro": "Proposed programme, to be confirmed.",
+          "temps": [
+            {
+              "titre": "Project presentation",
+              "texte": "IROKO Ventures and WAHHF Foundation present SolarBox and its uses."
+            },
+            {
+              "titre": "Prototype demonstration",
+              "texte": "See a box up close, and what it contains."
+            },
+            {
+              "titre": "Discussion with the public",
+              "texte": "Questions, site proposals, partnership ideas."
+            }
+          ]
+        },
+        "faq": {
+          "surtitre": "Frequently asked questions",
+          "titre": "Your questions\nabout SolarBox",
+          "intro": "The project is in preparation: these answers will be completed as announcements are made.",
+          "action": "Write to us",
+          "questions": [
+            {
+              "question": "What is SolarBox?",
+              "reponse": "A project in preparation, led by IROKO Ventures: a box ready to install, with solar panels on the roof and batteries for the night, to bring electricity where the grid does not reach."
+            },
+            {
+              "question": "Who is behind the project?",
+              "reponse": "IROKO Ventures, part of the IROKO Group. The project is presented with WAHHF Foundation, the group’s social branch."
+            },
+            {
+              "question": "When and where will the presentation take place?",
+              "reponse": "The date and venue will be announced soon on this page. To be informed, leave your details in the “Keep me informed” form."
+            },
+            {
+              "question": "How can I suggest a site?",
+              "reponse": "Could a school, a health centre, a village or a workshop host a box? Fill in the “Keep me informed” form and choose your profile. No site has been chosen yet."
+            },
+            {
+              "question": "How can I support the project?",
+              "reponse": "Company, foundation or partner: choose “Partner” in the “Keep me informed” form, or write to us from the Contact page."
+            }
+          ]
+        }
+      }
     },
     "road-to-europe": {
       "bandeauLabel": "The 10 countries of Road to Europe",

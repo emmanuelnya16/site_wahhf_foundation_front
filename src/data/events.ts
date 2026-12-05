@@ -41,7 +41,15 @@ export type EventIcon =
   | 'education'
   | 'sante'
   | 'langues'
-  | 'communaute';
+  | 'communaute'
+  // Lot 15 (SolarBox) : la nuit, le froid, la recharge, l'école, le village, la boutique, le soleil
+  | 'lune'
+  | 'froid'
+  | 'recharge'
+  | 'ecole'
+  | 'village'
+  | 'boutique'
+  | 'soleil';
 
 /** Carte à icône : « Pourquoi venir », « Le programme en un coup d'œil » */
 export interface EventCard {
@@ -204,6 +212,50 @@ export interface SummitContenu {
   faq: EventFaq[];
 }
 
+/**
+ * Lot 15 : contenu de la fiche SolarBox (projet en préparation, porté par IROKO Ventures, présenté avec WAHHF
+ * Foundation ; src/pages/events/solarbox/). Les textes de vision sont des intentions, au futur ou au conditionnel,
+ * affichés en ligne ; ce qui attend une confirmation porte confirme: false (développement et aperçu seulement).
+ * Anglais et allemand : events.contenu.solarbox.solarbox dans src/locales/events/en.json et de.json.
+ */
+export interface SolarBoxTete {
+  surtitre: string;
+  /** \n : retour à la ligne voulu */
+  titre: string;
+  intro?: string;
+}
+/** Les éléments de la boîte, dans l'ordre où ils sortent (la signature de la fiche) */
+export type SolarBoxElementId = 'panneaux' | 'batteries' | 'prises' | 'eclairage' | 'usages';
+export interface SolarBoxContenu {
+  /** Pastille de l'en-tête : « Projet IROKO Ventures · présenté avec WAHHF Foundation » */
+  etiquette: string;
+  /** Ticket « Type » : « Présentation du projet » */
+  type: string;
+  /** Ticket « Porté par » */
+  porteur: string;
+  /** Mots du bandeau, dans la langue de la page */
+  bandeau: string[];
+  /** Le constat : trois cartes coin feuille (la nuit sans lumière, les médicaments sans froid, le téléphone sans recharge) */
+  constat: SolarBoxTete & { cartes: EventCard[] };
+  /** La boîte : intro = la vision ; les éléments étiquetés (illustration de principe) */
+  boite: SolarBoxTete & { elements: { id: SolarBoxElementId; nom: string; texte: string }[] };
+  /** Ce qu'elle pourra alimenter : 4 usages, chacun relié à un domaine de la fondation */
+  usages: SolarBoxTete & { cartes: { id: 'ecole' | 'sante' | 'village' | 'entrepreneur'; icon: EventIcon; titre: string; texte: string; domaine: EventDomain }[] };
+  /** Les jeunes au cœur du projet : intro, points (intentions), lien vers le domaine Entrepreneuriat des jeunes */
+  jeunes: SolarBoxTete & { titrePoints: string; points: string[]; lien: string };
+  /** Qui porte le projet : « présenté avec WAHHF Foundation » est confirmé ; le rôle détaillé de la fondation ne l'est pas */
+  roles: SolarBoxTete & {
+    iroko: { surtitre: string; texte: string };
+    wahhf: { surtitre: string; texte: string; lien: string };
+    wahhfDetail: { texte: string; confirme: boolean };
+  };
+  /** Le chemin, sans dates : prototype, premier site pilote, d'autres lieux */
+  chemin: SolarBoxTete & { etapes: { titre: string; texte: string }[] };
+  /** Programme de la présentation : à confirmer */
+  programme: SolarBoxTete & { confirme: boolean; temps: EventCard[] };
+  faq: SolarBoxTete & { action: string; questions: EventFaq[] };
+}
+
 export interface Event {
   slug: string;
   /** Nom court de l'événement (liste, titre de l'onglet) ; à défaut, le titre */
@@ -268,16 +320,18 @@ export interface Event {
   galerieAlbum: PhotoAlbumId | null;
   /** Événement de démonstration (développement seulement) */
   demo?: boolean;
-  /** Lot 14 : fiche au gabarit propre (src/pages/events/summit/) à la place de la fiche commune */
-  gabarit?: 'summit';
+  /** Lot 14 : fiche au gabarit propre (src/pages/events/summit/) à la place de la fiche commune ; lot 15 : SolarBox */
+  gabarit?: 'summit' | 'solarbox';
   /** Lot 14 : couverture graphique en SVG à la place d'une photo (aucune photo de l'événement : jamais de fausse photo) */
-  couverture?: 'summit';
+  couverture?: 'summit' | 'solarbox';
   /** Lot 14 : sur les cartes (liste, /accueil) : étiquette (l'organisateur) et pastille (la durée) */
   carte?: { etiquette: string; pastille: string };
   /** Libellé du bouton d'inscription des cartes, à la place de « S'inscrire » (« Me pré-inscrire ») */
   libelleInscription?: string;
   /** Lot 14 : contenu de la fiche « sommet » */
   summit?: SummitContenu;
+  /** Lot 15 : contenu de la fiche SolarBox */
+  solarbox?: SolarBoxContenu;
 }
 
 /**
@@ -881,10 +935,178 @@ const IROKO_SUMMIT_2027: Event = frAll({
 });
 
 /**
+ * SolarBox (lot 15, brief du 5 décembre 2026) : présentation d'un projet en préparation, porté par IROKO Ventures et
+ * présenté avec WAHHF Foundation. Fiche au gabarit propre (src/pages/events/solarbox/), au design exact des fiches
+ * Road to Europe et Summit ; la boîte qui s'ouvre au défilement en est la signature.
+ * Faits : aucun. Date et lieu « annoncés prochainement » (pas de compte à rebours) ; programme, rôle détaillé de la
+ * fondation : confirme: false (développement seulement). Jamais de chiffre (puissance, autonomie, nombre de boîtes, prix,
+ * bénéficiaires), de partenaire ni de site pilote tant que IROKO Ventures et la fondation ne les ont pas confirmés
+ * (docs/contenus-a-fournir.md, bloc « SolarBox »). Les textes de vision sont des intentions : futur ou conditionnel.
+ */
+const SOLARBOX: Event = frAll({
+  slug: 'solarbox',
+  nom: 'SolarBox',
+  gabarit: 'solarbox',
+  couverture: 'solarbox',
+  statut: 'a-venir',
+  // Le nom du brief sur trois lignes, « prête à poser » souligné (mot accent)
+  titre: "SolarBox —\nl'énergie solaire,\nprête à poser",
+  motAccent: 'prête à poser',
+  accroche: "Un projet pour apporter l'énergie solaire là où le réseau n'arrive pas.",
+  date: null,
+  fin: null,
+  mois: null,
+  fuseau: 'Africa/Douala',
+  drapeau: false,
+  lieu: null,
+  ville: null,
+  pays: '',
+  placesRestantes: null,
+  lienInscription: '/evenements/solarbox#etre-prevenu',
+  libelleInscription: 'Être prévenu',
+  prix: null,
+  carte: { etiquette: 'IROKO Ventures × WAHHF', pastille: 'Présentation du projet' },
+  // Image d'illustration jointe au brief du lot 15 (src/data/visuels.ts) : jamais une photo de l'événement
+  photoHero: ['visuel-solarbox'],
+  organisateurs: [
+    { nom: 'IROKO Ventures', logo: '/logos-partenaires/iroko.webp' },
+    { nom: 'WAHHF Foundation', logo: 'wahhf' },
+  ],
+  pourquoi: [],
+  deroule: [],
+  activites: [],
+  tempsForts: [],
+  intervenants: [],
+  parents: { promesses: [], jamais: [] },
+  // Jeunes en formation : aucune photo publiable (toutes attendent l'accord des parents) ; en ligne, la section n'a pas
+  // de photo (docs/contenus-a-fournir.md, bloc « SolarBox »)
+  photoParents: ['B04', 'A98'],
+  faq: [],
+  photoFinale: [],
+  galerieAlbum: null,
+  solarbox: {
+    etiquette: 'Projet IROKO Ventures · présenté avec WAHHF Foundation',
+    type: 'Présentation du projet',
+    porteur: 'IROKO Ventures',
+    bandeau: ['Énergie solaire', 'Lumière', 'Recharge', 'Froid pour les médicaments', 'Ordinateurs', 'Emplois locaux'],
+    constat: {
+      surtitre: 'Le constat',
+      titre: 'Quand le courant\nmanque',
+      intro: "Dans beaucoup de villages, d'écoles et de centres de santé en Afrique, l'électricité manque ou coupe souvent.",
+      cartes: [
+        { icon: 'lune', titre: 'La nuit sans lumière', texte: 'Sans lumière, on étudie moins le soir.' },
+        { icon: 'froid', titre: 'Les médicaments sans froid', texte: 'Sans froid, on conserve mal les médicaments.' },
+        { icon: 'recharge', titre: 'Le téléphone sans recharge', texte: 'On ne recharge pas son téléphone, on ne travaille pas sur un ordinateur.' },
+      ],
+    },
+    boite: {
+      surtitre: 'La vision',
+      titre: 'Une boîte\nprête à poser',
+      intro:
+        "SolarBox veut apporter une énergie propre et autonome là où le réseau n'arrive pas, sous la forme d'une boîte prête à poser : des panneaux solaires sur le toit, des batteries pour la nuit, et à l'intérieur ce qu'il faut pour éclairer, recharger et faire fonctionner des appareils utiles.",
+      elements: [
+        { id: 'panneaux', nom: 'Panneaux solaires', texte: 'Sur le toit, pour capter la lumière du soleil.' },
+        { id: 'batteries', nom: 'Batteries', texte: "Pour garder l'énergie de la journée et la rendre la nuit." },
+        { id: 'prises', nom: 'Prises et recharge', texte: 'Pour recharger un téléphone ou brancher un ordinateur.' },
+        { id: 'eclairage', nom: 'Éclairage', texte: 'Pour éclairer une salle de classe, un centre de santé, un lieu commun.' },
+        { id: 'usages', nom: "Ce qu'elle alimente", texte: 'Une école, un centre de santé, un village, un atelier.' },
+      ],
+    },
+    usages: {
+      surtitre: "Ce qu'elle pourra alimenter",
+      titre: 'Quatre lieux,\nquatre usages',
+      intro: "Les usages envisagés pour une boîte, selon le lieu où elle serait installée.",
+      cartes: [
+        { id: 'ecole', icon: 'ecole', titre: 'Une école', texte: 'De la lumière, des ordinateurs, un coin numérique.', domaine: 'education' },
+        { id: 'sante', icon: 'hopital', titre: 'Un centre de santé', texte: 'De la lumière, et du froid pour les médicaments et les vaccins.', domaine: 'health' },
+        { id: 'village', icon: 'village', titre: 'Un village', texte: "Un point de recharge et l'éclairage d'un lieu commun.", domaine: 'environment' },
+        { id: 'entrepreneur', icon: 'boutique', titre: 'Un jeune entrepreneur', texte: 'Un atelier, un petit commerce, un service de recharge.', domaine: 'entrepreneurship' },
+      ],
+    },
+    jeunes: {
+      surtitre: 'Les jeunes au cœur du projet',
+      titre: "L'énergie,\naussi un métier",
+      intro:
+        "SolarBox veut former des jeunes à l'installation, à l'entretien et à la gestion des boîtes, pour que l'énergie crée aussi des emplois locaux.",
+      titrePoints: 'Ce que le projet veut leur apporter',
+      points: ["Apprendre à installer une boîte", "Apprendre à l'entretenir", 'Apprendre à la gérer', 'Un emploi près de chez soi'],
+      lien: "Découvrir l'entrepreneuriat des jeunes",
+    },
+    roles: {
+      surtitre: 'Qui porte le projet',
+      titre: 'Un projet,\ndeux acteurs',
+      intro: 'SolarBox est un projet en préparation. Il sera présenté au public par IROKO Ventures et WAHHF Foundation.',
+      iroko: { surtitre: 'Porté par', texte: 'Le projet SolarBox est porté par IROKO Ventures, du groupe IROKO.' },
+      wahhf: {
+        surtitre: 'Présenté avec',
+        texte: 'La branche sociale du groupe IROKO présentera SolarBox avec IROKO Ventures.',
+        lien: 'Qui sommes-nous',
+      },
+      wahhfDetail: {
+        texte: "Elle en porterait le volet solidaire : le choix des lieux d'intérêt général, la formation des jeunes et le suivi.",
+        confirme: false,
+      },
+    },
+    chemin: {
+      surtitre: 'Le chemin',
+      titre: 'Étape\npar étape',
+      intro: 'Les grandes étapes envisagées. Les dates seront annoncées quand elles seront fixées.',
+      etapes: [
+        { titre: 'Un prototype', texte: 'Construire une première boîte et la mettre à l’essai.' },
+        { titre: 'Un premier site pilote', texte: "Installer une boîte dans un premier lieu et observer ce qu'elle change au quotidien." },
+        { titre: "D'autres lieux", texte: "Installer d'autres boîtes, là où elles seront le plus utiles." },
+      ],
+    },
+    programme: {
+      surtitre: 'Le programme',
+      titre: 'La présentation\nen un coup d’œil',
+      intro: 'Programme proposé, à confirmer.',
+      confirme: false,
+      temps: [
+        { icon: 'presentation', titre: 'Présentation du projet', texte: 'IROKO Ventures et WAHHF Foundation présentent SolarBox et ses usages.' },
+        { icon: 'atelier', titre: "Démonstration d'un prototype", texte: "Voir de près une boîte et ce qu'elle contient." },
+        { icon: 'echange', titre: 'Échanges avec le public', texte: 'Questions, propositions de lieux, idées de partenariat.' },
+      ],
+    },
+    faq: {
+      surtitre: 'Questions fréquentes',
+      titre: 'Vos questions\nsur SolarBox',
+      intro: 'Le projet est en préparation : ces réponses seront complétées au fil des annonces.',
+      action: 'Nous écrire',
+      questions: [
+        {
+          question: "Qu'est-ce que SolarBox ?",
+          reponse:
+            "Un projet en préparation, porté par IROKO Ventures : une boîte prête à poser, avec des panneaux solaires sur le toit et des batteries pour la nuit, pour apporter l'électricité là où le réseau n'arrive pas.",
+        },
+        {
+          question: 'Qui porte le projet ?',
+          reponse: 'IROKO Ventures, du groupe IROKO. Le projet est présenté avec WAHHF Foundation, la branche sociale du groupe.',
+        },
+        {
+          question: 'Quand et où aura lieu la présentation ?',
+          reponse: 'La date et le lieu seront annoncés prochainement sur cette page. Pour être prévenu, laissez vos coordonnées dans le formulaire « Être prévenu ».',
+        },
+        {
+          question: 'Comment proposer un lieu ?',
+          reponse:
+            "Une école, un centre de santé, un village ou un atelier pourrait accueillir une boîte ? Remplissez le formulaire « Être prévenu » en choisissant votre profil. Aucun lieu n'est encore choisi.",
+        },
+        {
+          question: 'Comment soutenir le projet ?',
+          reponse: 'Entreprise, fondation ou partenaire : choisissez « Partenaire » dans le formulaire « Être prévenu », ou écrivez-nous depuis la page Contact.',
+        },
+      ],
+    },
+  },
+});
+
+/**
  * Ordre « à la une » des événements à venir (lot 14) : ceux de cette liste passent d'abord, dans cet ordre, sur la page
  * Événements et dans la section Événements de /accueil (qui n'en montre qu'un, le premier). Pour inverser : échanger
  * les deux lignes. Les autres suivent, triés par date.
+ * Lot 15 : le Summit reste à la une ; SolarBox juste après.
  */
-export const A_LA_UNE: string[] = ['iroko-innovation-summit-2027', 'road-to-europe'];
+export const A_LA_UNE: string[] = ['iroko-innovation-summit-2027', 'solarbox', 'road-to-europe'];
 
-export const EVENTS: Event[] = [IROKO_SUMMIT_2027, ROAD_TO_EUROPE, ...(SHOW_DEMO ? [DEMO] : []), JOURNEE_2026_04_25];
+export const EVENTS: Event[] = [IROKO_SUMMIT_2027, SOLARBOX, ROAD_TO_EUROPE, ...(SHOW_DEMO ? [DEMO] : []), JOURNEE_2026_04_25];

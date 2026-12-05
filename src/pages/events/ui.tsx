@@ -25,6 +25,13 @@ import {
   Sprout,
   Users,
   Wrench,
+  Moon,
+  Snowflake,
+  BatteryLow,
+  School,
+  House,
+  Store,
+  Sun,
   type LucideIcon,
 } from 'lucide-react';
 import type { EventIcon } from '../../data/events';
@@ -57,6 +64,14 @@ export const ICONS: Record<EventIcon, LucideIcon> = {
   sante: HeartPulse,
   langues: Languages,
   communaute: Sprout,
+  // Lot 15 (SolarBox)
+  lune: Moon,
+  froid: Snowflake,
+  recharge: BatteryLow,
+  ecole: School,
+  village: House,
+  boutique: Store,
+  soleil: Sun,
 };
 
 export const pad2 = (n: number) => String(n).padStart(2, '0');

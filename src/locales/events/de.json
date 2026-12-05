@@ -9,7 +9,11 @@
     "contenu.journee-2026-04-25.pourquoi[3] : « Accompagnement voyage » rendu par « Begleitung bei Reiseplänen » (« Reisebegleitung » voudrait dire « accompagnateur de voyage »)",
     "contenu.road-to-europe.activites[2].titre : « Emploi qualifié » rendu par « Arbeit als Fachkraft » (terme de l'immigration qualifiée en Allemagne)",
     "contenu.road-to-europe.parents.promesses[1] : « organisateurs identifiés » rendu par « namentlich bekannte Veranstalter »",
-    "contenu.road-to-europe.sections.final.titre : « Prenez la bonne route vers l'Europe » rendu sans impératif (« Auf dem richtigen Weg nach Europa ») pour tenir sur deux lignes comme la référence ; « Gehen Sie den richtigen Weg » passait sur trois lignes à 1440 px"
+    "contenu.road-to-europe.sections.final.titre : « Prenez la bonne route vers l'Europe » rendu sans impératif (« Auf dem richtigen Weg nach Europa ») pour tenir sur deux lignes comme la référence ; « Gehen Sie den richtigen Weg » passait sur trois lignes à 1440 px",
+    "contenu.solarbox.titre, contenu.solarbox.motAccent, contenu.solarbox.solarbox.boite.titre : « prête à poser » rendu par « bereit zum Aufstellen » (pas d’adjectif allemand court)",
+    "contenu.solarbox.libelleInscription : « Être prévenu » rendu par « Benachrichtigt werden »",
+    "contenu.solarbox.solarbox.usages.cartes[3].titre : « Un jeune entrepreneur » rendu par la forme inclusive « Junge Unternehmerinnen und Unternehmer »",
+    "contenu.solarbox.solarbox.usages.titre : « usages » rendu par « Einsätze »"
   ],
   "_aValider": "TODO : traductions allemandes proposées (interface et contenu des événements), à faire valider par la fondation (docs/contenus-a-fournir.md).",
   "seo": {
@@ -150,9 +154,197 @@
         "pastille": "4 Tage"
       },
       "libelleInscription": "Vorab anmelden",
-    "summit": {
-      "message": "Entwickeln. Simulieren. Schützen."
-    }
+      "summit": {
+        "message": "Entwickeln. Simulieren. Schützen."
+      }
+    },
+    "solarbox": {
+      "titre": "SolarBox –\nSolarenergie,\nbereit zum Aufstellen",
+      "motAccent": "bereit zum Aufstellen",
+      "accroche": "Ein Projekt, das Solarenergie dorthin bringen soll, wo das Stromnetz nicht hinreicht.",
+      "carte": {
+        "etiquette": "IROKO Ventures × WAHHF",
+        "pastille": "Projektvorstellung"
+      },
+      "libelleInscription": "Benachrichtigt werden",
+      "solarbox": {
+        "etiquette": "Ein Projekt von IROKO Ventures · vorgestellt mit der WAHHF Foundation",
+        "type": "Projektvorstellung",
+        "porteur": "IROKO Ventures",
+        "bandeau": [
+          "Solarenergie",
+          "Licht",
+          "Laden",
+          "Kühlung für Medikamente",
+          "Computer",
+          "Arbeitsplätze vor Ort"
+        ],
+        "constat": {
+          "surtitre": "Die Ausgangslage",
+          "titre": "Wenn der Strom\nfehlt",
+          "intro": "In vielen Dörfern, Schulen und Gesundheitszentren in Afrika fehlt Strom oder fällt oft aus.",
+          "cartes": [
+            {
+              "titre": "Nächte ohne Licht",
+              "texte": "Ohne Licht lernt man abends weniger."
+            },
+            {
+              "titre": "Medikamente ohne Kühlung",
+              "texte": "Ohne Kühlung lassen sich Medikamente schlecht lagern."
+            },
+            {
+              "titre": "Telefone ohne Strom",
+              "texte": "Man kann sein Telefon nicht laden und nicht am Computer arbeiten."
+            }
+          ]
+        },
+        "boite": {
+          "surtitre": "Die Vision",
+          "titre": "Eine Box,\nbereit zum Aufstellen",
+          "intro": "SolarBox will saubere, unabhängige Energie dorthin bringen, wo das Stromnetz nicht hinreicht – in Form einer Box, die nur aufgestellt werden muss: Solarmodule auf dem Dach, Batterien für die Nacht und im Inneren alles, um zu beleuchten, zu laden und nützliche Geräte zu betreiben.",
+          "elements": [
+            {
+              "nom": "Solarmodule",
+              "texte": "Auf dem Dach, um das Sonnenlicht einzufangen."
+            },
+            {
+              "nom": "Batterien",
+              "texte": "Um die Energie des Tages zu speichern und nachts abzugeben."
+            },
+            {
+              "nom": "Steckdosen und Laden",
+              "texte": "Um ein Telefon zu laden oder einen Computer anzuschließen."
+            },
+            {
+              "nom": "Beleuchtung",
+              "texte": "Um ein Klassenzimmer, ein Gesundheitszentrum oder einen Gemeinschaftsort zu beleuchten."
+            },
+            {
+              "nom": "Was sie versorgt",
+              "texte": "Eine Schule, ein Gesundheitszentrum, ein Dorf, eine Werkstatt."
+            }
+          ]
+        },
+        "usages": {
+          "surtitre": "Was sie versorgen könnte",
+          "titre": "Vier Orte,\nvier Einsätze",
+          "intro": "Die geplanten Einsätze einer Box, je nachdem, wo sie aufgestellt würde.",
+          "cartes": [
+            {
+              "titre": "Eine Schule",
+              "texte": "Licht, Computer, eine digitale Ecke."
+            },
+            {
+              "titre": "Ein Gesundheitszentrum",
+              "texte": "Licht und Kühlung für Medikamente und Impfstoffe."
+            },
+            {
+              "titre": "Ein Dorf",
+              "texte": "Eine Ladestation und Licht für einen Gemeinschaftsort."
+            },
+            {
+              "titre": "Junge Unternehmerinnen und Unternehmer",
+              "texte": "Eine Werkstatt, ein kleiner Laden, ein Ladeservice."
+            }
+          ]
+        },
+        "jeunes": {
+          "surtitre": "Junge Menschen im Mittelpunkt",
+          "titre": "Energie,\nauch ein Beruf",
+          "intro": "SolarBox will junge Menschen im Aufbau, in der Wartung und im Betrieb der Boxen ausbilden, damit die Energie auch Arbeitsplätze vor Ort schafft.",
+          "titrePoints": "Was das Projekt ihnen bieten möchte",
+          "points": [
+            "Lernen, eine Box aufzubauen",
+            "Lernen, sie zu warten",
+            "Lernen, sie zu betreiben",
+            "Eine Arbeit in der Nähe des Wohnorts"
+          ],
+          "lien": "Mehr zum Unternehmertum junger Menschen"
+        },
+        "roles": {
+          "surtitre": "Wer hinter dem Projekt steht",
+          "titre": "Ein Projekt,\nzwei Akteure",
+          "intro": "SolarBox ist ein Projekt in Vorbereitung. IROKO Ventures und die WAHHF Foundation werden es öffentlich vorstellen.",
+          "iroko": {
+            "surtitre": "Getragen von",
+            "texte": "Das Projekt SolarBox wird von IROKO Ventures aus der IROKO-Gruppe getragen."
+          },
+          "wahhf": {
+            "surtitre": "Vorgestellt mit",
+            "texte": "Der soziale Zweig der IROKO-Gruppe wird SolarBox gemeinsam mit IROKO Ventures vorstellen.",
+            "lien": "Über uns"
+          },
+          "wahhfDetail": {
+            "texte": "Sie würde den solidarischen Teil übernehmen: die Auswahl gemeinnütziger Standorte, die Ausbildung junger Menschen und die Begleitung."
+          }
+        },
+        "chemin": {
+          "surtitre": "Der Weg",
+          "titre": "Schritt\nfür Schritt",
+          "intro": "Die geplanten großen Etappen. Die Termine werden bekannt gegeben, sobald sie feststehen.",
+          "etapes": [
+            {
+              "titre": "Ein Prototyp",
+              "texte": "Eine erste Box bauen und erproben."
+            },
+            {
+              "titre": "Ein erster Pilotstandort",
+              "texte": "Eine Box an einem ersten Ort aufstellen und beobachten, was sie im Alltag verändert."
+            },
+            {
+              "titre": "Weitere Orte",
+              "texte": "Weitere Boxen aufstellen, dort, wo sie am meisten nützen."
+            }
+          ]
+        },
+        "programme": {
+          "surtitre": "Das Programm",
+          "titre": "Die Vorstellung\nauf einen Blick",
+          "intro": "Vorgeschlagenes Programm, noch zu bestätigen.",
+          "temps": [
+            {
+              "titre": "Vorstellung des Projekts",
+              "texte": "IROKO Ventures und die WAHHF Foundation stellen SolarBox und seine Einsatzmöglichkeiten vor."
+            },
+            {
+              "titre": "Vorführung eines Prototyps",
+              "texte": "Eine Box aus der Nähe sehen – und was sie enthält."
+            },
+            {
+              "titre": "Austausch mit dem Publikum",
+              "texte": "Fragen, Standortvorschläge, Ideen für Partnerschaften."
+            }
+          ]
+        },
+        "faq": {
+          "surtitre": "Häufige Fragen",
+          "titre": "Ihre Fragen\nzu SolarBox",
+          "intro": "Das Projekt ist in Vorbereitung: Diese Antworten werden mit jeder Ankündigung ergänzt.",
+          "action": "Schreiben Sie uns",
+          "questions": [
+            {
+              "question": "Was ist SolarBox?",
+              "reponse": "Ein Projekt in Vorbereitung, getragen von IROKO Ventures: eine Box, die nur aufgestellt werden muss, mit Solarmodulen auf dem Dach und Batterien für die Nacht, um Strom dorthin zu bringen, wo das Netz nicht hinreicht."
+            },
+            {
+              "question": "Wer steht hinter dem Projekt?",
+              "reponse": "IROKO Ventures aus der IROKO-Gruppe. Das Projekt wird mit der WAHHF Foundation vorgestellt, dem sozialen Zweig der Gruppe."
+            },
+            {
+              "question": "Wann und wo findet die Vorstellung statt?",
+              "reponse": "Datum und Ort werden in Kürze auf dieser Seite bekannt gegeben. Wenn Sie benachrichtigt werden möchten, hinterlassen Sie Ihre Kontaktdaten im Formular „Benachrichtigt werden“."
+            },
+            {
+              "question": "Wie kann ich einen Standort vorschlagen?",
+              "reponse": "Könnte eine Schule, ein Gesundheitszentrum, ein Dorf oder eine Werkstatt eine Box aufnehmen? Füllen Sie das Formular „Benachrichtigt werden“ aus und wählen Sie Ihr Profil. Noch ist kein Standort ausgewählt."
+            },
+            {
+              "question": "Wie kann ich das Projekt unterstützen?",
+              "reponse": "Unternehmen, Stiftung oder Partner: Wählen Sie „Partner“ im Formular „Benachrichtigt werden“ oder schreiben Sie uns über die Kontaktseite."
+            }
+          ]
+        }
+      }
     },
     "road-to-europe": {
       "bandeauLabel": "Die 10 Länder von Road to Europe",

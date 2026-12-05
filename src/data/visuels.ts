@@ -45,4 +45,19 @@ export const VISUELS: Record<string, Visuel> = {
     '#26364a',
     [480, 800, 1200, 1408]
   ),
+  // Lot 15 : image jointe au brief SolarBox (image de synthèse, référence : docs/references/evenement/solarbox/solarbox-wahhf.jpg)
+  'visuel-solarbox': visuel(
+    'visuel-solarbox',
+    'solarbox',
+    {
+      fr: 'Image d’illustration de SolarBox : un conteneur vert, des panneaux solaires sur le toit ; porte ouverte, des batteries, des prises, un téléphone en charge et un éclairage.',
+      en: 'Illustration of SolarBox: a green container with solar panels on the roof; through the open door, batteries, sockets, a phone charging and a light.',
+      de: 'Illustration der SolarBox: ein grüner Container mit Solarmodulen auf dem Dach; durch die offene Tür Batterien, Steckdosen, ein ladendes Telefon und eine Lampe.',
+    },
+    1536,
+    1024,
+    '40% 50%',
+    '#f8f8f8',
+    [480, 800, 1200, 1536]
+  ),
 };

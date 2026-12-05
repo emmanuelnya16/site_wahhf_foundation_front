@@ -1,8 +1,8 @@
 # Traductions allemandes à relire
 
-Généré par `npm run i18n:relire` (scripts/traductions-a-relire.mjs) le 2026-12-01. Ne pas modifier à la main : corriger les fichiers de langue, puis relancer.
+Généré par `npm run i18n:relire` (scripts/traductions-a-relire.mjs) le 2026-12-05. Ne pas modifier à la main : corriger les fichiers de langue, puis relancer.
 
-Chaque texte allemand du site, face à son français. **Un astérisque (\*) marque les 202 textes dont le traducteur n'était pas sûr** (sens du français ambigu, terme juridique, nom d'institution, ton) : à relire en priorité. 2453 textes allemands au total.
+Chaque texte allemand du site, face à son français. **Un astérisque (\*) marque les 202 textes dont le traducteur n'était pas sûr** (sens du français ambigu, terme juridique, nom d'institution, ton) : à relire en priorité. 2559 textes allemands au total.
 
 - Ton choisi : vouvoiement (« Sie »), simple et chaleureux, pas du mot à mot.
 - Ne sont pas traduits : les noms propres et officiels (WAHHF Foundation, IROKO, Albatros Hotel, Ausbildung, Studienkolleg…), les adresses, les liens.
@@ -1116,7 +1116,7 @@ Fichier : `src/locales/equipe/de.json` (21 textes, dont 6 à relire).
 
 ## events
 
-Fichier : `src/locales/events/de.json` (294 textes, dont 19 à relire).
+Fichier : `src/locales/events/de.json` (392 textes, dont 25 à relire).
 
 | | Clé | Français | Allemand |
 |---|---|---|---|
@@ -1215,12 +1215,110 @@ Fichier : `src/locales/events/de.json` (294 textes, dont 19 à relire).
 |  | `faits.moisBientot` | {{mois}} · dates exactes annoncées très bientôt | {{mois}} · genaue Termine folgen in Kürze |
 |  | `faits.moisOu` | En {{mois}} à {{ville}}, {{pays}} ; les dates exactes sont annoncées très bientôt. | Im {{mois}} in {{ville}}, {{pays}}; die genauen Termine werden in Kürze bekannt gegeben. |
 |  | `faits.moisSansVille` | En {{mois}}, au {{pays}} ; les dates exactes et la ville sont annoncées très bientôt. | Im {{mois}} in {{pays}}; die genauen Termine und die Stadt werden in Kürze bekannt gegeben. |
-|  | `contenu.iroko-innovation-summit-2027.titre` | IROKO Innovation Summit 2027 — Côte d’Ivoire | IROKO Innovation Summit 2027 — Côte d’Ivoire |
+|  | `contenu.iroko-innovation-summit-2027.titre` | IROKO Innovation<br>Summit 2027<br>Côte d’Ivoire | IROKO Innovation<br>Summit 2027<br>Côte d’Ivoire |
 |  | `contenu.iroko-innovation-summit-2027.accroche` | Ingénierie de pointe & Propriété Intellectuelle : protéger ce que l’Afrique invente. | Spitzeningenieurwesen & Geistiges Eigentum: schützen, was Afrika erfindet. |
 |  | `contenu.iroko-innovation-summit-2027.carte.etiquette` | Groupe IROKO | IROKO-Gruppe |
 |  | `contenu.iroko-innovation-summit-2027.carte.pastille` | 4 jours | 4 Tage |
 |  | `contenu.iroko-innovation-summit-2027.libelleInscription` | Me pré-inscrire | Vorab anmelden |
 |  | `contenu.iroko-innovation-summit-2027.summit.message` | Concevez-le. Simulez-le. Protégez-le. | Entwickeln. Simulieren. Schützen. |
+| \* | `contenu.solarbox.titre` | SolarBox —<br>l’énergie solaire,<br>prête à poser | SolarBox –<br>Solarenergie,<br>bereit zum Aufstellen <br>_Note : « prête à poser » rendu par « bereit zum Aufstellen » (pas d’adjectif allemand court)_ |
+| \* | `contenu.solarbox.motAccent` | prête à poser | bereit zum Aufstellen <br>_Note : « prête à poser » rendu par « bereit zum Aufstellen » (pas d’adjectif allemand court)_ |
+|  | `contenu.solarbox.accroche` | Un projet pour apporter l’énergie solaire là où le réseau n’arrive pas. | Ein Projekt, das Solarenergie dorthin bringen soll, wo das Stromnetz nicht hinreicht. |
+|  | `contenu.solarbox.carte.etiquette` | IROKO Ventures × WAHHF | IROKO Ventures × WAHHF |
+|  | `contenu.solarbox.carte.pastille` | Présentation du projet | Projektvorstellung |
+| \* | `contenu.solarbox.libelleInscription` | Être prévenu | Benachrichtigt werden <br>_Note : « Être prévenu » rendu par « Benachrichtigt werden »_ |
+|  | `contenu.solarbox.solarbox.etiquette` | Projet IROKO Ventures · présenté avec WAHHF Foundation | Ein Projekt von IROKO Ventures · vorgestellt mit der WAHHF Foundation |
+|  | `contenu.solarbox.solarbox.type` | Présentation du projet | Projektvorstellung |
+|  | `contenu.solarbox.solarbox.porteur` | IROKO Ventures | IROKO Ventures |
+|  | `contenu.solarbox.solarbox.bandeau[0]` | Énergie solaire | Solarenergie |
+|  | `contenu.solarbox.solarbox.bandeau[1]` | Lumière | Licht |
+|  | `contenu.solarbox.solarbox.bandeau[2]` | Recharge | Laden |
+|  | `contenu.solarbox.solarbox.bandeau[3]` | Froid pour les médicaments | Kühlung für Medikamente |
+|  | `contenu.solarbox.solarbox.bandeau[4]` | Ordinateurs | Computer |
+|  | `contenu.solarbox.solarbox.bandeau[5]` | Emplois locaux | Arbeitsplätze vor Ort |
+|  | `contenu.solarbox.solarbox.constat.surtitre` | Le constat | Die Ausgangslage |
+|  | `contenu.solarbox.solarbox.constat.titre` | Quand le courant<br>manque | Wenn der Strom<br>fehlt |
+|  | `contenu.solarbox.solarbox.constat.intro` | Dans beaucoup de villages, d’écoles et de centres de santé en Afrique, l’électricité manque ou coupe souvent. | In vielen Dörfern, Schulen und Gesundheitszentren in Afrika fehlt Strom oder fällt oft aus. |
+|  | `contenu.solarbox.solarbox.constat.cartes[0].titre` | La nuit sans lumière | Nächte ohne Licht |
+|  | `contenu.solarbox.solarbox.constat.cartes[0].texte` | Sans lumière, on étudie moins le soir. | Ohne Licht lernt man abends weniger. |
+|  | `contenu.solarbox.solarbox.constat.cartes[1].titre` | Les médicaments sans froid | Medikamente ohne Kühlung |
+|  | `contenu.solarbox.solarbox.constat.cartes[1].texte` | Sans froid, on conserve mal les médicaments. | Ohne Kühlung lassen sich Medikamente schlecht lagern. |
+|  | `contenu.solarbox.solarbox.constat.cartes[2].titre` | Le téléphone sans recharge | Telefone ohne Strom |
+|  | `contenu.solarbox.solarbox.constat.cartes[2].texte` | On ne recharge pas son téléphone, on ne travaille pas sur un ordinateur. | Man kann sein Telefon nicht laden und nicht am Computer arbeiten. |
+|  | `contenu.solarbox.solarbox.boite.surtitre` | La vision | Die Vision |
+| \* | `contenu.solarbox.solarbox.boite.titre` | Une boîte<br>prête à poser | Eine Box,<br>bereit zum Aufstellen <br>_Note : « prête à poser » rendu par « bereit zum Aufstellen » (pas d’adjectif allemand court)_ |
+|  | `contenu.solarbox.solarbox.boite.intro` | SolarBox veut apporter une énergie propre et autonome là où le réseau n’arrive pas, sous la forme d’une boîte prête à poser : des panneaux solaires sur le toit, des batteries pour la nuit, et à l’intérieur ce qu’il faut pour éclairer, recharger et faire fonctionner des appareils utiles. | SolarBox will saubere, unabhängige Energie dorthin bringen, wo das Stromnetz nicht hinreicht – in Form einer Box, die nur aufgestellt werden muss: Solarmodule auf dem Dach, Batterien für die Nacht und im Inneren alles, um zu beleuchten, zu laden und nützliche Geräte zu betreiben. |
+|  | `contenu.solarbox.solarbox.boite.elements[0].nom` | Panneaux solaires | Solarmodule |
+|  | `contenu.solarbox.solarbox.boite.elements[0].texte` | Sur le toit, pour capter la lumière du soleil. | Auf dem Dach, um das Sonnenlicht einzufangen. |
+|  | `contenu.solarbox.solarbox.boite.elements[1].nom` | Batteries | Batterien |
+|  | `contenu.solarbox.solarbox.boite.elements[1].texte` | Pour garder l’énergie de la journée et la rendre la nuit. | Um die Energie des Tages zu speichern und nachts abzugeben. |
+|  | `contenu.solarbox.solarbox.boite.elements[2].nom` | Prises et recharge | Steckdosen und Laden |
+|  | `contenu.solarbox.solarbox.boite.elements[2].texte` | Pour recharger un téléphone ou brancher un ordinateur. | Um ein Telefon zu laden oder einen Computer anzuschließen. |
+|  | `contenu.solarbox.solarbox.boite.elements[3].nom` | Éclairage | Beleuchtung |
+|  | `contenu.solarbox.solarbox.boite.elements[3].texte` | Pour éclairer une salle de classe, un centre de santé, un lieu commun. | Um ein Klassenzimmer, ein Gesundheitszentrum oder einen Gemeinschaftsort zu beleuchten. |
+|  | `contenu.solarbox.solarbox.boite.elements[4].nom` | Ce qu’elle alimente | Was sie versorgt |
+|  | `contenu.solarbox.solarbox.boite.elements[4].texte` | Une école, un centre de santé, un village, un atelier. | Eine Schule, ein Gesundheitszentrum, ein Dorf, eine Werkstatt. |
+|  | `contenu.solarbox.solarbox.usages.surtitre` | Ce qu’elle pourra alimenter | Was sie versorgen könnte |
+| \* | `contenu.solarbox.solarbox.usages.titre` | Quatre lieux,<br>quatre usages | Vier Orte,<br>vier Einsätze <br>_Note : « usages » rendu par « Einsätze »_ |
+|  | `contenu.solarbox.solarbox.usages.intro` | Les usages envisagés pour une boîte, selon le lieu où elle serait installée. | Die geplanten Einsätze einer Box, je nachdem, wo sie aufgestellt würde. |
+|  | `contenu.solarbox.solarbox.usages.cartes[0].titre` | Une école | Eine Schule |
+|  | `contenu.solarbox.solarbox.usages.cartes[0].texte` | De la lumière, des ordinateurs, un coin numérique. | Licht, Computer, eine digitale Ecke. |
+|  | `contenu.solarbox.solarbox.usages.cartes[1].titre` | Un centre de santé | Ein Gesundheitszentrum |
+|  | `contenu.solarbox.solarbox.usages.cartes[1].texte` | De la lumière, et du froid pour les médicaments et les vaccins. | Licht und Kühlung für Medikamente und Impfstoffe. |
+|  | `contenu.solarbox.solarbox.usages.cartes[2].titre` | Un village | Ein Dorf |
+|  | `contenu.solarbox.solarbox.usages.cartes[2].texte` | Un point de recharge et l’éclairage d’un lieu commun. | Eine Ladestation und Licht für einen Gemeinschaftsort. |
+| \* | `contenu.solarbox.solarbox.usages.cartes[3].titre` | Un jeune entrepreneur | Junge Unternehmerinnen und Unternehmer <br>_Note : « Un jeune entrepreneur » rendu par la forme inclusive « Junge Unternehmerinnen und Unternehmer »_ |
+|  | `contenu.solarbox.solarbox.usages.cartes[3].texte` | Un atelier, un petit commerce, un service de recharge. | Eine Werkstatt, ein kleiner Laden, ein Ladeservice. |
+|  | `contenu.solarbox.solarbox.jeunes.surtitre` | Les jeunes au cœur du projet | Junge Menschen im Mittelpunkt |
+|  | `contenu.solarbox.solarbox.jeunes.titre` | L’énergie,<br>aussi un métier | Energie,<br>auch ein Beruf |
+|  | `contenu.solarbox.solarbox.jeunes.intro` | SolarBox veut former des jeunes à l’installation, à l’entretien et à la gestion des boîtes, pour que l’énergie crée aussi des emplois locaux. | SolarBox will junge Menschen im Aufbau, in der Wartung und im Betrieb der Boxen ausbilden, damit die Energie auch Arbeitsplätze vor Ort schafft. |
+|  | `contenu.solarbox.solarbox.jeunes.titrePoints` | Ce que le projet veut leur apporter | Was das Projekt ihnen bieten möchte |
+|  | `contenu.solarbox.solarbox.jeunes.points[0]` | Apprendre à installer une boîte | Lernen, eine Box aufzubauen |
+|  | `contenu.solarbox.solarbox.jeunes.points[1]` | Apprendre à l’entretenir | Lernen, sie zu warten |
+|  | `contenu.solarbox.solarbox.jeunes.points[2]` | Apprendre à la gérer | Lernen, sie zu betreiben |
+|  | `contenu.solarbox.solarbox.jeunes.points[3]` | Un emploi près de chez soi | Eine Arbeit in der Nähe des Wohnorts |
+|  | `contenu.solarbox.solarbox.jeunes.lien` | Découvrir l’entrepreneuriat des jeunes | Mehr zum Unternehmertum junger Menschen |
+|  | `contenu.solarbox.solarbox.roles.surtitre` | Qui porte le projet | Wer hinter dem Projekt steht |
+|  | `contenu.solarbox.solarbox.roles.titre` | Un projet,<br>deux acteurs | Ein Projekt,<br>zwei Akteure |
+|  | `contenu.solarbox.solarbox.roles.intro` | SolarBox est un projet en préparation. Il sera présenté au public par IROKO Ventures et WAHHF Foundation. | SolarBox ist ein Projekt in Vorbereitung. IROKO Ventures und die WAHHF Foundation werden es öffentlich vorstellen. |
+|  | `contenu.solarbox.solarbox.roles.iroko.surtitre` | Porté par | Getragen von |
+|  | `contenu.solarbox.solarbox.roles.iroko.texte` | Le projet SolarBox est porté par IROKO Ventures, du groupe IROKO. | Das Projekt SolarBox wird von IROKO Ventures aus der IROKO-Gruppe getragen. |
+|  | `contenu.solarbox.solarbox.roles.wahhf.surtitre` | Présenté avec | Vorgestellt mit |
+|  | `contenu.solarbox.solarbox.roles.wahhf.texte` | La branche sociale du groupe IROKO présentera SolarBox avec IROKO Ventures. | Der soziale Zweig der IROKO-Gruppe wird SolarBox gemeinsam mit IROKO Ventures vorstellen. |
+|  | `contenu.solarbox.solarbox.roles.wahhf.lien` | Qui sommes-nous | Über uns |
+|  | `contenu.solarbox.solarbox.roles.wahhfDetail.texte` | Elle en porterait le volet solidaire : le choix des lieux d’intérêt général, la formation des jeunes et le suivi. | Sie würde den solidarischen Teil übernehmen: die Auswahl gemeinnütziger Standorte, die Ausbildung junger Menschen und die Begleitung. |
+|  | `contenu.solarbox.solarbox.chemin.surtitre` | Le chemin | Der Weg |
+|  | `contenu.solarbox.solarbox.chemin.titre` | Étape<br>par étape | Schritt<br>für Schritt |
+|  | `contenu.solarbox.solarbox.chemin.intro` | Les grandes étapes envisagées. Les dates seront annoncées quand elles seront fixées. | Die geplanten großen Etappen. Die Termine werden bekannt gegeben, sobald sie feststehen. |
+|  | `contenu.solarbox.solarbox.chemin.etapes[0].titre` | Un prototype | Ein Prototyp |
+|  | `contenu.solarbox.solarbox.chemin.etapes[0].texte` | Construire une première boîte et la mettre à l’essai. | Eine erste Box bauen und erproben. |
+|  | `contenu.solarbox.solarbox.chemin.etapes[1].titre` | Un premier site pilote | Ein erster Pilotstandort |
+|  | `contenu.solarbox.solarbox.chemin.etapes[1].texte` | Installer une boîte dans un premier lieu et observer ce qu’elle change au quotidien. | Eine Box an einem ersten Ort aufstellen und beobachten, was sie im Alltag verändert. |
+|  | `contenu.solarbox.solarbox.chemin.etapes[2].titre` | D’autres lieux | Weitere Orte |
+|  | `contenu.solarbox.solarbox.chemin.etapes[2].texte` | Installer d’autres boîtes, là où elles seront le plus utiles. | Weitere Boxen aufstellen, dort, wo sie am meisten nützen. |
+|  | `contenu.solarbox.solarbox.programme.surtitre` | Le programme | Das Programm |
+|  | `contenu.solarbox.solarbox.programme.titre` | La présentation<br>en un coup d’œil | Die Vorstellung<br>auf einen Blick |
+|  | `contenu.solarbox.solarbox.programme.intro` | Programme proposé, à confirmer. | Vorgeschlagenes Programm, noch zu bestätigen. |
+|  | `contenu.solarbox.solarbox.programme.temps[0].titre` | Présentation du projet | Vorstellung des Projekts |
+|  | `contenu.solarbox.solarbox.programme.temps[0].texte` | IROKO Ventures et WAHHF Foundation présentent SolarBox et ses usages. | IROKO Ventures und die WAHHF Foundation stellen SolarBox und seine Einsatzmöglichkeiten vor. |
+|  | `contenu.solarbox.solarbox.programme.temps[1].titre` | Démonstration d’un prototype | Vorführung eines Prototyps |
+|  | `contenu.solarbox.solarbox.programme.temps[1].texte` | Voir de près une boîte et ce qu’elle contient. | Eine Box aus der Nähe sehen – und was sie enthält. |
+|  | `contenu.solarbox.solarbox.programme.temps[2].titre` | Échanges avec le public | Austausch mit dem Publikum |
+|  | `contenu.solarbox.solarbox.programme.temps[2].texte` | Questions, propositions de lieux, idées de partenariat. | Fragen, Standortvorschläge, Ideen für Partnerschaften. |
+|  | `contenu.solarbox.solarbox.faq.surtitre` | Questions fréquentes | Häufige Fragen |
+|  | `contenu.solarbox.solarbox.faq.titre` | Vos questions<br>sur SolarBox | Ihre Fragen<br>zu SolarBox |
+|  | `contenu.solarbox.solarbox.faq.intro` | Le projet est en préparation : ces réponses seront complétées au fil des annonces. | Das Projekt ist in Vorbereitung: Diese Antworten werden mit jeder Ankündigung ergänzt. |
+|  | `contenu.solarbox.solarbox.faq.action` | Nous écrire | Schreiben Sie uns |
+|  | `contenu.solarbox.solarbox.faq.questions[0].question` | Qu’est-ce que SolarBox ? | Was ist SolarBox? |
+|  | `contenu.solarbox.solarbox.faq.questions[0].reponse` | Un projet en préparation, porté par IROKO Ventures : une boîte prête à poser, avec des panneaux solaires sur le toit et des batteries pour la nuit, pour apporter l’électricité là où le réseau n’arrive pas. | Ein Projekt in Vorbereitung, getragen von IROKO Ventures: eine Box, die nur aufgestellt werden muss, mit Solarmodulen auf dem Dach und Batterien für die Nacht, um Strom dorthin zu bringen, wo das Netz nicht hinreicht. |
+|  | `contenu.solarbox.solarbox.faq.questions[1].question` | Qui porte le projet ? | Wer steht hinter dem Projekt? |
+|  | `contenu.solarbox.solarbox.faq.questions[1].reponse` | IROKO Ventures, du groupe IROKO. Le projet est présenté avec WAHHF Foundation, la branche sociale du groupe. | IROKO Ventures aus der IROKO-Gruppe. Das Projekt wird mit der WAHHF Foundation vorgestellt, dem sozialen Zweig der Gruppe. |
+|  | `contenu.solarbox.solarbox.faq.questions[2].question` | Quand et où aura lieu la présentation ? | Wann und wo findet die Vorstellung statt? |
+|  | `contenu.solarbox.solarbox.faq.questions[2].reponse` | La date et le lieu seront annoncés prochainement sur cette page. Pour être prévenu, laissez vos coordonnées dans le formulaire « Être prévenu ». | Datum und Ort werden in Kürze auf dieser Seite bekannt gegeben. Wenn Sie benachrichtigt werden möchten, hinterlassen Sie Ihre Kontaktdaten im Formular „Benachrichtigt werden“. |
+|  | `contenu.solarbox.solarbox.faq.questions[3].question` | Comment proposer un lieu ? | Wie kann ich einen Standort vorschlagen? |
+|  | `contenu.solarbox.solarbox.faq.questions[3].reponse` | Une école, un centre de santé, un village ou un atelier pourrait accueillir une boîte ? Remplissez le formulaire « Être prévenu » en choisissant votre profil. Aucun lieu n’est encore choisi. | Könnte eine Schule, ein Gesundheitszentrum, ein Dorf oder eine Werkstatt eine Box aufnehmen? Füllen Sie das Formular „Benachrichtigt werden“ aus und wählen Sie Ihr Profil. Noch ist kein Standort ausgewählt. |
+|  | `contenu.solarbox.solarbox.faq.questions[4].question` | Comment soutenir le projet ? | Wie kann ich das Projekt unterstützen? |
+|  | `contenu.solarbox.solarbox.faq.questions[4].reponse` | Entreprise, fondation ou partenaire : choisissez « Partenaire » dans le formulaire « Être prévenu », ou écrivez-nous depuis la page Contact. | Unternehmen, Stiftung oder Partner: Wählen Sie „Partner“ im Formular „Benachrichtigt werden“ oder schreiben Sie uns über die Kontaktseite. |
 |  | `contenu.road-to-europe.bandeauLabel` | Les 10 pays de Road to Europe | Die 10 Länder von Road to Europe |
 |  | `contenu.road-to-europe.pastille.texte` | Après Yaoundé en avril 2026, cap sur Douala en mars 2027 | Nach Yaoundé im April 2026 geht es im März 2027 nach Douala |
 |  | `contenu.road-to-europe.titre` | Votre route vers<br>l’Europe<br>commence ici. | Ihr Weg nach<br>Europa<br>beginnt hier. |
@@ -2278,78 +2376,101 @@ Fichier : `src/locales/simulation/de.json` (251 textes, dont 9 à relire).
 
 ## summit
 
-Fichier : `src/locales/summit/de.json` (313 textes, dont 27 à relire).
+Fichier : `src/locales/summit/de.json` (321 textes, dont 21 à relire).
 
 | | Clé | Français | Allemand |
 |---|---|---|---|
 |  | `seoDescription` | IROKO Innovation Summit 2027 à Abidjan, en mars 2027 : 4 jours de conférences, d’ateliers de simulation, de clinique de l’innovation et de rendez-vous B2B, pour concevoir, simuler et protéger les inventions. | IROKO Innovation Summit 2027 in Abidjan, im März 2027: 4 Tage Konferenzen, Simulations-Workshops, Innovationsklinik und B2B-Termine, um Erfindungen zu entwickeln, zu simulieren und zu schützen. |
-|  | `aConfirmer` | à confirmer | zu bestätigen |
 |  | `nouvelOnglet` | (nouvel onglet) | (neuer Tab) |
-|  | `hero.organise` | Organisé par le groupe IROKO | Veranstaltet von der IROKO-Gruppe |
+|  | `lireSuite` | Lire la suite | Weiterlesen |
+|  | `hero.etiquette` | Le sommet a lieu à | Der Gipfel findet statt in |
+|  | `hero.legende` | Visuel d’illustration | Illustration |
 | \* | `hero.preinscrire` | Me pré-inscrire | Vorab anmelden <br>_Note : « Me pré-inscrire » rendu par « Vorab anmelden »_ |
 |  | `hero.programme` | Voir le programme | Zum Programm |
-|  | `hero.moisBientot` | {{mois}} · dates exactes annoncées prochainement | {{mois}} · genaue Termine folgen in Kürze |
-|  | `hero.proposition` | Proposition : {{dates}} | Vorschlag: {{dates}} |
-|  | `hero.aVenir` | À venir | Demnächst |
-|  | `hero.fiche.titre` | Fiche technique | Eckdaten |
-|  | `hero.fiche.format` | Format | Format |
-|  | `hero.fiche.date` | Date | Datum |
-|  | `hero.fiche.lieu` | Lieu | Ort |
-|  | `hero.fiche.organisateur` | Organisateur | Veranstalter |
-|  | `hero.fiche.participants` | Participants attendus | Erwartete Teilnehmende |
-| \* | `concept.surtitre` | Le concept | Das Konzept <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `concept.titre[0]` | Concevoir, protéger, | Entwickeln, schützen, <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `concept.titre[1]` | partager. | teilen. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `concept.piece.surtitre` | La pièce fil rouge | Das Leitbauteil <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `concept.piece.titre` | Une pièce, deux protections. | Ein Bauteil, zwei Schutzrechte. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `concept.piece.choix` | Ce que l’on protège | Was geschützt wird <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `concept.piece.fonction` | Sa fonction → brevet | Seine Funktion → Patent <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `concept.piece.forme` | Sa forme → dessin et modèle | Seine Form → Muster & Modell <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `concept.piece.altFonction` | Une pièce mécanique, un dissipateur à ailettes : ses ailettes, qui la refroidissent, sont mises en évidence. C’est sa fonction, protégée par un brevet. | Ein mechanisches Bauteil, ein Kühlkörper mit Rippen: Seine Rippen, die ihn kühlen, sind hervorgehoben. Das ist seine Funktion, geschützt durch ein Patent. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `concept.piece.altForme` | Une pièce mécanique, un dissipateur à ailettes : son contour extérieur est mis en évidence. C’est sa forme, protégée par un dessin et modèle industriel. | Ein mechanisches Bauteil, ein Kühlkörper mit Rippen: Seine äußere Kontur ist hervorgehoben. Das ist seine Form, geschützt durch ein gewerbliches Muster oder Modell. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `concept.piece.legende` | Une même pièce peut cumuler deux protections. Ne divulguez jamais avant d’avoir déposé. | Ein und dasselbe Bauteil kann zwei Schutzrechte kombinieren. Niemals vor der Anmeldung offenlegen. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-|  | `pourquoi.surtitre` | Pourquoi ce sommet | Warum dieser Gipfel |
-|  | `pourquoi.titre[0]` | Bien conçue, | Gut konstruiert, |
-|  | `pourquoi.titre[1]` | bien protégée. | gut geschützt. |
-|  | `pourquoi.valeur` | Ce que le sommet apporte à l’Afrique de l’Ouest | Was der Gipfel Westafrika bringt |
+|  | `bandeauLabel` | Les verbes et les outils du sommet | Die Verben und Werkzeuge des Gipfels |
+|  | `bandeau[0]` | Concevoir | Entwickeln |
+|  | `bandeau[1]` | Simuler | Simulieren |
+|  | `bandeau[2]` | Protéger | Schützen |
+|  | `bandeau[3]` | Partager | Teilen |
+|  | `bandeau[4]` | FEA | FEA |
+|  | `bandeau[5]` | CFD | CFD |
+|  | `bandeau[6]` | CAO | CAD |
+|  | `bandeau[7]` | OAPI | OAPI |
+| \* | `pourquoi.surtitre` | Pourquoi venir | Warum kommen <br>_Note : « Teilen » (Partager) et « Begegnen » (Rencontrer)_ |
+| \* | `pourquoi.titre` | Concevoir, simuler,<br>protéger, partager. | Entwickeln, simulieren,<br>schützen, teilen. <br>_Note : « Teilen » (Partager) et « Begegnen » (Rencontrer)_ |
+| \* | `pourquoi.intro` | Un sommet international de 4 jours (conférences, ateliers, clinique, B2B), pour 300 à 400 participants : ingénieurs, industriels, startups, artisans, étudiants, juristes, institutions. | Ein internationaler Gipfel über 4 Tage (Konferenzen, Workshops, Klinik, B2B) für 300 bis 400 Teilnehmende: Ingenieure, Industrieunternehmen, Start-ups, Handwerker, Studierende, Juristen, Institutionen. <br>_Note : « Teilen » (Partager) et « Begegnen » (Rencontrer)_ |
+| \* | `piece.surtitre` | La pièce fil rouge | Das Leitbauteil <br>_Note : « La pièce fil rouge » rendu par « Das Leitbauteil » (terme du document allemand)_ |
+|  | `piece.titre` | Une pièce,<br>deux protections. | Ein Bauteil,<br>zwei Schutzrechte. |
+|  | `piece.intro` | Une même pièce mécanique sert d’exemple tout au long du sommet. Choisissez ce que l’on protège. | Ein und dasselbe mechanische Bauteil dient während des ganzen Gipfels als Beispiel. Wählen Sie, was geschützt wird. |
+|  | `piece.choix` | Ce que l’on protège | Was geschützt wird |
+|  | `piece.fonction` | Sa fonction → brevet | Seine Funktion → Patent |
+|  | `piece.forme` | Sa forme → dessin et modèle | Seine Form → Muster & Modell |
+|  | `piece.altFonction` | Une pièce mécanique, un dissipateur à ailettes : ses ailettes, qui la refroidissent, sont mises en évidence. C’est sa fonction, protégée par un brevet. | Ein mechanisches Bauteil, ein Kühlkörper mit Rippen: Seine Rippen, die ihn kühlen, sind hervorgehoben. Das ist seine Funktion, geschützt durch ein Patent. |
+|  | `piece.altForme` | Une pièce mécanique, un dissipateur à ailettes : son contour extérieur est mis en évidence. C’est sa forme, protégée par un dessin et modèle industriel. | Ein mechanisches Bauteil, ein Kühlkörper mit Rippen: Seine äußere Kontur ist hervorgehoben. Das ist seine Form, geschützt durch ein gewerbliches Muster oder Modell. |
+|  | `piece.legende` | Une même pièce peut cumuler deux protections. Ne divulguez jamais avant d’avoir déposé. | Ein und dasselbe Bauteil kann zwei Schutzrechte kombinieren. Niemals vor der Anmeldung offenlegen. |
+|  | `constat.surtitre` | Pourquoi ce sommet | Warum dieser Gipfel |
+|  | `constat.titre` | Bien conçue,<br>bien protégée. | Gut konstruiert,<br>gut geschützt. |
+|  | `constat.valeur` | Ce que le sommet apporte | Was der Gipfel bringt |
 |  | `objectifs.surtitre` | Les objectifs | Die Ziele |
-|  | `objectifs.titre[0]` | Trois objectifs | Drei Ziele |
-|  | `objectifs.titre[1]` | guident le sommet. | leiten den Gipfel. |
+|  | `objectifs.titre` | Trois objectifs<br>guident le sommet. | Drei Ziele<br>leiten den Gipfel. |
 |  | `programme.surtitre` | Le programme | Das Programm |
-|  | `programme.titre[0]` | Quatre jours, | Vier Tage, |
-|  | `programme.titre[1]` | jour par jour. | Tag für Tag. |
-|  | `programme.onglets` | Les quatre jours du sommet | Die vier Tage des Gipfels |
+|  | `programme.titre` | Quatre jours,<br>de l’idée au brevet. | Vier Tage,<br>von der Idee zum Patent. |
+|  | `programme.intro` | Comprendre (Jour 1), pratiquer (Jour 2), transmettre (Jour 3), concrétiser (Jour 4). | Verstehen (Tag 1), üben (Tag 2), weitergeben (Tag 3), umsetzen (Tag 4). |
+|  | `programme.action` | Programme complet | Vollständiges Programm |
 |  | `programme.jour` | Jour {{n}} | Tag {{n}} |
+|  | `programme.carte` | {{titre}} : « {{devise}} » | {{titre}}: „{{devise}}“ |
+|  | `programme.titreJour` | {{jour}} · {{titre}} : « {{devise}} » | {{jour}} · {{titre}}: „{{devise}}“ |
+|  | `programme.completSurtitre` | Le programme complet | Das vollständige Programm |
+|  | `programme.completTitre` | Jour par jour. | Tag für Tag. |
 |  | `programme.horaires` | Horaires indicatifs, ajustés selon la disponibilité des intervenants. | Die Uhrzeiten sind Richtwerte und werden an die Verfügbarkeit der Referenten angepasst. |
 |  | `programme.gratuit` | Gratuit pour les publics WAHHF | Kostenlos für WAHHF-Zielgruppen |
 |  | `programme.parallele` | En parallèle | Parallel |
-|  | `programme.titreJour` | {{jour}} · {{titre}} : « {{devise}} » | {{jour}} · {{titre}}: „{{devise}}“ |
-|  | `acteurs.surtitre` | Les acteurs | Die Akteure |
-|  | `acteurs.titre[0]` | Cinq acteurs, | Fünf Akteure, |
-|  | `acteurs.titre[1]` | un même message. | eine Botschaft. |
-|  | `acteurs.intro` | Chaque acteur apporte une pièce indispensable : sans l’une d’elles, le message « concevoir, protéger, partager » perd sa cohérence. | Jeder Akteur liefert ein unverzichtbares Puzzleteil: Fehlt eines davon, verliert die Botschaft „entwickeln, schützen, teilen“ ihre Stimmigkeit. |
-|  | `acteurs.contributions` | Contributions | Beiträge |
-|  | `acteurs.interventions` | Au programme | Im Programm |
-|  | `partenaires.surtitre` | Partenaires clés | Wichtigste Partner |
-|  | `partenaires.titre[0]` | Les partenaires | Die Partner |
-|  | `partenaires.titre[1]` | du sommet. | des Gipfels. |
-|  | `partenaires.institutions` | Partenaires institutionnels | Institutionelle Partner |
-|  | `billetterie.surtitre` | Billetterie | Tickets |
-|  | `billetterie.titre[0]` | Deux façons | Zwei Wege |
-|  | `billetterie.titre[1]` | de participer. | zur Teilnahme. |
-|  | `billetterie.pass` | Pass | Pass |
-|  | `billetterie.gratuit` | Gratuit | Kostenlos |
-|  | `intervenants.surtitre` | Les intervenants | Die Referenten |
-|  | `intervenants.titre[0]` | Des experts IROKO, | IROKO-Experten, |
-|  | `intervenants.titre[1]` | révélés en janvier. | vorgestellt im Januar. |
-| \* | `intervenants.carte` | Intervenant révélé en janvier | Referent wird im Januar vorgestellt <br>_Note : « Intervenant révélé en janvier » rendu par « Referent wird im Januar vorgestellt »_ |
 |  | `etapes.surtitre` | Prochaines étapes | Nächste Schritte |
-|  | `etapes.titre[0]` | D’ici au sommet. | Der Weg zum Gipfel. |
+|  | `etapes.titre` | D’ici au sommet. | Der Weg zum Gipfel. |
+|  | `etapes.intro` | Le calendrier public, de l’annonce au bilan. | Der öffentliche Zeitplan, von der Ankündigung bis zur Bilanz. |
 |  | `etapes.enCours` | En ce moment | Aktuell |
-|  | `lieu.surtitre` | Le lieu | Der Ort |
-|  | `lieu.salle` | Salle annoncée prochainement. | Veranstaltungsort wird in Kürze bekannt gegeben. |
+|  | `etapes.proposition` | Proposition : {{dates}} | Vorschlag: {{dates}} |
+|  | `partenaires.surtitre` | Partenaires clés | Wichtigste Partner |
+|  | `partenaires.titre` | Le groupe IROKO<br>et ses experts. | Die IROKO-Gruppe<br>und ihre Experten. |
+|  | `partenaires.intro` | Tous les intervenants sont des experts IROKO, chacun dans son domaine. | Alle Referenten sind IROKO-Experten, jeweils in ihrem Fachgebiet. |
+|  | `partenaires.institutions` | Partenaires institutionnels | Institutionelle Partner |
+|  | `acteurs.surtitre` | Les acteurs | Die Akteure |
+|  | `acteurs.titre` | Cinq acteurs,<br>un même message. | Fünf Akteure,<br>eine Botschaft. |
+|  | `acteurs.intro` | Chaque acteur apporte une pièce indispensable : sans l’une d’elles, le message « concevoir, protéger, partager » perd sa cohérence. | Jeder Akteur liefert ein unverzichtbares Puzzleteil: Fehlt eines davon, verliert die Botschaft „entwickeln, schützen, teilen“ ihre Stimmigkeit. |
+|  | `acteurs.interventions` | Au programme | Im Programm |
+|  | `billetterie.surtitre` | Billetterie | Tickets |
+|  | `billetterie.titre` | Deux façons<br>de participer. | Zwei Wege<br>zur Teilnahme. |
+|  | `billetterie.intro` | Le prix du pass est annoncé prochainement : pré-inscrivez-vous pour être prévenu. | Der Preis des Passes wird in Kürze bekannt gegeben: Melden Sie sich vorab an, um informiert zu werden. |
+|  | `faq.surtitre` | Vos questions | Ihre Fragen |
+|  | `faq.titre` | Des réponses<br>claires. | Klare<br>Antworten. |
+|  | `faq.intro` | Ce qui est arrêté, et ce qui sera annoncé prochainement. | Was feststeht und was in Kürze bekannt gegeben wird. |
+|  | `faq.action` | Nous écrire | Schreiben Sie uns |
+|  | `autres.surtitre` | À voir aussi | Siehe auch |
+|  | `autres.titre` | Les autres<br>rendez-vous. | Die weiteren<br>Termine. |
+|  | `autres.guides[0].icon` | parcours | parcours |
+|  | `autres.guides[0].surtitre` | Événement | Veranstaltung |
+|  | `autres.guides[0].titre` | Wahhfjobs & Road to Europe Week | Wahhfjobs & Road to Europe Week |
+|  | `autres.guides[0].texte` | Douala, mars 2027 : cinq jours pour préparer son départ, son installation ou son expatriation. | Douala, März 2027: fünf Tage, um Ausreise, Ankommen oder Auswanderung vorzubereiten. |
+|  | `autres.guides[0].lien` | Voir l’événement | Zur Veranstaltung |
+|  | `autres.guides[0].to` | /evenements/road-to-europe | /evenements/road-to-europe |
+|  | `autres.guides[1].icon` | logiciel | logiciel |
+|  | `autres.guides[1].surtitre` | Programme solidaire | Gemeinnütziges Programm |
+|  | `autres.guides[1].titre` | La simulation numérique solidaire | Gemeinnützige Ingenieursimulation |
+|  | `autres.guides[1].texte` | Des simulations gratuites pour les petites structures du Cameroun. | Kostenlose Simulationen für kleine Organisationen in Kamerun. |
+|  | `autres.guides[1].lien` | Découvrir le programme | Zum Programm |
+|  | `autres.guides[1].to` | /simulation | /simulation |
+|  | `autres.guides[2].icon` | presentation | presentation |
+|  | `autres.guides[2].surtitre` | Édition passée | Vergangene Ausgabe |
+|  | `autres.guides[2].titre` | Journée du 25 avril 2026 | Aktionstag am 25. April 2026 |
+|  | `autres.guides[2].texte` | À l’Albatros Hotel de Yaoundé. | Im Albatros Hotel in Yaoundé. |
+|  | `autres.guides[2].lien` | Voir la journée | Zum Aktionstag |
+|  | `autres.guides[2].to` | /evenements/journee-2026-04-25 | /evenements/journee-2026-04-25 |
+|  | `final.titre` | Concevez-le.<br>Simulez-le.<br>Protégez-le. | Entwickeln.<br>Simulieren.<br>Schützen. |
+|  | `final.intro` | Pré-inscrivez-vous pour être prévenu de l’ouverture des inscriptions et de l’annonce du prix du pass. | Melden Sie sich vorab an, um bei der Öffnung der Anmeldung und der Bekanntgabe des Pass-Preises informiert zu werden. |
+|  | `final.action` | Me pré-inscrire | Vorab anmelden |
+|  | `final.action2` | Nous écrire | Schreiben Sie uns |
 |  | `preinscription.surtitre` | Pré-inscription | Voranmeldung |
-|  | `preinscription.titre[0]` | Restez informé. | Bleiben Sie informiert. |
+|  | `preinscription.titre` | Restez informé. | Bleiben Sie informiert. |
 |  | `preinscription.intro` | Laissez vos coordonnées pour être prévenu de l’ouverture des inscriptions, du prix du pass et des appels à candidatures. | Hinterlassen Sie Ihre Kontaktdaten, um bei der Öffnung der Anmeldung, der Bekanntgabe des Pass-Preises und der Ausschreibungen informiert zu werden. |
 |  | `preinscription.obligatoires` | Les champs suivis de * sont obligatoires. | Mit * markierte Felder sind Pflichtfelder. |
 |  | `preinscription.choisir` | Choisir dans la liste | Bitte auswählen |
@@ -2396,30 +2517,16 @@ Fichier : `src/locales/summit/de.json` (313 textes, dont 27 à relire).
 |  | `preinscription.draft.profil` | Profil | Profil |
 |  | `preinscription.draft.interets` | Intérêts | Interessen |
 |  | `preinscription.draft.consent` | J’accepte que mes informations soient traitées par WAHHF Foundation pour me tenir informé du sommet (RGPD). | Ich bin einverstanden, dass die WAHHF Foundation meine Angaben verarbeitet, um mich über den Gipfel zu informieren (DSGVO). |
-|  | `faq.surtitre` | Vos questions | Ihre Fragen |
-|  | `faq.titre[0]` | Des réponses | Klare |
-|  | `faq.titre[1]` | claires. | Antworten. |
-|  | `faq.intro` | Ce qui est arrêté, et ce qui sera annoncé prochainement. | Was feststeht und was in Kürze bekannt gegeben wird. |
-|  | `faq.action` | Nous écrire | Schreiben Sie uns |
-|  | `autres.surtitre` | Autres événements | Weitere Veranstaltungen |
-|  | `autres.titre[0]` | Les autres | Die weiteren |
-|  | `autres.titre[1]` | rendez-vous. | Termine. |
-|  | `autres.voir` | Voir l’événement | Zur Veranstaltung |
-|  | `contenu.sousTitre` | _(français dans le fichier de données)_ | Spitzeningenieurwesen & Geistiges Eigentum: schützen, was Afrika erfindet. |
 |  | `contenu.message` | _(français dans le fichier de données)_ | Entwickeln. Simulieren. Schützen. |
 |  | `contenu.datesProposees.texte` | _(français dans le fichier de données)_ | Dienstag, 16. bis Freitag, 19. März 2027 |
-|  | `contenu.fiche.format` | _(français dans le fichier de données)_ | Internationaler Gipfel, 4 Tage (Konferenzen, Workshops, Klinik, B2B) |
-|  | `contenu.fiche.lieu` | _(français dans le fichier de données)_ | Abidjan, Côte d’Ivoire |
-|  | `contenu.fiche.salle` | _(français dans le fichier de données)_ | Veranstaltungsort wird in Kürze bekannt gegeben |
-|  | `contenu.fiche.organisateur` | _(français dans le fichier de données)_ | IROKO-Gruppe: Alle Referenten sind IROKO-Experten, jeweils in ihrem Fachgebiet (Ingenieurwesen, OAPI-zugelassenes geistiges Eigentum, Hochschulforschung in Deutschland) |
-|  | `contenu.fiche.participants` | _(français dans le fichier de données)_ | 300 bis 400: Ingenieure, Industrieunternehmen, Start-ups, Handwerker, Studierende, Juristen, Institutionen |
-|  | `contenu.synthese` | _(français dans le fichier de données)_ | Der IROKO Innovation Summit 2027 verbindet digitales Ingenieurwesen mit dem rechtlichen Schutz von Innovationen. Vier Tage lang zeigt er in Abidjan, dass eine Erfindung nur dann dauerhaften Wert hat, wenn sie zugleich gut konstruiert und gut geschützt ist. |
-| \* | `contenu.concept[0].titre` | WAHHF on Wheel | Entwickeln <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `contenu.concept[0].texte` | Notre clinique mobile parcourt les zones les plus reculées du Cameroun pour offrir des soins primaires gratuits : consultations, vaccinations, dépistages et sensibilisation à l’hygiène. | IROKO Engineering zeigt live, wie numerische Simulation (FEA, CFD, Aerodynamik, Elektromagnetik, CAD) die Entwicklung zuverlässiger Produkte beschleunigt und Kosten senkt. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `contenu.concept[1].titre` | L’Académie de langues | Schützen <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `contenu.concept[1].texte` | Un programme gratuit d’apprentissage de l’allemand, de l’anglais et de l’italien, du niveau A1 au niveau C1, avec des guides d’orientation vérifiés vers 10 pays européens. | Die OAPI-zugelassene IP-Expertin von IROKO zeigt, wie diese Schöpfungen zu rechtlichen Vermögenswerten werden: Die Funktion eines mechanischen Bauteils wird durch ein Patent geschützt, seine Form durch ein gewerbliches Muster oder Modell. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `contenu.concept[2].titre` | Prochaine journée de la fondation (TODO) | Teilen <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
-| \* | `contenu.concept[2].texte` | _(français dans le fichier de données)_ | Die WAHHF Foundation öffnet jungen Menschen, Handwerkern und Start-ups den kostenlosen Zugang; IROKO-Experten, die an deutschen Universitäten lehren, bringen Technologietransfer ein. <br>_Note : « Teilen » (Partager) et la phrase des professeurs reformulée : « IROKO-Experten, die an deutschen Universitäten lehren »_ |
+| \* | `contenu.pourquoi[0].titre` | WAHHF on Wheel | Entwickeln <br>_Note : « Teilen » (Partager) et « Begegnen » (Rencontrer)_ |
+| \* | `contenu.pourquoi[0].texte` | Notre clinique mobile parcourt les zones les plus reculées du Cameroun pour offrir des soins primaires gratuits : consultations, vaccinations, dépistages et sensibilisation à l’hygiène. | IROKO Engineering zeigt live, wie numerische Simulation die Entwicklung zuverlässiger Produkte beschleunigt und Kosten senkt. <br>_Note : « Teilen » (Partager) et « Begegnen » (Rencontrer)_ |
+| \* | `contenu.pourquoi[1].titre` | L’Académie de langues | Schützen <br>_Note : « Teilen » (Partager) et « Begegnen » (Rencontrer)_ |
+| \* | `contenu.pourquoi[1].texte` | Un programme gratuit d’apprentissage de l’allemand, de l’anglais et de l’italien, du niveau A1 au niveau C1, avec des guides d’orientation vérifiés vers 10 pays européens. | Die OAPI-zugelassene IP-Expertin von IROKO zeigt, wie eine Schöpfung zu einem rechtlichen Vermögenswert wird. <br>_Note : « Teilen » (Partager) et « Begegnen » (Rencontrer)_ |
+| \* | `contenu.pourquoi[2].titre` | Votre route vers<br>l’Europe<br>commence ici. | Teilen <br>_Note : « Teilen » (Partager) et « Begegnen » (Rencontrer)_ |
+| \* | `contenu.pourquoi[2].texte` | _(français dans le fichier de données)_ | Die WAHHF Foundation öffnet jungen Menschen, Handwerkern und Start-ups den kostenlosen Zugang. <br>_Note : « Teilen » (Partager) et « Begegnen » (Rencontrer)_ |
+| \* | `contenu.pourquoi[3].titre` | Prochaine journée de la fondation (TODO) | Begegnen <br>_Note : « Teilen » (Partager) et « Begegnen » (Rencontrer)_ |
+| \* | `contenu.pourquoi[3].texte` | _(français dans le fichier de données)_ | Deutsche Professoren, ivorische Hochschulen und Industrieunternehmen, Investoren: gezielte B2B-Termine. <br>_Note : « Teilen » (Partager) et « Begegnen » (Rencontrer)_ |
 |  | `contenu.constat` | _(français dans le fichier de données)_ | In Westafrika gibt es technische Innovation, doch sie wird selten simuliert, validiert und geschützt. Erfinder verlieren ihre Schöpfungen, weil sie sie nicht anmelden; Unternehmen haben keinen Zugang zu den Ingenieurwerkzeugen, die ihre europäischen Wettbewerber nutzen. Der Gipfel bringt beide Schritte zusammen: von der Idee zum digitalen Prototyp, vom Prototyp zum OAPI-Schutzrecht, gültig in allen 17 Mitgliedstaaten. |
 |  | `contenu.valeurAjoutee[0]` | Portugal | Lokale Erfindungen, die technisch validiert und rechtlich geschützt sind – und damit finanzierbar und exportfähig. |
 |  | `contenu.valeurAjoutee[1]` | Poland | Eine direkte Brücke zwischen deutschen Universitäten und dem ivorischen Ökosystem: Hochschulen, Industrie, Start-ups. |
@@ -2434,12 +2541,11 @@ Fichier : `src/locales/summit/de.json` (313 textes, dont 27 à relire).
 |  | `contenu.objectifs[1].points[0]` | Portugal | Ingenieure und Studierende in betreuten Workshops mit Simulationswerkzeugen (FEA, CFD, CAD) üben lassen. |
 |  | `contenu.objectifs[1].points[1]` | Poland | Handwerker, Start-ups und Forschende für IP-Grundregeln sensibilisieren: Vertraulichkeit, Neuheit, Anmeldung vor Offenlegung. |
 |  | `contenu.objectifs[1].points[2]` | Denmark | Teilnahmezertifikate ausstellen, die von IROKO und der WAHHF Foundation gemeinsam unterzeichnet sind. |
-|  | `contenu.objectifs[2].titre` | Prochaine journée de la fondation (TODO) | Internationale Vernetzung |
+|  | `contenu.objectifs[2].titre` | Votre route vers<br>l’Europe<br>commence ici. | Internationale Vernetzung |
 |  | `contenu.objectifs[2].sousTitre` | _(français dans le fichier de données)_ | Deutschland und die Côte d’Ivoire verbinden |
 |  | `contenu.objectifs[2].points[0]` | Portugal | Dauerhafte Verbindungen zwischen deutschen Professoren, Ingenieurhochschulen und ivorischen Industrieunternehmen schaffen. |
 |  | `contenu.objectifs[2].points[1]` | Poland | Gemeinsame Forschungsprojekte, Praktika und Austauschprogramme identifizieren. |
 |  | `contenu.objectifs[2].points[2]` | Denmark | Gezielte B2B-Termine zwischen Projektträgern, Investoren und technischen Partnern organisieren. |
-|  | `contenu.progression` | _(français dans le fichier de données)_ | Verstehen (Tag 1), üben (Tag 2), weitergeben (Tag 3), umsetzen (Tag 4). |
 |  | `contenu.programme[0].titre` | WAHHF on Wheel | Eröffnung |
 |  | `contenu.programme[0].devise` | _(français dans le fichier de données)_ | Von der Idee zum Patent |
 |  | `contenu.programme[0].theme` | _(français dans le fichier de données)_ | Innovation existiert rechtlich erst, wenn sie geschützt ist. |
@@ -2447,11 +2553,11 @@ Fichier : `src/locales/summit/de.json` (313 textes, dont 27 à relire).
 |  | `contenu.programme[0].sequences[0].contenu` | _(français dans le fichier de données)_ | Ausgabe der Badges und Teilnehmer-Kits, Begrüßungskaffee. |
 |  | `contenu.programme[0].sequences[1].titre` | L’Académie de langues | Eröffnungszeremonie |
 |  | `contenu.programme[0].sequences[1].contenu` | _(français dans le fichier de données)_ | Grußworte der Mitveranstalter und der geladenen Ehrengäste, offizielle Bekanntgabe der Allianz IROKO / IP. |
-|  | `contenu.programme[0].sequences[2].titre` | Prochaine journée de la fondation (TODO) | Keynote 1: „Von der Idee zum Patent“ |
+|  | `contenu.programme[0].sequences[2].titre` | Votre route vers<br>l’Europe<br>commence ici. | Keynote 1: „Von der Idee zum Patent“ |
 |  | `contenu.programme[0].sequences[2].contenu` | _(français dans le fichier de données)_ | Der Weg einer Erfindung: Entwicklung, digitale Validierung, OAPI-Anmeldung, Verwertung. |
-|  | `contenu.programme[0].sequences[3].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Pause & Networking |
+|  | `contenu.programme[0].sequences[3].titre` | Prochaine journée de la fondation (TODO) | Pause & Networking |
 |  | `contenu.programme[0].sequences[3].contenu` | _(français dans le fichier de données)_ | Besuch des Demonstrationsbereichs von IROKO Engineering. |
-|  | `contenu.programme[0].sequences[4].titre` | _(français dans le fichier de données)_ | Keynote 2: „Digitales Ingenieurwesen im Dienst der afrikanischen Industrie“ |
+|  | `contenu.programme[0].sequences[4].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Keynote 2: „Digitales Ingenieurwesen im Dienst der afrikanischen Industrie“ |
 |  | `contenu.programme[0].sequences[4].contenu` | _(français dans le fichier de données)_ | Vortrag eines IROKO-Experten, Professor an einer deutschen Universität. |
 |  | `contenu.programme[0].sequences[5].titre` | _(français dans le fichier de données)_ | Mittagessen |
 |  | `contenu.programme[0].sequences[5].contenu` | _(français dans le fichier de données)_ | Networking-Mittagessen. |
@@ -2472,11 +2578,11 @@ Fichier : `src/locales/summit/de.json` (313 textes, dont 27 à relire).
 |  | `contenu.programme[1].sequences[0].contenu` | _(français dans le fichier de données)_ | Start des Technik-Tages. |
 |  | `contenu.programme[1].sequences[1].titre` | L’Académie de langues | Workshop A: FEA (Finite-Elemente-Analyse) |
 |  | `contenu.programme[1].sequences[1].contenu` | _(français dans le fichier de données)_ | Spannungen, Verformungen und Ermüdung eines mechanischen Bauteils; Materialoptimierung. |
-|  | `contenu.programme[1].sequences[2].titre` | Prochaine journée de la fondation (TODO) | Workshop B: CAD |
+|  | `contenu.programme[1].sequences[2].titre` | Votre route vers<br>l’Europe<br>commence ici. | Workshop B: CAD |
 |  | `contenu.programme[1].sequences[2].contenu` | _(français dans le fichier de données)_ | Von der Skizze zum parametrischen 3D-Modell, bereit für Simulation und Anmeldung. |
-|  | `contenu.programme[1].sequences[3].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Pause |
+|  | `contenu.programme[1].sequences[3].titre` | Prochaine journée de la fondation (TODO) | Pause |
 |  | `contenu.programme[1].sequences[3].contenu` | _(français dans le fichier de données)_ | Demonstrationsbereich. |
-|  | `contenu.programme[1].sequences[4].titre` | _(français dans le fichier de données)_ | Workshop C: CFD & Aerodynamik |
+|  | `contenu.programme[1].sequences[4].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Workshop C: CFD & Aerodynamik |
 |  | `contenu.programme[1].sequences[4].contenu` | _(français dans le fichier de données)_ | Strömungen, Druckverluste, Aerodynamik eines Profils oder Fahrzeugs. |
 |  | `contenu.programme[1].sequences[5].titre` | _(français dans le fichier de données)_ | Workshop D: Elektromagnetik |
 |  | `contenu.programme[1].sequences[5].contenu` | _(français dans le fichier de données)_ | Simulation von Motoren und Antennen, elektromagnetische Verträglichkeit. |
@@ -2490,18 +2596,18 @@ Fichier : `src/locales/summit/de.json` (313 textes, dont 27 à relire).
 |  | `contenu.programme[1].sequences[9].contenu` | _(français dans le fichier de données)_ | Bekanntgabe der für die Klinik an Tag 3 ausgewählten Projekte. |
 |  | `contenu.programme[1].encadre.titre` | _(français dans le fichier de données)_ | Workshop-Format |
 |  | `contenu.programme[1].encadre.texte` | _(français dans le fichier de données)_ | Gruppen von 20 bis 30 Teilnehmenden, mit vorheriger Anmeldung, an Arbeitsplätzen oder mit projizierter Demonstration. In jedem Zeitfenster laufen zwei Workshops parallel. |
-|  | `contenu.programme[2].titre` | Prochaine journée de la fondation (TODO) | Soziale Wirkung & Schulungen |
+|  | `contenu.programme[2].titre` | Votre route vers<br>l’Europe<br>commence ici. | Soziale Wirkung & Schulungen |
 |  | `contenu.programme[2].devise` | _(français dans le fichier de données)_ | Innovation für alle |
 |  | `contenu.programme[2].theme` | _(français dans le fichier de données)_ | Die Werkzeuge und Rechte der Innovation denen öffnen, die bisher keinen Zugang haben. |
 |  | `contenu.programme[2].sequences[0].titre` | WAHHF on Wheel | Empfang |
 |  | `contenu.programme[2].sequences[0].contenu` | _(français dans le fichier de données)_ | Vorstellung des Solidaritätsprogramms durch die WAHHF Foundation. |
 |  | `contenu.programme[2].sequences[1].titre` | L’Académie de langues | Innovationsklinik |
 |  | `contenu.programme[2].sequences[1].contenu` | _(français dans le fichier de données)_ | Einzelberatungen von 20 Minuten: Ein Projektträger trifft einen IROKO-Ingenieur und einen IP-Berater. |
-|  | `contenu.programme[2].sequences[2].titre` | Prochaine journée de la fondation (TODO) | Kostenlose WAHHF-Schulungen |
+|  | `contenu.programme[2].sequences[2].titre` | Votre route vers<br>l’Europe<br>commence ici. | Kostenlose WAHHF-Schulungen |
 |  | `contenu.programme[2].sequences[2].contenu` | _(français dans le fichier de données)_ | Module für Handwerker und Start-ups: eigene Schöpfungen schützen, Einführung in CAD, vom Know-how zum Produkt. |
-|  | `contenu.programme[2].sequences[3].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Mittagessen |
+|  | `contenu.programme[2].sequences[3].titre` | Prochaine journée de la fondation (TODO) | Mittagessen |
 |  | `contenu.programme[2].sequences[3].contenu` | _(français dans le fichier de données)_ | Solidarisches Mittagessen. |
-|  | `contenu.programme[2].sequences[4].titre` | _(français dans le fichier de données)_ | B2B-Speed-Networking |
+|  | `contenu.programme[2].sequences[4].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | B2B-Speed-Networking |
 |  | `contenu.programme[2].sequences[4].contenu` | _(français dans le fichier de données)_ | Vorab geplante 10-Minuten-Termine: Start-ups, Industrie, Investoren, Universitäten. |
 |  | `contenu.programme[2].sequences[5].titre` | _(français dans le fichier de données)_ | Pitch junger Innovatoren |
 |  | `contenu.programme[2].sequences[5].contenu` | _(français dans le fichier de données)_ | 8 bis 10 ausgewählte Projekte präsentieren vor einer deutsch-ivorischen Jury. |
@@ -2509,18 +2615,18 @@ Fichier : `src/locales/summit/de.json` (313 textes, dont 27 à relire).
 |  | `contenu.programme[2].sequences[6].contenu` | _(français dans le fichier de données)_ | Handwerker und Unternehmer, die ihre Schöpfungen geschützt haben. |
 |  | `contenu.programme[2].encadre.titre` | _(français dans le fichier de données)_ | Innovationsklinik |
 |  | `contenu.programme[2].encadre.texte` | _(français dans le fichier de données)_ | Jeder Projektträger erhält eine einseitige schriftliche Diagnose: technische Machbarkeit, empfohlener Schutz (Patent, Muster & Modell, Marke) und nächste Schritte. |
-|  | `contenu.programme[3].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Ergebnisse & Abschluss |
+|  | `contenu.programme[3].titre` | Prochaine journée de la fondation (TODO) | Ergebnisse & Abschluss |
 |  | `contenu.programme[3].devise` | _(français dans le fichier de données)_ | Perspektivwechsel |
 |  | `contenu.programme[3].theme` | _(français dans le fichier de données)_ | Vier Tage Austausch in konkrete Verpflichtungen verwandeln. |
 |  | `contenu.programme[3].sequences[0].titre` | WAHHF on Wheel | Präsentation der Ergebnisse |
 |  | `contenu.programme[3].sequences[0].contenu` | _(français dans le fichier de données)_ | Zusammenfassung der Workshops, der Klinik und des B2B durch die Berichterstatter. |
 |  | `contenu.programme[3].sequences[1].titre` | L’Académie de langues | Bekanntgabe der Preisträger |
 |  | `contenu.programme[3].sequences[1].contenu` | _(français dans le fichier de données)_ | Ergebnisse des Pitches: angebotene Begleitung (Simulation und Schutzrechtsanmeldung). |
-|  | `contenu.programme[3].sequences[2].titre` | Prochaine journée de la fondation (TODO) | Abschlusspodium: Perspektivwechsel Deutschland / Côte d’Ivoire |
+|  | `contenu.programme[3].sequences[2].titre` | Votre route vers<br>l’Europe<br>commence ici. | Abschlusspodium: Perspektivwechsel Deutschland / Côte d’Ivoire |
 |  | `contenu.programme[3].sequences[2].contenu` | _(français dans le fichier de données)_ | Deutsche Professoren, ivorische Experten und Institutionen: Hochschulkooperation, Industrie, Schutzrechte. |
-|  | `contenu.programme[3].sequences[3].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Mittagessen |
+|  | `contenu.programme[3].sequences[3].titre` | Prochaine journée de la fondation (TODO) | Mittagessen |
 |  | `contenu.programme[3].sequences[3].contenu` | _(français dans le fichier de données)_ | Abschluss-Mittagessen. |
-|  | `contenu.programme[3].sequences[4].titre` | _(français dans le fichier de données)_ | Unterzeichnung der Vereinbarungen |
+|  | `contenu.programme[3].sequences[4].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Unterzeichnung der Vereinbarungen |
 |  | `contenu.programme[3].sequences[4].contenu` | _(français dans le fichier de données)_ | Partnerschaftsvereinbarungen mit Hochschulen, Institutionen und Unternehmen. |
 |  | `contenu.programme[3].sequences[5].titre` | _(français dans le fichier de données)_ | Zertifikatsverleihung |
 |  | `contenu.programme[3].sequences[5].contenu` | _(français dans le fichier de données)_ | Von IROKO / WAHHF Foundation gemeinsam unterzeichnete Zertifikate. |
@@ -2533,7 +2639,7 @@ Fichier : `src/locales/summit/de.json` (313 textes, dont 27 à relire).
 |  | `contenu.acteurs[0].interventions` | _(français dans le fichier de données)_ | Demo-Bereich (Tag 1 bis 4), Workshops (Tag 2), Klinik (Tag 3). |
 |  | `contenu.acteurs[0].points[0]` | Portugal | Vier Demonstrationen, die auch für Laien verständlich sind, zum Beispiel die farbig sichtbar werdende Spannung in einem Bauteil. |
 |  | `contenu.acteurs[0].points[1]` | Poland | Das mechanische Leitbauteil des Gipfels, das auch Patent und Muster & Modell veranschaulicht. |
-|  | `contenu.acteurs[1].nom` | Wahhfjobs & Road to Europe Week | IROKO: Expertise für Geistiges Eigentum (OAPI-zugelassen) |
+|  | `contenu.acteurs[1].nom` | SolarBox | IROKO: Expertise für Geistiges Eigentum (OAPI-zugelassen) |
 |  | `contenu.acteurs[1].role` | Vice-président | Rechtliche Absicherung |
 |  | `contenu.acteurs[1].contributions` | _(français dans le fichier de données)_ | Keynote „Von der Idee zum Patent“, Moderation des Podiums Patente vs. Muster & Modelle, Schulungsmodule, Schutzdiagnosen. |
 |  | `contenu.acteurs[1].interventions` | _(français dans le fichier de données)_ | Keynote und Podium (Tag 1), runder Tisch (Tag 2), Klinik und Schulungen (Tag 3). |
@@ -2555,11 +2661,15 @@ Fichier : `src/locales/summit/de.json` (313 textes, dont 27 à relire).
 |  | `contenu.acteurs[4].role` | _(français dans le fichier de données)_ | Lokale Verankerung |
 |  | `contenu.acteurs[4].contributions` | _(français dans le fichier de données)_ | Ivorische Industriefälle, Praxisblick, Mobilisierung ihrer Netzwerke. |
 |  | `contenu.acteurs[4].interventions` | _(français dans le fichier de données)_ | Podien (Tag 1 und 4), runder Tisch (Tag 2). |
+|  | `contenu.partenairesCles[0].role` | Président | Technisches Schaufenster |
 |  | `contenu.partenairesCles[0].texte` | Notre clinique mobile parcourt les zones les plus reculées du Cameroun pour offrir des soins primaires gratuits : consultations, vaccinations, dépistages et sensibilisation à l’hygiène. | Ingenieurwesen und numerische Simulation: FEA, CFD, CAD, Elektromagnetik. |
-|  | `contenu.partenairesCles[1].texte` | Un programme gratuit d’apprentissage de l’allemand, de l’anglais et de l’italien, du niveau A1 au niveau C1, avec des guides d’orientation vérifiés vers 10 pays européens. | Sozialer Arm der IROKO-Gruppe: Solidaritätsprogramm und kostenlose Schulungen. |
-|  | `contenu.partenairesCles[2].nom` | Weber | IROKO: Expertise für Geistiges Eigentum (OAPI-zugelassen) |
-|  | `contenu.partenairesCles[2].texte` | _(français dans le fichier de données)_ | Patente, gewerbliche Muster und Modelle, Marken. |
+|  | `contenu.partenairesCles[1].role` | Vice-président | Solidaritätsprogramm |
+|  | `contenu.partenairesCles[1].texte` | Un programme gratuit d’apprentissage de l’allemand, de l’anglais et de l’italien, du niveau A1 au niveau C1, avec des guides d’orientation vérifiés vers 10 pays européens. | Sozialer Arm der IROKO-Gruppe: kostenlose Schulungen und Zugang für junge Menschen, Handwerker und Start-ups. |
+|  | `contenu.partenairesCles[2].nom` | Wahhfjobs & Road to Europe Week | IROKO: Expertise für Geistiges Eigentum |
+|  | `contenu.partenairesCles[2].role` | _(français dans le fichier de données)_ | Rechtliche Absicherung |
+|  | `contenu.partenairesCles[2].texte` | _(français dans le fichier de données)_ | OAPI-zugelassen: Patente, gewerbliche Muster und Modelle, Marken. |
 |  | `contenu.partenairesCles[3].nom` | _(français dans le fichier de données)_ | IROKO-Experten, Professoren deutscher Universitäten |
+|  | `contenu.partenairesCles[3].role` | Secrétaire général | Internationale Glaubwürdigkeit |
 |  | `contenu.partenairesCles[3].texte` | _(français dans le fichier de données)_ | Technologietransfer. |
 |  | `contenu.billetterie[0].titre` | WAHHF on Wheel | Fachbesucher-Pass |
 |  | `contenu.billetterie[0].jours` | _(français dans le fichier de données)_ | Tag 1, 2 und 4 |
@@ -2571,16 +2681,12 @@ Fichier : `src/locales/summit/de.json` (313 textes, dont 27 à relire).
 |  | `contenu.etapes[0].texte` | Notre clinique mobile parcourt les zones les plus reculées du Cameroun pour offrir des soins primaires gratuits : consultations, vaccinations, dépistages et sensibilisation à l’hygiène. | Start der Voranmeldung. |
 |  | `contenu.etapes[1].titre` | L’Académie de langues | Die Referenten |
 |  | `contenu.etapes[1].texte` | Un programme gratuit d’apprentissage de l’allemand, de l’anglais et de l’italien, du niveau A1 au niveau C1, avec des guides d’orientation vérifiés vers 10 pays européens. | Vorstellung der Referenten, Ausschreibungen für WAHHF und Pitch. |
-|  | `contenu.etapes[2].titre` | Prochaine journée de la fondation (TODO) | Die Anmeldungen |
+|  | `contenu.etapes[2].titre` | Votre route vers<br>l’Europe<br>commence ici. | Die Anmeldungen |
 |  | `contenu.etapes[2].texte` | _(français dans le fichier de données)_ | Öffnung der Anmeldung für Workshops und B2B. |
-|  | `contenu.etapes[3].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Der Gipfel |
+|  | `contenu.etapes[3].titre` | Prochaine journée de la fondation (TODO) | Der Gipfel |
 |  | `contenu.etapes[3].texte` | _(français dans le fichier de données)_ | Vier Tage in Abidjan. |
-|  | `contenu.etapes[4].titre` | _(français dans le fichier de données)_ | Die Bilanz |
+|  | `contenu.etapes[4].titre` | Journée du 25 avril 2026 à l’Albatros Hotel | Die Bilanz |
 |  | `contenu.etapes[4].texte` | _(français dans le fichier de données)_ | Rückblick-Video und Wirkungsbericht. |
-|  | `contenu.intervenantsAVenir[0].domaine` | Jeunesse & entrepreneuriat | Ingenieurwesen |
-|  | `contenu.intervenantsAVenir[1].domaine` | _(français dans le fichier de données)_ | Geistiges Eigentum |
-|  | `contenu.intervenantsAVenir[2].domaine` | _(français dans le fichier de données)_ | Deutsche Universität |
-|  | `contenu.intervenantsAVenir[3].domaine` | _(français dans le fichier de données)_ | Ivorische Expertise |
 |  | `contenu.faq[0].question` | Wie ______ Sie? — Ich heiße Marie. | Wer organisiert den Gipfel? |
 |  | `contenu.faq[0].reponse` | _(français dans le fichier de données)_ | Die IROKO-Gruppe. Alle Referenten sind IROKO-Experten, jeweils in ihrem Fachgebiet: Ingenieurwesen, OAPI-zugelassenes geistiges Eigentum, Hochschulforschung in Deutschland. Die WAHHF Foundation, der soziale Arm der Gruppe, trägt das Solidaritätsprogramm. |
 |  | `contenu.faq[1].question` | Wie ______ Sie? — Ich heiße Marie. | Wann und wo findet der Gipfel statt? |
