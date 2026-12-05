@@ -4,7 +4,9 @@
  * la fondation. Un astérisque marque les textes dont le traducteur n'était pas sûr (listes « _relire » des de.json).
  * - Textes fixes : fr.json et de.json de chaque dossier de src/locales.
  * - Données (« contenu ») : le français vient des fichiers de données (src/data, src/services/api.ts, src/config…),
- *   chargés par Vite ; l'élément est retrouvé par son identifiant (id, slug, clé).
+ *   chargés par Vite ; l'élément est retrouvé par son identifiant (id, slug, clé), ou par la table SURCOUCHES quand
+ *   la surcouche n'a pas d'identifiant commun avec ses données (Summit, Qui sommes-nous, arnaques, équipe, simulation).
+ *   Jamais un français deviné : si plusieurs données répondent au même chemin, la ligne renvoie au fichier de données.
  * Usage : npm run i18n:relire
  */
 import { readdirSync, readFileSync, existsSync, statSync, writeFileSync } from 'node:fs';
@@ -30,7 +32,7 @@ const vite = await createServer({ root: ROOT, logLevel: 'silent', server: { midd
 const DATA_MODULES = [
   'src/services/api.ts', 'src/data/accueil-chiffres.ts', 'src/data/accueil-projets.ts', 'src/data/accueil-temoignages.ts', 'src/data/countries.ts', 'src/data/arnaques.ts', 'src/data/events.ts', 'src/data/gallery.ts',
   'src/data/journey.ts', 'src/data/photos.ts', 'src/data/regions.ts', 'src/data/team.ts', 'src/data/teamPortraits.ts',
-  'src/config/contact.ts', 'src/pages/accompagnement/steps.ts',
+  'src/config/contact.ts', 'src/pages/accompagnement/steps.ts', 'src/data/simulation.ts',
 ];
 const pool = []; // { name, value } : chaque export des modules de données
 for (const m of DATA_MODULES) {
@@ -62,14 +64,71 @@ function frenchOf(path) {
       // objet simple (ex. JOURNEY_SECTION, CONTACT) : le chemin entier à partir d'ici
     }
   }
-  // Objets sans identifiant : chercher le chemin restant dans chaque export (ex. contenu.contact.place, contenu.parcours.section.title)
+  // Objets sans identifiant : chercher le chemin restant dans chaque export (ex. contenu.contact.place, contenu.parcours.section.title).
+  // Seulement si toutes les données qui y répondent disent la même chose : sinon, aucun français plutôt qu'un faux.
   for (let cut = 1; cut < segs.length; cut++) {
+    const trouves = new Set();
     for (const { value } of pool) {
       const v = get(value, segs.slice(cut));
-      if (typeof v === 'string') return v;
+      if (typeof v === 'string') trouves.add(v);
     }
+    if (trouves.size === 1) return [...trouves][0];
+    if (trouves.size > 1) return null;
   }
   return null;
+}
+
+/**
+ * Surcouches que leur chemin ne suffit pas à rattacher à leurs données (pas d'identifiant commun), rangées par dossier
+ * de langue : le début du chemin dans son de.json, et ce qui porte le français, comme le site les assemble.
+ * - `export` : l'export de données ; lu case par case (localized), ou par identifiant avec `parId` (localizedList).
+ * - `champ` : le champ de ce nom de l'élément qui le porte (summit.contenu se pose sur le champ `summit` de
+ *   l'événement : src/pages/events/summit/donnees.ts, useSummit).
+ * Une surcouche de ce genre ajoutée au site s'ajoute ici, sinon ses lignes renvoient au fichier de données.
+ */
+const SIM = { offres: 'SIM_OFFRES', publics: 'SIM_PUBLICS', nonPublics: 'SIM_NON_PUBLICS', exemples: 'SIM_EXEMPLES', etapes: 'SIM_ETAPES', familles: 'SIM_FAMILLES', engagements: 'SIM_ENGAGEMENTS', faq: 'SIM_FAQ' };
+const SURCOUCHES = {
+  summit: [{ chemin: 'contenu', champ: 'summit' }],
+  'qui-sommes-nous': [{ chemin: 'contenu.etapes', export: 'TIMELINE_MILESTONES' }],
+  accompagnement: [
+    { chemin: 'contenu.arnaques.signes', export: 'SCAM_SIGNS' },
+    { chemin: 'contenu.arnaques.fauxMessage', export: 'FAKE_MESSAGE' },
+    { chemin: 'contenu.arnaques.promesses', export: 'SCAM_PROMISES' },
+    { chemin: 'contenu.arnaques.reflexes', export: 'SCAM_PRACTICES' },
+  ],
+  equipe: [{ chemin: 'contenu.niveaux', export: 'TEAM_LEVEL_TITLES' }],
+  simulation: [
+    ...Object.entries(SIM).map(([cle, nom]) => ({ chemin: `contenu.${cle}`, export: nom, parId: true })),
+    { chemin: 'contenu.limite', export: 'SIM_LIMITE' },
+  ],
+};
+const exportNomme = (nom) => pool.find((p) => p.name === nom)?.value;
+/** L'élément d'un export qui porte un champ objet de ce nom (l'événement qui a un `summit`) */
+const porteurDe = (champ) => {
+  for (const { value } of pool) {
+    const it = Array.isArray(value) && value.find((x) => x && typeof x === 'object' && x[champ] && typeof x[champ] === 'object' && !Array.isArray(x[champ]));
+    if (it) return it;
+  }
+  return null;
+};
+for (const [dossier, liste] of Object.entries(SURCOUCHES)) {
+  for (const s of liste) if (!(s.export ? exportNomme(s.export) : porteurDe(s.champ))) console.warn(`(surcouche sans données : ${dossier}, ${s.chemin})`);
+}
+/** Le français d'une feuille couverte par SURCOUCHES : { couverte, texte } (texte null si le chemin n'existe pas en français) */
+function frenchOfSurcouche(dossier, path) {
+  for (const s of SURCOUCHES[dossier] ?? []) {
+    if (path !== s.chemin && !path.startsWith(s.chemin + '.') && !path.startsWith(s.chemin + '[')) continue;
+    let base = s.export ? exportNomme(s.export) : porteurDe(s.champ)?.[s.champ];
+    let rest = segments(path.slice(s.chemin.length));
+    if (s.parId) {
+      const [id, ...suite] = rest;
+      base = Array.isArray(base) ? base.find((it) => it && it.id === id) : undefined;
+      rest = suite;
+    }
+    const v = base == null ? undefined : get(base, rest);
+    return { couverte: true, texte: typeof v === 'string' ? v : null };
+  }
+  return { couverte: false, texte: null };
 }
 
 // ---------- Les dossiers de langue ----------
@@ -102,7 +161,10 @@ for (const dir of dirs) {
   const rows = [];
   for (const [k, v] of de) {
     let f = frLeaves.get(k);
-    if (f === undefined && k.startsWith('contenu.')) f = frenchOf(k);
+    if (f === undefined && k.startsWith('contenu.')) {
+      const s = frenchOfSurcouche(rel.replace(/^src\/locales\/?/, ''), k);
+      f = s.couverte ? s.texte : frenchOf(k);
+    }
     if (f == null) unresolved++;
     const star = relire.has(k);
     if (star) marked++;
