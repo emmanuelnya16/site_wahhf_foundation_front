@@ -126,6 +126,9 @@
     "deVille": " de {{ville}}",
     "moisBientot": "{{mois}} · dates exactes annoncées très bientôt",
     "moisOu": "En {{mois}} à {{ville}}, {{pays}} ; les dates exactes sont annoncées très bientôt.",
-    "moisSansVille": "En {{mois}}, au {{pays}} ; les dates exactes et la ville sont annoncées très bientôt."
+    "moisSansVille": "En {{mois}}, au {{pays}} ; les dates exactes et la ville sont annoncées très bientôt.",
+    "dateProchainement": "Date annoncée prochainement",
+    "lieuProchainement": "Lieu annoncé prochainement",
+    "bientot": "Bientôt"
   }
 }

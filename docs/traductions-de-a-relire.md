@@ -2,7 +2,7 @@
 
 Généré par `npm run i18n:relire` (scripts/traductions-a-relire.mjs) le 2026-12-05. Ne pas modifier à la main : corriger les fichiers de langue, puis relancer.
 
-Chaque texte allemand du site, face à son français. **Un astérisque (\*) marque les 202 textes dont le traducteur n'était pas sûr** (sens du français ambigu, terme juridique, nom d'institution, ton) : à relire en priorité. 2559 textes allemands au total.
+Chaque texte allemand du site, face à son français. **Un astérisque (\*) marque les 202 textes dont le traducteur n'était pas sûr** (sens du français ambigu, terme juridique, nom d'institution, ton) : à relire en priorité. 2564 textes allemands au total.
 
 - Ton choisi : vouvoiement (« Sie »), simple et chaleureux, pas du mot à mot.
 - Ne sont pas traduits : les noms propres et officiels (WAHHF Foundation, IROKO, Albatros Hotel, Ausbildung, Studienkolleg…), les adresses, les liens.
@@ -705,7 +705,7 @@ Fichier : `src/locales/accompagnement/de.json` (309 textes, dont 19 à relire).
 
 ## accueil
 
-Fichier : `src/locales/accueil/de.json` (131 textes, dont 9 à relire).
+Fichier : `src/locales/accueil/de.json` (132 textes, dont 9 à relire).
 
 | | Clé | Français | Allemand |
 |---|---|---|---|
@@ -812,6 +812,7 @@ Fichier : `src/locales/accueil/de.json` (131 textes, dont 9 à relire).
 |  | `evenements.lien` | Tous les événements | Alle Veranstaltungen |
 |  | `evenements.bientot` | Le prochain rendez-vous sera annoncé très bientôt | Der nächste Termin wird in Kürze bekannt gegeben |
 |  | `evenements.voir` | {{titre}}, voir l’événement | {{titre}}, zur Veranstaltung |
+|  | `evenements.aussi` | Aussi à venir | Ebenfalls geplant |
 |  | `don.surtitre` | Soutenir la fondation | Die Stiftung unterstützen |
 |  | `don.titre[0]` | Chaque geste renforce | Jede Geste stärkt |
 |  | `don.titre[1]` | un parcours de vie | einen Lebensweg |
@@ -1116,7 +1117,7 @@ Fichier : `src/locales/equipe/de.json` (21 textes, dont 6 à relire).
 
 ## events
 
-Fichier : `src/locales/events/de.json` (392 textes, dont 25 à relire).
+Fichier : `src/locales/events/de.json` (396 textes, dont 25 à relire).
 
 | | Clé | Français | Allemand |
 |---|---|---|---|
@@ -1215,6 +1216,9 @@ Fichier : `src/locales/events/de.json` (392 textes, dont 25 à relire).
 |  | `faits.moisBientot` | {{mois}} · dates exactes annoncées très bientôt | {{mois}} · genaue Termine folgen in Kürze |
 |  | `faits.moisOu` | En {{mois}} à {{ville}}, {{pays}} ; les dates exactes sont annoncées très bientôt. | Im {{mois}} in {{ville}}, {{pays}}; die genauen Termine werden in Kürze bekannt gegeben. |
 |  | `faits.moisSansVille` | En {{mois}}, au {{pays}} ; les dates exactes et la ville sont annoncées très bientôt. | Im {{mois}} in {{pays}}; die genauen Termine und die Stadt werden in Kürze bekannt gegeben. |
+|  | `faits.dateProchainement` | Date annoncée prochainement | Datum wird in Kürze bekannt gegeben |
+|  | `faits.lieuProchainement` | Lieu annoncé prochainement | Ort wird in Kürze bekannt gegeben |
+|  | `faits.bientot` | Bientôt | Bald |
 |  | `contenu.iroko-innovation-summit-2027.titre` | IROKO Innovation<br>Summit 2027<br>Côte d’Ivoire | IROKO Innovation<br>Summit 2027<br>Côte d’Ivoire |
 |  | `contenu.iroko-innovation-summit-2027.accroche` | Ingénierie de pointe & Propriété Intellectuelle : protéger ce que l’Afrique invente. | Spitzeningenieurwesen & Geistiges Eigentum: schützen, was Afrika erfindet. |
 |  | `contenu.iroko-innovation-summit-2027.carte.etiquette` | Groupe IROKO | IROKO-Gruppe |
@@ -1227,6 +1231,7 @@ Fichier : `src/locales/events/de.json` (392 textes, dont 25 à relire).
 |  | `contenu.solarbox.carte.etiquette` | IROKO Ventures × WAHHF | IROKO Ventures × WAHHF |
 |  | `contenu.solarbox.carte.pastille` | Présentation du projet | Projektvorstellung |
 | \* | `contenu.solarbox.libelleInscription` | Être prévenu | Benachrichtigt werden <br>_Note : « Être prévenu » rendu par « Benachrichtigt werden »_ |
+|  | `contenu.solarbox.sections.hero.legende` | Image d’illustration | Illustration |
 |  | `contenu.solarbox.solarbox.etiquette` | Projet IROKO Ventures · présenté avec WAHHF Foundation | Ein Projekt von IROKO Ventures · vorgestellt mit der WAHHF Foundation |
 |  | `contenu.solarbox.solarbox.type` | Présentation du projet | Projektvorstellung |
 |  | `contenu.solarbox.solarbox.porteur` | IROKO Ventures | IROKO Ventures |

@@ -15,10 +15,15 @@ import { useNow } from './Countdown';
 import { EvButton, pad2 } from './ui';
 import { PauseButton, useLoopControl } from './motion';
 import Couverture from './summit/Couverture';
+import { Ephemeride } from '../accueil/CarteEvenement';
 
 const place = (e: Event, soon: string) => [e.lieu, isShown(e.ville) ? e.ville : e.lieu ? null : soon, e.pays].filter(Boolean).join(', ');
 
-/** Grande carte de l'événement à venir, avec un mini compte à rebours (jours, heures, minutes) */
+/**
+ * Grande carte de l'événement à venir, avec un mini compte à rebours (jours, heures, minutes).
+ * Lot 15 : ni jour ni mois prévu (SolarBox) : pas de compte à rebours ; la page d'éphéméride « Bientôt » de /accueil
+ * sur la photo, date et lieu « annoncés prochainement » ; une image d'illustration porte sa mention.
+ */
 function UpcomingCard({ event }: { event: Event }) {
   const { t, i18n } = useTranslation();
   const ref = useRef<HTMLDivElement>(null);
@@ -26,12 +31,16 @@ function UpcomingCard({ event }: { event: Event }) {
   const hours = eventHours(event, i18n.language);
   const dash = (n: number | undefined) => (n === undefined ? '–' : pad2(n));
   const photo = eventPhoto(event.photoHero);
+  const sansDate = !event.date && !event.mois;
+  const legende = photo ? event.sections?.hero?.legende : undefined;
   return (
     <article ref={ref} className="ev-a-venir ev-carte-lien ev-carte-lift">
-      <div className="ev-a-venir-photo">
+      <div className={cn('ev-a-venir-photo', (sansDate || legende) && 'is-reperes')}>
         {photo && <Photo photo={photo} sizes="(min-width: 1024px) 30rem, 100vw" fit="cover" radius="none" priority />}
         {/* Lot 14 : sans photo de l'événement, sa couverture graphique (jamais une fausse photo) */}
         {!photo && event.couverture === 'summit' && event.summit && <Couverture message={event.summit.message} />}
+        {legende && <span className="ev-photo-legende is-bas">{legende}</span>}
+        {sansDate && <Ephemeride event={event} lang={i18n.language} />}
       </div>
       <div className="ev-a-venir-corps">
         {event.carte && (
@@ -49,32 +58,34 @@ function UpcomingCard({ event }: { event: Event }) {
           <li>
             <CalendarDays aria-hidden="true" />
             <span>
-              {eventWhen(event, i18n.language, t)}
+              {sansDate ? t('events.faits.dateProchainement') : eventWhen(event, i18n.language, t)}
               {hours && <> · {hours}</>}
             </span>
           </li>
           <li>
             <MapPin aria-hidden="true" />
-            <span>{place(event, t('events.faits.villeBientot'))}</span>
+            <span>{event.pays ? place(event, t('events.faits.villeBientot')) : t('events.faits.lieuProchainement')}</span>
           </li>
         </ul>
-        <div className="grid gap-2">
-          <p className="ev-label text-[var(--ev-texte-doux)]">{t('events.list.startsIn')}</p>
-          <p className="ev-mini-compte" aria-hidden="true">
-            <span>
-              <b>{dash(left?.days)}</b>
-              <span className="ev-label">{t('events.countdown.days')}</span>
-            </span>
-            <span>
-              <b>{dash(left?.hours)}</b>
-              <span className="ev-label">{t('events.countdown.hours')}</span>
-            </span>
-            <span>
-              <b>{dash(left?.minutes)}</b>
-              <span className="ev-label">{t('events.countdown.minutes')}</span>
-            </span>
-          </p>
-        </div>
+        {!sansDate && (
+          <div className="grid gap-2">
+            <p className="ev-label text-[var(--ev-texte-doux)]">{t('events.list.startsIn')}</p>
+            <p className="ev-mini-compte" aria-hidden="true">
+              <span>
+                <b>{dash(left?.days)}</b>
+                <span className="ev-label">{t('events.countdown.days')}</span>
+              </span>
+              <span>
+                <b>{dash(left?.hours)}</b>
+                <span className="ev-label">{t('events.countdown.hours')}</span>
+              </span>
+              <span>
+                <b>{dash(left?.minutes)}</b>
+                <span className="ev-label">{t('events.countdown.minutes')}</span>
+              </span>
+            </p>
+          </div>
+        )}
         <span className="ev-link">
           {t('events.list.seeEvent')}
           <ArrowUpRight aria-hidden="true" className="h-5 w-5" />

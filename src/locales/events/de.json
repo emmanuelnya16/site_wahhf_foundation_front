@@ -143,7 +143,10 @@
     "deVille": " aus {{ville}}",
     "moisBientot": "{{mois}} · genaue Termine folgen in Kürze",
     "moisOu": "Im {{mois}} in {{ville}}, {{pays}}; die genauen Termine werden in Kürze bekannt gegeben.",
-    "moisSansVille": "Im {{mois}} in {{pays}}; die genauen Termine und die Stadt werden in Kürze bekannt gegeben."
+    "moisSansVille": "Im {{mois}} in {{pays}}; die genauen Termine und die Stadt werden in Kürze bekannt gegeben.",
+    "dateProchainement": "Datum wird in Kürze bekannt gegeben",
+    "lieuProchainement": "Ort wird in Kürze bekannt gegeben",
+    "bientot": "Bald"
   },
   "contenu": {
     "iroko-innovation-summit-2027": {
@@ -167,6 +170,11 @@
         "pastille": "Projektvorstellung"
       },
       "libelleInscription": "Benachrichtigt werden",
+      "sections": {
+        "hero": {
+          "legende": "Illustration"
+        }
+      },
       "solarbox": {
         "etiquette": "Ein Projekt von IROKO Ventures · vorgestellt mit der WAHHF Foundation",
         "type": "Projektvorstellung",

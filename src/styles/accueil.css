@@ -3936,3 +3936,32 @@ a.ac-partenaire:focus-visible .ac-partenaire-legende {
   font-weight: 600;
   color: var(--ac-texte);
 }
+
+/* --- Lot 15 : événements sans jour ni mois prévu (SolarBox) et autres événements à venir en tickets ---
+   « Bientôt » à la place du numéro de la page d'éphéméride ; dans la colonne de date d'un ticket, « À venir » puis
+   « Bientôt » ; la mention d'une image d'illustration en bas à gauche de la photo ; « Éditions passées » sous
+   « Aussi à venir ». */
+.ac-eph-bientot {
+  margin-top: 0.5rem;
+  padding-inline: 0.375rem;
+  font-size: 1.375rem;
+  line-height: 1.1;
+}
+.ac-ev-ticket-bientot b {
+  font-size: 1.125rem;
+  line-height: 1.2;
+}
+.ac-ev-legende {
+  position: absolute;
+  left: 1.5rem;
+  bottom: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-nuit) 78%, transparent);
+  color: var(--color-brume);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+.ac-ev-passes-suite {
+  margin-top: 2.25rem;
+}

@@ -127,7 +127,10 @@
     "deVille": " {{ville}}",
     "moisBientot": "{{mois}} · exact dates to be announced very soon",
     "moisOu": "In {{mois}} in {{ville}}, {{pays}}; the exact dates will be announced very soon.",
-    "moisSansVille": "In {{mois}}, in {{pays}}; the exact dates and the city will be announced very soon."
+    "moisSansVille": "In {{mois}}, in {{pays}}; the exact dates and the city will be announced very soon.",
+    "dateProchainement": "Date to be announced soon",
+    "lieuProchainement": "Venue to be announced soon",
+    "bientot": "Soon"
   },
   "contenu": {
     "iroko-innovation-summit-2027": {
@@ -151,6 +154,11 @@
         "pastille": "Project presentation"
       },
       "libelleInscription": "Keep me informed",
+      "sections": {
+        "hero": {
+          "legende": "Illustration"
+        }
+      },
       "solarbox": {
         "etiquette": "An IROKO Ventures project · presented with WAHHF Foundation",
         "type": "Project presentation",

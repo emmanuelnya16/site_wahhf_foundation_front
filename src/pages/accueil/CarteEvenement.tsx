@@ -57,10 +57,22 @@ function useMaintenant(ref: RefObject<HTMLElement | null>, paused: boolean) {
   return now;
 }
 
-/** Page d'éphéméride : jour de la semaine, numéro, mois. Sans date : « À venir » et un point d'interrogation. */
+/**
+ * Page d'éphéméride : jour de la semaine, numéro, mois. Sans date : « À venir » et un point d'interrogation.
+ * Lot 15 : ni jour ni mois prévu (SolarBox) : « Bientôt » à la place du point d'interrogation. Aussi sur la liste des
+ * événements et l'en-tête de la fiche SolarBox (styles aux jetons --ev-*, src/styles/events.css).
+ */
 export function Ephemeride({ event, lang }: { event: Event | null; lang: string }) {
   const { t } = useTranslation();
   const jour = event && partieDate(event, lang, { weekday: 'long' });
+  if (event && !event.date && !event.mois) {
+    return (
+      <div className="ac-ephemeride" aria-hidden="true">
+        <span className="ac-eph-haut">{t('events.list.upcoming')}</span>
+        <span className="ac-eph-numero ac-eph-bientot">{t('events.faits.bientot')}</span>
+      </div>
+    );
+  }
   return (
     <div className="ac-ephemeride" aria-hidden="true">
       <span className="ac-eph-haut">{jour ?? t('events.list.upcoming')}</span>
@@ -117,6 +129,8 @@ export function CarteEvenement({ event, paused }: { event: Event; paused: boolea
           {/* Lot 14 : sans photo de l'événement, sa couverture graphique (jamais une fausse photo) */}
           {!photo && event.couverture === 'summit' && event.summit && <Couverture message={event.summit.message} />}
         </div>
+        {/* Lot 15 : une image d'illustration le dit (SolarBox : sections.hero.legende), en bas à gauche de la photo */}
+        {photo && event.sections?.hero?.legende && <span className="ac-ev-legende">{event.sections.hero.legende}</span>}
         <Ephemeride event={event} lang={lang} />
       </div>
       <div className="ac-ev-corps">
@@ -129,19 +143,24 @@ export function CarteEvenement({ event, paused }: { event: Event; paused: boolea
         <h3 className="ac-ev-titre">{event.nom ?? event.titre.replace(/\n/g, ' ')}</h3>
         <p className="ac-ev-lieu">
           <MapPin aria-hidden="true" />
-          <span>{lieuDe(event, t('events.faits.villeBientot'))}</span>
+          <span>{event.pays ? lieuDe(event, t('events.faits.villeBientot')) : t('events.faits.lieuProchainement')}</span>
         </p>
-        <div className="ac-ev-compte">
-          <p className="ac-ev-compte-titre">{reste ? t('events.countdown.label') : eventWhen(event, lang, t)}</p>
-          {/* Les chiffres changent chaque seconde : masqués aux lecteurs d'écran, qui lisent la date écrite dessous */}
-          <p className="ac-ev-cases" aria-hidden="true">
-            <Chiffre value={reste?.days} label={t('events.countdown.days')} />
-            <Chiffre value={reste?.hours} label={t('events.countdown.hours')} />
-            <Chiffre value={reste?.minutes} label={t('events.countdown.minutes')} />
-            <Chiffre value={reste?.seconds} label={t('events.countdown.seconds')} />
-          </p>
-          {date && heure && <p className="ac-ev-quand">{t('events.countdown.when', { date, time: heure })}</p>}
-        </div>
+        {/* Lot 15 : ni jour ni mois prévu (SolarBox) : pas de compte à rebours, la date annoncée prochainement */}
+        {!event.date && !event.mois ? (
+          <p className="ac-ev-quand">{t('events.faits.dateProchainement')}</p>
+        ) : (
+          <div className="ac-ev-compte">
+            <p className="ac-ev-compte-titre">{reste ? t('events.countdown.label') : eventWhen(event, lang, t)}</p>
+            {/* Les chiffres changent chaque seconde : masqués aux lecteurs d'écran, qui lisent la date écrite dessous */}
+            <p className="ac-ev-cases" aria-hidden="true">
+              <Chiffre value={reste?.days} label={t('events.countdown.days')} />
+              <Chiffre value={reste?.hours} label={t('events.countdown.hours')} />
+              <Chiffre value={reste?.minutes} label={t('events.countdown.minutes')} />
+              <Chiffre value={reste?.seconds} label={t('events.countdown.seconds')} />
+            </p>
+            {date && heure && <p className="ac-ev-quand">{t('events.countdown.when', { date, time: heure })}</p>}
+          </div>
+        )}
         <div className="ac-ev-actions">
           {inscription ? (
             inscription.startsWith('/') ? (

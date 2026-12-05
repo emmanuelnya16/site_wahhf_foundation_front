@@ -966,6 +966,8 @@ const SOLARBOX: Event = frAll({
   libelleInscription: 'Être prévenu',
   prix: null,
   carte: { etiquette: 'IROKO Ventures × WAHHF', pastille: 'Présentation du projet' },
+  // La mention de l'image d'illustration : sur la photo de la fiche, de la carte de la liste et de /accueil
+  sections: { hero: { legende: "Image d'illustration" } },
   // Image d'illustration jointe au brief du lot 15 (src/data/visuels.ts) : jamais une photo de l'événement
   photoHero: ['visuel-solarbox'],
   organisateurs: [
