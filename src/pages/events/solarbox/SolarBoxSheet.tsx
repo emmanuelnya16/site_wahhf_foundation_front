@@ -5,6 +5,7 @@ import { useMemo, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { CalendarDays, MapPin, Presentation } from 'lucide-react';
 import SEO from '../../../components/wahhf/SEO';
+import { IROKO_SOLARBOX_URL } from '../../../config/contact';
 import type { Event, EventGuideCard, EventSupportCard, SolarBoxContenu } from '../../../data/events';
 import { DOMAIN_LINKS, eventStatus, eventWhen, isShown } from '../../../lib/events';
 import { langOf } from '../../../lib/localize';
@@ -39,8 +40,8 @@ function useVue(event: Event, sb: SolarBoxContenu): Event {
     // Le volet solidaire de WAHHF : à confirmer, jamais en ligne avant (docs/contenus-a-fournir.md, bloc « SolarBox »)
     const texteWahhf = affichable(sb.roles.wahhfDetail) ? `${sb.roles.wahhf.texte} ${sb.roles.wahhfDetail.texte}` : sb.roles.wahhf.texte;
     const soutien: EventSupportCard[] = [
-      // IROKO Ventures : son logo ; pas encore de page SolarBox chez IROKO, donc pas de lien
-      { ton: 'soleil', surtitre: sb.roles.iroko.surtitre, titre: sb.porteur, texte: sb.roles.iroko.texte, logo: logoPorteur },
+      // IROKO Ventures : son logo ; un lien vers sa fiche SolarBox dès que l'adresse est renseignée (src/config/contact.ts)
+      { ton: 'soleil', surtitre: sb.roles.iroko.surtitre, titre: sb.porteur, texte: sb.roles.iroko.texte, logo: logoPorteur, to: IROKO_SOLARBOX_URL || undefined },
       { ton: 'nuit', surtitre: sb.roles.wahhf.surtitre, titre: 'WAHHF Foundation', texte: texteWahhf, logo: 'wahhf', to: '/qui-sommes-nous' },
     ];
     return {

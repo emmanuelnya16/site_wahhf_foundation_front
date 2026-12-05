@@ -36,3 +36,10 @@ export type SocialId = (typeof SOCIAL)[number]['id'];
  * certifier (lot 13). Adresse provisoire : à remplacer par l'adresse définitive au lancement (docs/a-faire-au-lancement.md).
  */
 export const IROKO_ENGINEER_URL = 'https://irokoholding.vercel.app/poles/engineering';
+
+/**
+ * La fiche SolarBox d'IROKO Ventures sur le site IROKO (lot 15 bis) : vide tant que le site IROKO n'est pas en ligne.
+ * Une fois l'adresse renseignée (complète, en https://), la carte « IROKO Ventures » de « Qui porte le projet »
+ * (/evenements/solarbox) devient un lien vers elle, ouvert dans un nouvel onglet (docs/a-faire-au-lancement.md).
+ */
+export const IROKO_SOLARBOX_URL: string = '';

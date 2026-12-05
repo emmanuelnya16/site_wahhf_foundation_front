@@ -143,7 +143,13 @@ export function Support({ event }: { event: Event }) {
               )}
               <p className="ev-label">{c.eyebrow}</p>
               <h3 className="ev-h3">
-                {c.to ? (
+                {/* Lot 15 bis : une adresse externe (la fiche SolarBox d'IROKO) s'ouvre dans un nouvel onglet */}
+                {c.to && /^https?:\/\//.test(c.to) ? (
+                  <a href={c.to} target="_blank" rel="noopener noreferrer" className="ev-lien-carte">
+                    {c.title}
+                    <span className="sr-only">{t('ui.newTab')}</span>
+                  </a>
+                ) : c.to ? (
                   <Link to={c.to} className="ev-lien-carte">
                     {c.title}
                   </Link>

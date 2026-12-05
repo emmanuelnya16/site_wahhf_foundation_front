@@ -33,7 +33,7 @@ La route est celle des fiches (`/evenements/:slug`) : `EventPage.tsx` choisit la
 Ces composants n'ont reçu que des réglages facultatifs, sans effet sur les autres fiches :
 - `Hero` : `infos` remplace la ligne date et lieu (les tickets) ; `surPhoto` remplace le panneau lieu (l'éphéméride) ;
 - `Parents` : un lien facultatif sous le texte (`sections.parents.action` et `lien`) ;
-- `Support` : un logo facultatif sur chaque carte (`logo`) ; une carte sans `to` n'est pas un lien ;
+- `Support` : un logo facultatif sur chaque carte (`logo`) ; une carte sans `to` n'est pas un lien ; une adresse externe (https://) s'ouvre dans un nouvel onglet (lot 15 bis) ;
 - `summit/PreInscription` : espace de noms des textes, identifiant de la section, liste des profils, intérêts et pays facultatifs. Sans réglage, c'est le formulaire du Summit, inchangé.
 
 ## Inventaire : bloc du brief → composant existant
@@ -46,7 +46,7 @@ Ces composants n'ont reçu que des réglages facultatifs, sans effet sur les aut
 | 4 | La boîte (signature) | **nouveau** : `solarbox/Boite.tsx` | La vision, puis la scène : la liste (numéro, nom, phrase) et la SolarBox dessinée, qui s'ouvre au défilement ; « Illustration de principe » | sauge |
 | 5 | Ce qu'elle pourra alimenter | `Activities` (variante sans photo) | 4 cartes : une école, un centre de santé, un village, un jeune entrepreneur ; chacune mène au domaine de la fondation | brume |
 | 6 | Les jeunes | `Parents`, avec son lien | Texte court, lien « Découvrir l'entrepreneuriat des jeunes », carte de coches « Ce que le projet veut leur apporter ». En ligne, pas de photo (question 243) | brume |
-| 7 | Qui porte le projet | `Support`, avec les logos | Carte soleil « Porté par » IROKO Ventures (son logo ; sans lien, question 241). Carte nuit « Présenté avec » WAHHF Foundation (logo, lien vers Qui sommes-nous) | brume |
+| 7 | Qui porte le projet | `Support`, avec les logos | Carte soleil « Porté par » IROKO Ventures (son logo ; un lien vers la fiche SolarBox d'IROKO dès que `IROKO_SOLARBOX_URL` est renseignée). Carte nuit « Présenté avec » WAHHF Foundation (logo, lien vers Qui sommes-nous) | brume |
 | 8 | Le chemin | `Schedule` (frise remplie au défilement) | Un prototype → un premier site pilote → d'autres lieux, sans dates | sauge |
 | — | Programme (à confirmer) | `Program` | En développement seulement : présentation, démonstration d'un prototype, échanges | nuit |
 | 9 | Être prévenu | `summit/PreInscription` | Nom, e-mail, WhatsApp, profil (école, centre de santé, collectivité, entrepreneur, partenaire, autre), consentement. Le même envoi que Contact : WhatsApp ou e-mail préparé | brume |
@@ -87,7 +87,7 @@ Toutes les réponses se reportent dans `src/data/events.ts`, sur l'objet `SOLARB
 - **Programme** : `solarbox.programme.confirme = true`, après avoir ajusté les trois temps. La section nuit s'affiche alors en ligne.
 - **Rôle de WAHHF Foundation** : `solarbox.roles.wahhfDetail.confirme = true` ajoute le volet solidaire au texte de la carte « Présenté avec ».
 - **Logo d'IROKO Ventures** (fait au lot 15 bis) : `public/logos-partenaires/iroko-ventures.svg`, déclaré dans `organisateurs`. Le ticket « Porté par » et la carte le reprennent. C'est une copie de `IROKO-10-ventures.svg` (dossier des logos des pôles IROKO, à ne jamais modifier), nettoyée par SVGO 4 : préréglage par défaut sans `mergePaths` ni `convertPathData`, attributs `pathLength` retirés (ils ne servent qu'aux animations du site IROKO). Le rendu est identique au pixel près à l'original ; le SVG garde ses dimensions (1 254 × 1 340) et son `viewBox`. Pour un nouveau logo : refaire la copie de la même façon, ou changer l'adresse dans `organisateurs`.
-- **Page SolarBox d'IROKO** : la carte « IROKO Ventures » est construite dans `useVue` (`SolarBoxSheet.tsx`). Lui ajouter `to: 'https://…'`.
+- **Page SolarBox d'IROKO** : renseigner `IROKO_SOLARBOX_URL` dans `src/config/contact.ts` (adresse complète, en https://), une fois le site IROKO en ligne. La carte « IROKO Ventures » devient un lien, ouvert dans un nouvel onglet ; vide, elle n'est pas un lien.
 - **Photo des jeunes** : un repère du catalogue publiable dans `photoParents`.
 - **Traductions** : chaque texte changé en français se reporte dans `contenu.solarbox` de `src/locales/events/en.json` et `de.json`. Les tableaux s'y suivent dans le même ordre que le français.
 
@@ -134,3 +134,4 @@ Puis lancer `npm run check` (les trois langues sont exigées) et `npm run i18n:r
 ## Lot 15 bis (5 décembre 2026)
 
 - **Logo d'IROKO Ventures** : il remplace celui du groupe sur la carte « IROKO Ventures » et dans le ticket « Porté par » (question 241). Vérifié en build de production à 390 et 1 440 px, en clair et en sombre : le logo se charge (affiché sur 44 px dans la carte, 36 px dans le ticket, sur sa pastille papier), la carte n'est pas un lien, aucune couleur violette ou orange hors du logo dans la section et les tickets, aucun défilement horizontal, console propre. Captures : `docs/references/solarbox-captures/logo-ventures-*.jpg`.
+- **Lien vers la fiche SolarBox d'IROKO** : l'adresse est prévue dans `src/config/contact.ts` (`IROKO_SOLARBOX_URL`), vide pour l'instant (docs/a-faire-au-lancement.md). Vide, la carte n'est pas un lien. Remplie, elle devient un lien : vérifié sur un build d'essai avec une adresse fictive, puis retirée (lien externe, nouvel onglet annoncé aux lecteurs d'écran, flèche et survol des cartes-liens).
