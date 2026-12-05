@@ -17,6 +17,7 @@ import { PauseButton, useLoopControl } from './motion';
 import { AfterFirstDisplay, EventsFrise } from '../../effects/DeferredMotion';
 import { cn } from '../../lib/utils';
 import SummitSheet from './summit/SummitSheet';
+import SolarBoxSheet from './solarbox/SolarBoxSheet';
 
 /**
  * Fiche d'un événement (/evenements/:slug), lot 7.9 : reproduction de la structure de la référence
@@ -89,5 +90,7 @@ export default function EventPage() {
   const localise = localizeEvent(event, i18n.language);
   // Lot 14 : une fiche au gabarit propre (IROKO Innovation Summit)
   if (event.gabarit === 'summit') return <SummitSheet key={event.slug} event={localise} />;
+  // Lot 15 : la fiche SolarBox (présentation d'un projet porté par IROKO Ventures)
+  if (event.gabarit === 'solarbox') return <SolarBoxSheet key={event.slug} event={localise} />;
   return <EventSheet key={event.slug} event={localise} />;
 }

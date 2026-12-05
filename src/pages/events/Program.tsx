@@ -5,6 +5,7 @@ import type { Event, EventStatus } from '../../data/events';
 import Photo from '../../components/wahhf/Photo';
 import { displayName, displayRole, memberPortrait, visibleMembers } from '../../lib/team';
 import { shownItems } from '../../lib/events';
+import { WAHHF_LOGO_URL } from '../../services/api';
 import { EvButton, ICONS, Lines, SectionHead, pad2 } from './ui';
 
 /**
@@ -115,8 +116,8 @@ export function Program({ event, status, scheduleShown }: { event: Event; status
 export function Support({ event }: { event: Event }) {
   const { t } = useTranslation();
   const head = event.sections?.partenaires;
-  const cards = event.soutien
-    ? event.soutien.map((c) => ({ tone: `is-${c.ton}`, to: c.to, eyebrow: c.surtitre, title: c.titre, text: c.texte }))
+  const cards: { tone: string; to?: string; eyebrow: string; title: string; text: string; logo?: string }[] = event.soutien
+    ? event.soutien.map((c) => ({ tone: `is-${c.ton}`, to: c.to, eyebrow: c.surtitre, title: c.titre, text: c.texte, logo: c.logo }))
     : [
         { tone: 'is-soleil', to: '/agir#partenaire', eyebrow: t('events.support.partnerEyebrow'), title: t('events.support.partnerTitle'), text: t('events.support.partnerText') },
         { tone: 'is-nuit', to: '/agir#benevole', eyebrow: t('events.support.giveEyebrow'), title: t('events.support.giveTitle'), text: t('events.support.giveText') },
@@ -133,15 +134,25 @@ export function Support({ event }: { event: Event }) {
         </div>
         <ul className="ev-soutien-cartes">
           {cards.map((c) => (
-            <li key={c.title} className={`ev-carte-couleur ev-carte-lien ev-carte-lift ${c.tone}`} data-reveal="ev">
+            <li key={c.title} className={c.to ? `ev-carte-couleur ev-carte-lien ev-carte-lift ${c.tone}` : `ev-carte-couleur ${c.tone}`} data-reveal="ev">
+              {/* Lot 15 : logo facultatif (SolarBox : IROKO Ventures, WAHHF Foundation), sur une pastille papier */}
+              {c.logo && (
+                <span className="ev-soutien-logo">
+                  <img src={c.logo === 'wahhf' ? WAHHF_LOGO_URL : c.logo} alt="" width={48} height={48} />
+                </span>
+              )}
               <p className="ev-label">{c.eyebrow}</p>
               <h3 className="ev-h3">
-                <Link to={c.to} className="ev-lien-carte">
-                  {c.title}
-                </Link>
+                {c.to ? (
+                  <Link to={c.to} className="ev-lien-carte">
+                    {c.title}
+                  </Link>
+                ) : (
+                  c.title
+                )}
               </h3>
               <p className="leading-relaxed">{c.text}</p>
-              <ArrowUpRight aria-hidden="true" className="ev-fleche-simple" />
+              {c.to && <ArrowUpRight aria-hidden="true" className="ev-fleche-simple" />}
             </li>
           ))}
         </ul>

@@ -127,7 +127,10 @@ export interface EventSupportCard {
   surtitre: string;
   titre: string;
   texte: string;
-  to: string;
+  /** Lot 15 : facultatif ; sans adresse, la carte n'est pas un lien (pas de flèche) */
+  to?: string;
+  /** Lot 15 : logo (adresse d'image, ou 'wahhf'), sur une pastille papier en haut de la carte */
+  logo?: string;
 }
 
 /** Carte « À lire avant de partir » : complète les actualités publiées (moins de 3) avec les guides du site */
@@ -246,7 +249,7 @@ export interface SolarBoxContenu {
   /** Qui porte le projet : « présenté avec WAHHF Foundation » est confirmé ; le rôle détaillé de la fondation ne l'est pas */
   roles: SolarBoxTete & {
     iroko: { surtitre: string; texte: string };
-    wahhf: { surtitre: string; texte: string; lien: string };
+    wahhf: { surtitre: string; texte: string };
     wahhfDetail: { texte: string; confirme: boolean };
   };
   /** Le chemin, sans dates : prototype, premier site pilote, d'autres lieux */
@@ -981,8 +984,9 @@ const SOLARBOX: Event = frAll({
   intervenants: [],
   parents: { promesses: [], jamais: [] },
   // Jeunes en formation : aucune photo publiable (toutes attendent l'accord des parents) ; en ligne, la section n'a pas
-  // de photo (docs/contenus-a-fournir.md, bloc « SolarBox »)
-  photoParents: ['B04', 'A98'],
+  // de photo (docs/contenus-a-fournir.md, bloc « SolarBox »). B04 seule : elle n'a pas de remplaçante au catalogue (A98
+  // aurait été remplacée en ligne par A66, un intervenant adulte, déjà affiché ailleurs)
+  photoParents: ['B04'],
   faq: [],
   photoFinale: [],
   galerieAlbum: null,
@@ -1042,7 +1046,6 @@ const SOLARBOX: Event = frAll({
       wahhf: {
         surtitre: 'Présenté avec',
         texte: 'La branche sociale du groupe IROKO présentera SolarBox avec IROKO Ventures.',
-        lien: 'Qui sommes-nous',
       },
       wahhfDetail: {
         texte: "Elle en porterait le volet solidaire : le choix des lieux d'intérêt général, la formation des jeunes et le suivi.",

@@ -1,0 +1,543 @@
+/*
+ * Fiche SolarBox (lot 15) : ce qui n'existe pas dans events.css, construit avec ses formes et ses jetons (--ev-*,
+ * couleurs WAHHF). Aucune couleur IROKO. Chargé avec la fiche seulement (SolarBoxSheet.tsx).
+ */
+
+/* --- En-tête : la fiche pratique en tickets (la forme des tickets de /accueil : encoches à gauche, pointillés) --- */
+.sb-tickets {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 36rem;
+}
+@media (min-width: 480px) {
+  .sb-tickets {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.sb-ticket {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 4.5rem;
+  padding: 0.75rem 1rem 0.75rem 1.25rem;
+  border-radius: 1rem;
+  filter: drop-shadow(0 10px 14px rgb(31 45 39 / 0.12));
+}
+.dark .sb-ticket {
+  filter: none;
+}
+.sb-ticket::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid var(--ev-bord);
+  border-radius: inherit;
+  background: var(--ev-carte);
+  -webkit-mask: radial-gradient(circle 0.375rem at 0 50%, transparent 96%, #000) 0 0 / 100% 1.25rem repeat-y;
+  mask: radial-gradient(circle 0.375rem at 0 50%, transparent 96%, #000) 0 0 / 100% 1.25rem repeat-y;
+}
+.sb-ticket-icone {
+  display: grid;
+  align-self: stretch;
+  place-items: center;
+  padding-right: 0.75rem;
+  border-right: 2px dotted var(--ev-bord);
+  color: var(--ev-accent);
+}
+.sb-ticket-icone svg {
+  width: 1.375rem;
+  height: 1.375rem;
+}
+/* Le logo d'IROKO Ventures : sur une pastille papier (lisible en sombre) */
+.sb-ticket-icone img {
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0.1875rem;
+  border-radius: 50%;
+  background: var(--color-papier);
+  object-fit: contain;
+}
+.sb-ticket-corps {
+  display: grid;
+  gap: 0.125rem;
+  min-width: 0;
+}
+.sb-ticket-label {
+  color: var(--ev-texte-doux);
+}
+.sb-ticket-valeur {
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* --- En-tête : la page d'éphéméride « Bientôt », à la place du panneau lieu (même place, même inclinaison) --- */
+.sb-eph {
+  position: absolute;
+  left: -1rem;
+  bottom: -2.25rem;
+  z-index: 2;
+  transform: rotate(-2deg);
+}
+@media (min-width: 1024px) {
+  .sb-eph {
+    left: -3rem;
+  }
+}
+.ev .sb-eph .ac-ephemeride {
+  position: relative;
+  inset: auto;
+  width: 8.5rem;
+  padding-bottom: 1rem;
+  box-shadow: 0 0 0 5px var(--color-soleil), 0 22px 40px -18px color-mix(in srgb, var(--color-nuit) 55%, transparent);
+}
+.ev .sb-eph .ac-eph-numero {
+  font-size: 1.625rem;
+}
+
+/* --- Le constat : trois cartes, coin feuille (un grand arrondi, qui change d'une carte à l'autre) --- */
+@media (min-width: 768px) {
+  .sb-constat .ev-grille-4 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.sb-constat .ev-carte:nth-child(3n + 1) {
+  border-top-right-radius: 4.5rem;
+}
+.sb-constat .ev-carte:nth-child(3n + 2) {
+  border-bottom-left-radius: 4.5rem;
+}
+.sb-constat .ev-carte:nth-child(3n) {
+  border-top-left-radius: 4.5rem;
+}
+
+/* --- La boîte (signature) --- */
+.sb-boite {
+  /* Le fil : forêt sur clair, feuille en sombre (src/index.css) */
+  --sb-fil: var(--color-foret);
+  --sb-trait: var(--color-nuit);
+  --sb-corps: var(--color-foret);
+  --sb-dessus: color-mix(in srgb, var(--color-foret) 62%, var(--color-papier));
+  --sb-porte: color-mix(in srgb, var(--color-foret) 82%, var(--color-papier));
+  --sb-sol: color-mix(in srgb, var(--color-foret) 12%, transparent);
+  --sb-picto: var(--color-papier);
+  --sb-croix: var(--color-foret);
+}
+.dark .sb-boite {
+  --sb-fil: var(--color-feuille);
+  --sb-trait: var(--color-lichen);
+  --sb-sol: color-mix(in srgb, var(--color-feuille) 14%, transparent);
+  --sb-picto: var(--color-canopee);
+  --sb-croix: var(--color-feuille);
+}
+.sb-scene-grille {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+@media (min-width: 1024px) {
+  .sb-scene-grille {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+    gap: 3.5rem;
+  }
+}
+/* Téléphone : le dessin d'abord, la liste ensuite */
+@media (max-width: 1023px) {
+  .sb-liste-zone {
+    order: 1;
+  }
+}
+
+/* La liste (l'équivalent texte du dessin) */
+.sb-liste-zone {
+  display: grid;
+  gap: 1rem;
+  align-content: center;
+}
+.sb-liste-titre {
+  color: var(--ev-texte-doux);
+}
+.sb-liste {
+  display: grid;
+  gap: 0.25rem;
+}
+.sb-element {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+  /* Le numéro aligné sur le titre de la liste ; la carte de l'élément en cours déborde dans la marge */
+  margin-inline: -1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 1rem;
+  transition: background-color 0.3s var(--ease-reveal);
+}
+.sb-element-num {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--ev-soleil);
+  color: var(--ev-sur-soleil);
+  font-family: var(--ev-titre);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  transition: background-color 0.3s var(--ease-reveal), color 0.3s var(--ease-reveal), box-shadow 0.3s var(--ease-reveal);
+}
+.sb-element-nom {
+  font-family: var(--ev-titre);
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.sb-element .ev-text {
+  margin-top: 0.125rem;
+}
+/* Scène collée : le numéro se remplit quand l'élément sort ; l'élément en cours sur une carte (le texte reste lisible) */
+.sb-boite.is-pinned .sb-element:not(.is-atteint) .sb-element-num {
+  background: transparent;
+  color: var(--ev-texte-doux);
+  box-shadow: inset 0 0 0 2px var(--ev-bord);
+}
+.sb-boite.is-pinned .sb-element.is-actif {
+  background: var(--ev-carte);
+}
+.sb-consigne {
+  display: none;
+  font-size: 0.875rem;
+  color: var(--ev-texte-doux);
+}
+
+/* Le dessin, sur une carte coin feuille */
+.sb-figure {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+}
+.sb-dessin-carte {
+  padding: clamp(0.75rem, 2vw, 1.5rem);
+  border: 1px solid var(--ev-bord);
+  border-radius: 1.5rem 4.5rem 1.5rem 1.5rem;
+  background: var(--ev-carte);
+}
+.sb-dessin {
+  position: relative;
+  aspect-ratio: 720 / 480;
+}
+.sb-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.sb-svg-fils {
+  pointer-events: none;
+}
+.sb-mention {
+  justify-self: center;
+  font-family: var(--ev-libelle);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ev-texte-doux);
+}
+
+/* Les formes du dessin (couleurs WAHHF : forêt, nuit, soleil, brume, papier ; jamais cœur) */
+.sb-soleil circle {
+  fill: var(--color-soleil);
+}
+.sb-rayons line {
+  stroke: var(--color-soleil);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+.sb-sol {
+  fill: var(--sb-sol);
+}
+.sb-cable {
+  fill: none;
+  stroke: var(--sb-trait);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.sb-picto-corps,
+.sb-picto-toit,
+.sb-picto-auvent {
+  fill: var(--sb-picto);
+  stroke: var(--sb-trait);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.sb-picto-auvent {
+  fill: var(--color-soleil);
+}
+.sb-picto-detail {
+  fill: var(--sb-corps);
+}
+.sb-picto-croix {
+  fill: var(--sb-croix);
+}
+.sb-picto-mat {
+  stroke: var(--sb-trait);
+  stroke-width: 2;
+}
+.sb-picto-drapeau {
+  fill: var(--color-soleil);
+}
+.sb-batterie {
+  fill: var(--color-soleil);
+  stroke: var(--color-nuit);
+  stroke-width: 2;
+}
+.sb-borne {
+  fill: var(--color-nuit);
+}
+.sb-plus {
+  stroke: var(--color-nuit);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+.sb-niveau {
+  fill: var(--color-foret);
+}
+.sb-halo {
+  fill: var(--color-soleil);
+  fill-opacity: 0.3;
+}
+.sb-lampe-pied,
+.sb-lampe-abat {
+  fill: var(--color-nuit);
+}
+.dark .sb-lampe-pied,
+.dark .sb-lampe-abat {
+  fill: var(--sb-trait);
+}
+.sb-lampe-mat {
+  fill: none;
+  stroke: var(--sb-trait);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+.sb-lampe-ampoule {
+  fill: var(--color-soleil);
+}
+.sb-montant {
+  stroke: var(--sb-trait);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.sb-face-cote {
+  fill: var(--color-nuit);
+}
+.sb-face-haut {
+  fill: var(--sb-dessus);
+}
+.sb-face-avant {
+  fill: var(--sb-corps);
+}
+.sb-face-cote,
+.sb-face-haut,
+.sb-face-avant {
+  stroke: var(--sb-trait);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.sb-ouverture {
+  fill: var(--color-nuit);
+}
+.dark .sb-ouverture {
+  fill: var(--color-humus);
+}
+.sb-plaque {
+  fill: var(--color-papier);
+}
+.sb-trou {
+  fill: var(--color-nuit);
+}
+.sb-cordon {
+  fill: none;
+  stroke: var(--color-brume);
+  stroke-width: 2;
+}
+.sb-telephone {
+  fill: var(--color-brume);
+}
+.sb-ecran {
+  fill: var(--color-soleil);
+}
+.sb-porte {
+  fill: var(--sb-porte);
+  stroke: var(--sb-trait);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.sb-cadre {
+  fill: var(--color-nuit);
+  stroke: var(--sb-trait);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.sb-cellule {
+  fill: var(--color-foret);
+}
+.dark .sb-cellule {
+  fill: color-mix(in srgb, var(--color-foret) 80%, var(--color-feuille));
+}
+.sb-reflet {
+  fill: var(--color-soleil);
+  fill-opacity: 0.35;
+}
+
+/* Les fils et leurs nœuds */
+.sb-fil {
+  fill: none;
+  stroke: var(--sb-fil);
+  stroke-width: 1.75;
+  stroke-linecap: round;
+}
+.sb-noeud {
+  fill: var(--sb-fil);
+  stroke: var(--ev-carte);
+  stroke-width: 2;
+}
+
+/* Les étiquettes : placées sur le dessin (repère 720 × 480), alignées sur le bout de leur fil */
+.sb-etiquette {
+  position: absolute;
+  top: var(--y);
+  z-index: 1;
+  display: flex;
+  max-width: 26.5%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.sb-etiquette.is-g {
+  right: calc(100% - var(--x));
+  justify-content: flex-end;
+}
+.sb-etiquette.is-d {
+  left: var(--x);
+}
+.sb-etiquette-corps {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.625rem 0.25rem 0.25rem;
+  border: 1px solid var(--ev-bord);
+  border-radius: 1rem;
+  background: var(--ev-carte);
+  box-shadow: var(--ev-ombre);
+  font-family: var(--ev-libelle);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--ev-texte);
+}
+.sb-etiquette.is-g .sb-etiquette-corps {
+  flex-direction: row-reverse;
+  padding: 0.25rem 0.25rem 0.25rem 0.625rem;
+  text-align: right;
+}
+.sb-etiquette-num {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background: var(--ev-soleil);
+  color: var(--ev-sur-soleil);
+  font-family: var(--ev-titre);
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+/* Petit écran : le numéro seul sur le dessin ; la liste dit le nom */
+@media (max-width: 639px) {
+  .sb-etiquette-nom {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .sb-etiquette-corps,
+  .sb-etiquette.is-g .sb-etiquette-corps {
+    padding: 0.1875rem;
+  }
+}
+
+/* L'étape en cours, sous le dessin (téléphone, scène collée) : les textes empilés, un seul visible */
+.sb-etapes {
+  display: none;
+  min-height: 4.5rem;
+}
+.sb-etape {
+  display: flex;
+  grid-area: 1 / 1;
+  align-items: flex-start;
+  gap: 0.625rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  opacity: 0;
+  transition: opacity 0.3s var(--ease-reveal);
+}
+.sb-etape strong {
+  font-weight: 600;
+}
+.sb-etape.is-consigne {
+  color: var(--ev-texte-doux);
+}
+.sb-etape.is-actif {
+  opacity: 1;
+}
+
+/* --- Scène collée (BoiteMotion.tsx) : la section s'allonge du parcours ; la scène reste collée sous l'en-tête
+   (position: sticky, comme les Cinq principes : aucun décalage de mise en page) --- */
+/* Ordinateur : liste et dessin, 2,5 hauteurs d'écran */
+.sb-boite.is-pinned-scene .sb-scene {
+  height: calc(100svh - var(--header-height) + 250vh);
+}
+.sb-boite.is-pinned-scene .sb-scene-colle {
+  position: sticky;
+  top: var(--header-height);
+  display: grid;
+  align-items: center;
+  height: calc(100svh - var(--header-height));
+  overflow: clip;
+}
+/* Le dessin tient en hauteur dans la scène */
+.sb-boite.is-pinned-scene .sb-figure {
+  justify-items: center;
+}
+.sb-boite.is-pinned-scene .sb-dessin-carte {
+  width: min(100%, calc((100svh - var(--header-height) - 7rem) * 1.5 + 3rem));
+}
+.sb-boite.is-pinned-scene .sb-consigne {
+  display: block;
+}
+/* Téléphone, tablette : le dessin seul, 1,5 hauteur d'écran ; l'étape en cours dessous */
+.sb-boite.is-pinned-figure .sb-figure-zone {
+  height: calc(100svh - var(--header-height) + 150vh);
+}
+.sb-boite.is-pinned-figure .sb-figure {
+  position: sticky;
+  top: var(--header-height);
+  align-content: center;
+  height: calc(100svh - var(--header-height));
+}
+.sb-boite.is-pinned-figure .sb-etapes {
+  display: grid;
+}
+
+/* --- Grilles de quatre qui n'ont que trois cartes (constat ; programme, une fois confirmé) : trois colonnes --- */
+@media (min-width: 1024px) {
+  .sb .ev-grille-4:has(> :nth-child(3):last-child) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

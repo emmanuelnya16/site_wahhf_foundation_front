@@ -1,0 +1,95 @@
+{
+  "seoDescription": "SolarBox, a project in preparation led by IROKO Ventures and presented with WAHHF Foundation: a solar box ready to install, to bring energy where the grid does not reach. Date and venue of the presentation to be announced soon.",
+  "nouvelOnglet": "(new tab)",
+  "bandeauLabel": "What SolarBox aims to bring",
+  "hero": {
+    "action": "Keep me informed",
+    "action2": "Discover the project",
+    "fiche": "Key facts",
+    "type": "Type",
+    "date": "Date",
+    "lieu": "Venue",
+    "porte": "Led by"
+  },
+  "boite": {
+    "mention": "Concept illustration",
+    "alt": "Concept illustration of an open SolarBox: solar panels on the roof, batteries, sockets and a charging point, lighting, and the places it could power.",
+    "liste": "What the box contains",
+    "consigne": "Scroll: the box opens."
+  },
+  "autres": {
+    "surtitre": "See also",
+    "titre": "The other\nevents.",
+    "guides": [
+      {
+        "icon": "logiciel",
+        "surtitre": "Event",
+        "titre": "IROKO Innovation Summit 2027",
+        "texte": "Abidjan, March 2027: four days to design, simulate and protect inventions.",
+        "lien": "See the event",
+        "to": "/evenements/iroko-innovation-summit-2027"
+      },
+      {
+        "icon": "parcours",
+        "surtitre": "Event",
+        "titre": "Wahhfjobs & Road to Europe Week",
+        "texte": "Douala, March 2027: five days to prepare your departure, settling in or expatriation.",
+        "lien": "See the event",
+        "to": "/evenements/road-to-europe"
+      },
+      {
+        "icon": "presentation",
+        "surtitre": "Past edition",
+        "titre": "Day of 25 April 2026",
+        "texte": "At the Albatros Hotel in Yaoundé.",
+        "lien": "See the day",
+        "to": "/evenements/journee-2026-04-25"
+      }
+    ]
+  },
+  "preinscription": {
+    "surtitre": "Keep me informed",
+    "titre": "Hear about\nthe presentation.",
+    "intro": "Leave your details: we will write to you as soon as the date and venue of the presentation are announced.",
+    "obligatoires": "Fields marked * are required.",
+    "choisir": "Choose from the list",
+    "nom": "Full name *",
+    "email": "Email address *",
+    "whatsapp": "WhatsApp (optional)",
+    "whatsappAide": "With the country code, for example +237 6 00 00 00 00.",
+    "profil": "You are *",
+    "profils": {
+      "ecole": "A school",
+      "sante": "A health centre",
+      "collectivite": "A local authority",
+      "entrepreneur": "An entrepreneur",
+      "partenaire": "A partner",
+      "autre": "Other"
+    },
+    "consentement": "I agree that WAHHF Foundation may process my information to let me know about the SolarBox presentation, in line with the <lien>privacy policy</lien>. *",
+    "pot": "Leave this field empty",
+    "envoyerWhatsapp": "Send my request via WhatsApp",
+    "envoyerEmail": "Send by email",
+    "note": "The site does not send forms yet: WhatsApp or your email app opens with your request already written, and you send it yourself.",
+    "pret": {
+      "whatsapp": "Your request is ready in WhatsApp.",
+      "email": "Your request is ready in your email app.",
+      "envoyer": "We only receive it once you have sent it.",
+      "rien": "Nothing opened? <whatsapp>Open WhatsApp</whatsapp> or <mail>write to {{email}}</mail>."
+    },
+    "erreurs": {
+      "nom": "Enter your full name.",
+      "profil": "Choose the option that describes you best.",
+      "consentement": "Tick the box so that we can let you know."
+    },
+    "draft": {
+      "subject": "SolarBox: keep me informed ({{nom}})",
+      "intro": "I would like to be informed about the presentation of the SolarBox project.",
+      "nom": "Name",
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "profil": "Profile",
+      "consent": "I agree that WAHHF Foundation may process my information to let me know about the SolarBox presentation (GDPR)."
+    }
+  }
+}

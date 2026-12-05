@@ -2,7 +2,7 @@
 
 Généré par `npm run i18n:relire` (scripts/traductions-a-relire.mjs) le 2026-12-05. Ne pas modifier à la main : corriger les fichiers de langue, puis relancer.
 
-Chaque texte allemand du site, face à son français. **Un astérisque (\*) marque les 202 textes dont le traducteur n'était pas sûr** (sens du français ambigu, terme juridique, nom d'institution, ton) : à relire en priorité. 2564 textes allemands au total.
+Chaque texte allemand du site, face à son français. **Un astérisque (\*) marque les 205 textes dont le traducteur n'était pas sûr** (sens du français ambigu, terme juridique, nom d'institution, ton) : à relire en priorité. 2632 textes allemands au total.
 
 - Ton choisi : vouvoiement (« Sie »), simple et chaleureux, pas du mot à mot.
 - Ne sont pas traduits : les noms propres et officiels (WAHHF Foundation, IROKO, Albatros Hotel, Ausbildung, Studienkolleg…), les adresses, les liens.
@@ -1117,7 +1117,7 @@ Fichier : `src/locales/equipe/de.json` (21 textes, dont 6 à relire).
 
 ## events
 
-Fichier : `src/locales/events/de.json` (396 textes, dont 25 à relire).
+Fichier : `src/locales/events/de.json` (395 textes, dont 25 à relire).
 
 | | Clé | Français | Allemand |
 |---|---|---|---|
@@ -1290,7 +1290,6 @@ Fichier : `src/locales/events/de.json` (396 textes, dont 25 à relire).
 |  | `contenu.solarbox.solarbox.roles.iroko.texte` | Le projet SolarBox est porté par IROKO Ventures, du groupe IROKO. | Das Projekt SolarBox wird von IROKO Ventures aus der IROKO-Gruppe getragen. |
 |  | `contenu.solarbox.solarbox.roles.wahhf.surtitre` | Présenté avec | Vorgestellt mit |
 |  | `contenu.solarbox.solarbox.roles.wahhf.texte` | La branche sociale du groupe IROKO présentera SolarBox avec IROKO Ventures. | Der soziale Zweig der IROKO-Gruppe wird SolarBox gemeinsam mit IROKO Ventures vorstellen. |
-|  | `contenu.solarbox.solarbox.roles.wahhf.lien` | Qui sommes-nous | Über uns |
 |  | `contenu.solarbox.solarbox.roles.wahhfDetail.texte` | Elle en porterait le volet solidaire : le choix des lieux d’intérêt général, la formation des jeunes et le suivi. | Sie würde den solidarischen Teil übernehmen: die Auswahl gemeinnütziger Standorte, die Ausbildung junger Menschen und die Begleitung. |
 |  | `contenu.solarbox.solarbox.chemin.surtitre` | Le chemin | Der Weg |
 |  | `contenu.solarbox.solarbox.chemin.titre` | Étape<br>par étape | Schritt<br>für Schritt |
@@ -2378,6 +2377,82 @@ Fichier : `src/locales/simulation/de.json` (251 textes, dont 9 à relire).
 |  | `contenu.faq.certifies.reponse` | _(français dans le fichier de données)_ | Nein. Sie sind Richtwerte und dienen der Ausbildung; sie ersetzen keine zertifizierte statische Berechnung. Lassen Sie sie für ein Bauwerk oder eine Anlage von einer zugelassenen Ingenieurin oder einem zugelassenen Ingenieur prüfen, oder wenden Sie sich an IROKO Engineer. |
 |  | `contenu.faq.refus.question` | _(français dans le fichier de données)_ | Was, wenn mein Projekt nicht ausgewählt wird? |
 |  | `contenu.faq.refus.reponse` | _(français dans le fichier de données)_ | Wir sagen es Ihnen, wenn möglich mit einem Hinweis: eine Quelle, eine Schulung oder IROKO Engineer für eine vollständige Studie. |
+
+## solarbox
+
+Fichier : `src/locales/solarbox/de.json` (69 textes, dont 3 à relire).
+
+| | Clé | Français | Allemand |
+|---|---|---|---|
+|  | `seoDescription` | SolarBox, un projet en préparation porté par IROKO Ventures et présenté avec WAHHF Foundation : une boîte solaire prête à poser, pour apporter l’énergie là où le réseau n’arrive pas. Date et lieu de la présentation annoncés prochainement. | SolarBox, ein Projekt in Vorbereitung, getragen von IROKO Ventures und vorgestellt mit der WAHHF Foundation: eine Solarbox, die nur aufgestellt werden muss, um Energie dorthin zu bringen, wo das Stromnetz nicht hinreicht. Datum und Ort der Vorstellung werden in Kürze bekannt gegeben. |
+|  | `nouvelOnglet` | (nouvel onglet) | (neuer Tab) |
+|  | `bandeauLabel` | Ce que SolarBox veut apporter | Was SolarBox bringen will |
+|  | `hero.action` | Être prévenu | Benachrichtigt werden |
+|  | `hero.action2` | Découvrir le projet | Das Projekt entdecken |
+|  | `hero.fiche` | Fiche pratique | Auf einen Blick |
+|  | `hero.type` | Type | Art |
+|  | `hero.date` | Date | Datum |
+|  | `hero.lieu` | Lieu | Ort |
+|  | `hero.porte` | Porté par | Getragen von |
+| \* | `boite.mention` | Illustration de principe | Prinzipskizze <br>_Note : « Illustration de principe » rendu par « Prinzipskizze »_ |
+|  | `boite.alt` | Illustration de principe d’une SolarBox ouverte : des panneaux solaires sur le toit, des batteries, des prises et un point de recharge, un éclairage, et les lieux qu’elle pourrait alimenter. | Prinzipskizze einer geöffneten SolarBox: Solarmodule auf dem Dach, Batterien, Steckdosen und eine Ladestation, Beleuchtung und die Orte, die sie versorgen könnte. |
+|  | `boite.liste` | Ce que contient la boîte | Was die Box enthält |
+|  | `boite.consigne` | Faites défiler : la boîte s’ouvre. | Scrollen Sie: Die Box öffnet sich. |
+|  | `autres.surtitre` | À voir aussi | Siehe auch |
+|  | `autres.titre` | Les autres<br>rendez-vous. | Die weiteren<br>Termine. |
+|  | `autres.guides[0].icon` | logiciel | logiciel |
+|  | `autres.guides[0].surtitre` | Événement | Veranstaltung |
+|  | `autres.guides[0].titre` | IROKO Innovation Summit 2027 | IROKO Innovation Summit 2027 |
+|  | `autres.guides[0].texte` | Abidjan, mars 2027 : quatre jours pour concevoir, simuler et protéger les inventions. | Abidjan, März 2027: vier Tage, um Erfindungen zu entwickeln, zu simulieren und zu schützen. |
+|  | `autres.guides[0].lien` | Voir l’événement | Zur Veranstaltung |
+|  | `autres.guides[0].to` | /evenements/iroko-innovation-summit-2027 | /evenements/iroko-innovation-summit-2027 |
+|  | `autres.guides[1].icon` | parcours | parcours |
+|  | `autres.guides[1].surtitre` | Événement | Veranstaltung |
+|  | `autres.guides[1].titre` | Wahhfjobs & Road to Europe Week | Wahhfjobs & Road to Europe Week |
+|  | `autres.guides[1].texte` | Douala, mars 2027 : cinq jours pour préparer son départ, son installation ou son expatriation. | Douala, März 2027: fünf Tage, um Ausreise, Ankommen oder Auswanderung vorzubereiten. |
+|  | `autres.guides[1].lien` | Voir l’événement | Zur Veranstaltung |
+|  | `autres.guides[1].to` | /evenements/road-to-europe | /evenements/road-to-europe |
+|  | `autres.guides[2].icon` | presentation | presentation |
+|  | `autres.guides[2].surtitre` | Édition passée | Vergangene Ausgabe |
+|  | `autres.guides[2].titre` | Journée du 25 avril 2026 | Aktionstag am 25. April 2026 |
+|  | `autres.guides[2].texte` | À l’Albatros Hotel de Yaoundé. | Im Albatros Hotel in Yaoundé. |
+|  | `autres.guides[2].lien` | Voir la journée | Zum Aktionstag |
+|  | `autres.guides[2].to` | /evenements/journee-2026-04-25 | /evenements/journee-2026-04-25 |
+|  | `preinscription.surtitre` | Être prévenu | Benachrichtigt werden |
+|  | `preinscription.titre` | Soyez informé<br>de la présentation. | Erfahren Sie mehr<br>zur Vorstellung. |
+|  | `preinscription.intro` | Laissez vos coordonnées : nous vous écrirons dès que la date et le lieu de la présentation seront annoncés. | Hinterlassen Sie Ihre Kontaktdaten: Wir schreiben Ihnen, sobald Datum und Ort der Vorstellung bekannt gegeben werden. |
+|  | `preinscription.obligatoires` | Les champs suivis de * sont obligatoires. | Mit * markierte Felder sind Pflichtfelder. |
+|  | `preinscription.choisir` | Choisir dans la liste | Bitte auswählen |
+|  | `preinscription.nom` | Nom et prénom * | Vor- und Nachname * |
+|  | `preinscription.email` | Adresse e-mail * | E-Mail-Adresse * |
+|  | `preinscription.whatsapp` | WhatsApp (facultatif) | WhatsApp (optional) |
+|  | `preinscription.whatsappAide` | Avec l’indicatif, par exemple +237 6 00 00 00 00. | Mit Ländervorwahl, zum Beispiel +237 6 00 00 00 00. |
+|  | `preinscription.profil` | Vous êtes * | Sie sind * |
+|  | `preinscription.profils.ecole` | Une école | Eine Schule |
+|  | `preinscription.profils.sante` | Un centre de santé | Ein Gesundheitszentrum |
+| \* | `preinscription.profils.collectivite` | Une collectivité | Eine Gemeinde <br>_Note : « Une collectivité » rendu par « Eine Gemeinde » (collectivité locale)_ |
+| \* | `preinscription.profils.entrepreneur` | Un entrepreneur | Unternehmerin oder Unternehmer <br>_Note : « Un entrepreneur » rendu par la forme inclusive « Unternehmerin oder Unternehmer »_ |
+|  | `preinscription.profils.partenaire` | Un partenaire | Partner |
+|  | `preinscription.profils.autre` | Autre | Sonstiges |
+|  | `preinscription.consentement` | J’accepte que mes informations soient traitées par WAHHF Foundation pour être prévenu de la présentation de SolarBox, conformément à la &lt;lien>politique de confidentialité&lt;/lien>. * | Ich bin einverstanden, dass die WAHHF Foundation meine Angaben gemäß der &lt;lien>Datenschutzerklärung&lt;/lien> verarbeitet, um mich über die Vorstellung von SolarBox zu informieren. * |
+|  | `preinscription.pot` | Laissez ce champ vide | Dieses Feld bitte leer lassen |
+|  | `preinscription.envoyerWhatsapp` | Envoyer ma demande par WhatsApp | Anfrage per WhatsApp senden |
+|  | `preinscription.envoyerEmail` | Envoyer par e-mail | Per E-Mail senden |
+|  | `preinscription.note` | Le site ne transmet pas encore les formulaires : WhatsApp ou votre messagerie s’ouvre avec votre demande déjà écrite, et c’est vous qui l’envoyez. | Die Website versendet noch keine Formulare: WhatsApp oder Ihr E-Mail-Programm öffnet sich mit Ihrer fertig geschriebenen Anfrage, und Sie senden sie selbst ab. |
+|  | `preinscription.pret.whatsapp` | Votre demande est prête dans WhatsApp. | Ihre Anfrage ist in WhatsApp bereit. |
+|  | `preinscription.pret.email` | Votre demande est prête dans votre messagerie. | Ihre Anfrage ist in Ihrem E-Mail-Programm bereit. |
+|  | `preinscription.pret.envoyer` | Elle ne nous parvient qu’une fois que vous l’avez envoyée. | Sie erreicht uns erst, wenn Sie sie abgeschickt haben. |
+|  | `preinscription.pret.rien` | Rien ne s’est ouvert ? &lt;whatsapp>Ouvrir WhatsApp&lt;/whatsapp> ou &lt;mail>écrire à {{email}}&lt;/mail>. | Hat sich nichts geöffnet? &lt;whatsapp>WhatsApp öffnen&lt;/whatsapp> oder &lt;mail>an {{email}} schreiben&lt;/mail>. |
+|  | `preinscription.erreurs.nom` | Indiquez votre nom et votre prénom. | Geben Sie Ihren Vor- und Nachnamen ein. |
+|  | `preinscription.erreurs.profil` | Choisissez ce qui vous décrit le mieux dans la liste. | Wählen Sie aus der Liste, was Sie am besten beschreibt. |
+|  | `preinscription.erreurs.consentement` | Cochez la case pour que nous puissions vous prévenir. | Setzen Sie das Häkchen, damit wir Sie benachrichtigen können. |
+|  | `preinscription.draft.subject` | SolarBox : être prévenu ({{nom}}) | SolarBox: benachrichtigt werden ({{nom}}) |
+|  | `preinscription.draft.intro` | Je souhaite être prévenu de la présentation du projet SolarBox. | Ich möchte über die Vorstellung des Projekts SolarBox informiert werden. |
+|  | `preinscription.draft.nom` | Nom | Name |
+|  | `preinscription.draft.email` | E-mail | E-Mail |
+|  | `preinscription.draft.whatsapp` | WhatsApp | WhatsApp |
+|  | `preinscription.draft.profil` | Profil | Profil |
+|  | `preinscription.draft.consent` | J’accepte que mes informations soient traitées par WAHHF Foundation pour être prévenu de la présentation de SolarBox (RGPD). | Ich bin einverstanden, dass die WAHHF Foundation meine Angaben verarbeitet, um mich über die Vorstellung von SolarBox zu informieren (DSGVO). |
 
 ## summit
 

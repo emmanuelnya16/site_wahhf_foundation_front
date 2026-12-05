@@ -67,6 +67,8 @@ export default function Hero({
   programAnchor,
   photosHref,
   controls,
+  infos,
+  surPhoto,
 }: {
   event: Event;
   status: EventStatus;
@@ -74,6 +76,10 @@ export default function Hero({
   photosHref: string | null;
   /** Bouton « Mettre les animations en pause » (étape 3) */
   controls?: ReactNode;
+  /** Lot 15 : à la place de la ligne d'infos (date, lieu), la fiche pratique en tickets (SolarBox) */
+  infos?: ReactNode;
+  /** Lot 15 : à la place du panneau lieu, la page d'éphéméride « Bientôt » (SolarBox : pas de lieu) */
+  surPhoto?: ReactNode;
 }) {
   const { t, i18n } = useTranslation();
   const lang = i18n.language;
@@ -123,25 +129,31 @@ export default function Hero({
               </EvButton>
             )}
           </div>
-          <ul className="ev-infos ev-entree" style={delay(0.32)}>
-            <li>
-              <CalendarDays aria-hidden="true" />
-              <span>
-                {eventWhen(event, lang, t)}
-                {hours && <> · {hours}</>}
-              </span>
-            </li>
-            <li>
-              <MapPin aria-hidden="true" />
-              <span>{place}</span>
-            </li>
-            {upcoming && event.placesRestantes !== null && (
-              <li className="ev-places">
-                <Ticket aria-hidden="true" />
-                <span>{t('events.hero.placesLeft', { count: event.placesRestantes })}</span>
+          {infos ? (
+            <div className="ev-entree w-full" style={delay(0.32)}>
+              {infos}
+            </div>
+          ) : (
+            <ul className="ev-infos ev-entree" style={delay(0.32)}>
+              <li>
+                <CalendarDays aria-hidden="true" />
+                <span>
+                  {eventWhen(event, lang, t)}
+                  {hours && <> · {hours}</>}
+                </span>
               </li>
-            )}
-          </ul>
+              <li>
+                <MapPin aria-hidden="true" />
+                <span>{place}</span>
+              </li>
+              {upcoming && event.placesRestantes !== null && (
+                <li className="ev-places">
+                  <Ticket aria-hidden="true" />
+                  <span>{t('events.hero.placesLeft', { count: event.placesRestantes })}</span>
+                </li>
+              )}
+            </ul>
+          )}
           {controls}
         </div>
 
@@ -160,23 +172,25 @@ export default function Hero({
               <img src={WAHHF_LOGO_URL} alt="" width={68} height={68} />
             </span>
             {/* Panneau lieu : la ville si elle est confirmée, sinon le lieu ; le pays avec son drapeau */}
-            <p className="ev-panneau">
-              <span className="ev-panneau-epingle" aria-hidden="true">
-                <MapPin className="h-6 w-6" />
-              </span>
-              <span>
-                <span className="ev-panneau-label">{hero?.etiquette ?? (upcoming ? t('events.hero.venueUpcoming') : t('events.hero.venuePast'))}</span>
-                {city ?? event.lieu ? (
-                  <span className="ev-panneau-ville">{city ?? event.lieu}</span>
-                ) : (
-                  <span className="ev-panneau-ville is-bientot">{t('events.faits.villeBientot')}</span>
-                )}
-                <span className="ev-panneau-pays">
-                  {event.drapeau !== false && <CameroonFlag />}
-                  {event.pays}
+            {surPhoto ?? (
+              <p className="ev-panneau">
+                <span className="ev-panneau-epingle" aria-hidden="true">
+                  <MapPin className="h-6 w-6" />
                 </span>
-              </span>
-            </p>
+                <span>
+                  <span className="ev-panneau-label">{hero?.etiquette ?? (upcoming ? t('events.hero.venueUpcoming') : t('events.hero.venuePast'))}</span>
+                  {city ?? event.lieu ? (
+                    <span className="ev-panneau-ville">{city ?? event.lieu}</span>
+                  ) : (
+                    <span className="ev-panneau-ville is-bientot">{t('events.faits.villeBientot')}</span>
+                  )}
+                  <span className="ev-panneau-pays">
+                    {event.drapeau !== false && <CameroonFlag />}
+                    {event.pays}
+                  </span>
+                </span>
+              </p>
+            )}
           </div>
         )}
       </div>

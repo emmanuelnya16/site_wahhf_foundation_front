@@ -31,6 +31,12 @@ export function Parents({ event }: { event: Event }) {
             <Lines text={head?.titre ?? t('events.parents.title')} />
           </h2>
           <p className="ev-lead">{head?.intro ?? t('events.parents.text')}</p>
+          {/* Lot 15 : un lien facultatif (SolarBox : le domaine Entrepreneuriat des jeunes) */}
+          {head?.action && head.lien && (
+            <EvButton to={head.lien} variant="contour" arrow className="justify-self-start">
+              {head.action}
+            </EvButton>
+          )}
           {photo && (
             <div className="ev-parents-photo mt-4">
               <Photo photo={photo} sizes="(min-width: 1024px) 36rem, calc(100vw - 2.5rem)" fit="cover" radius="none" />

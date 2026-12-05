@@ -1,0 +1,95 @@
+{
+  "seoDescription": "SolarBox, un projet en préparation porté par IROKO Ventures et présenté avec WAHHF Foundation : une boîte solaire prête à poser, pour apporter l’énergie là où le réseau n’arrive pas. Date et lieu de la présentation annoncés prochainement.",
+  "nouvelOnglet": "(nouvel onglet)",
+  "bandeauLabel": "Ce que SolarBox veut apporter",
+  "hero": {
+    "action": "Être prévenu",
+    "action2": "Découvrir le projet",
+    "fiche": "Fiche pratique",
+    "type": "Type",
+    "date": "Date",
+    "lieu": "Lieu",
+    "porte": "Porté par"
+  },
+  "boite": {
+    "mention": "Illustration de principe",
+    "alt": "Illustration de principe d’une SolarBox ouverte : des panneaux solaires sur le toit, des batteries, des prises et un point de recharge, un éclairage, et les lieux qu’elle pourrait alimenter.",
+    "liste": "Ce que contient la boîte",
+    "consigne": "Faites défiler : la boîte s’ouvre."
+  },
+  "autres": {
+    "surtitre": "À voir aussi",
+    "titre": "Les autres\nrendez-vous.",
+    "guides": [
+      {
+        "icon": "logiciel",
+        "surtitre": "Événement",
+        "titre": "IROKO Innovation Summit 2027",
+        "texte": "Abidjan, mars 2027 : quatre jours pour concevoir, simuler et protéger les inventions.",
+        "lien": "Voir l’événement",
+        "to": "/evenements/iroko-innovation-summit-2027"
+      },
+      {
+        "icon": "parcours",
+        "surtitre": "Événement",
+        "titre": "Wahhfjobs & Road to Europe Week",
+        "texte": "Douala, mars 2027 : cinq jours pour préparer son départ, son installation ou son expatriation.",
+        "lien": "Voir l’événement",
+        "to": "/evenements/road-to-europe"
+      },
+      {
+        "icon": "presentation",
+        "surtitre": "Édition passée",
+        "titre": "Journée du 25 avril 2026",
+        "texte": "À l’Albatros Hotel de Yaoundé.",
+        "lien": "Voir la journée",
+        "to": "/evenements/journee-2026-04-25"
+      }
+    ]
+  },
+  "preinscription": {
+    "surtitre": "Être prévenu",
+    "titre": "Soyez informé\nde la présentation.",
+    "intro": "Laissez vos coordonnées : nous vous écrirons dès que la date et le lieu de la présentation seront annoncés.",
+    "obligatoires": "Les champs suivis de * sont obligatoires.",
+    "choisir": "Choisir dans la liste",
+    "nom": "Nom et prénom *",
+    "email": "Adresse e-mail *",
+    "whatsapp": "WhatsApp (facultatif)",
+    "whatsappAide": "Avec l’indicatif, par exemple +237 6 00 00 00 00.",
+    "profil": "Vous êtes *",
+    "profils": {
+      "ecole": "Une école",
+      "sante": "Un centre de santé",
+      "collectivite": "Une collectivité",
+      "entrepreneur": "Un entrepreneur",
+      "partenaire": "Un partenaire",
+      "autre": "Autre"
+    },
+    "consentement": "J’accepte que mes informations soient traitées par WAHHF Foundation pour être prévenu de la présentation de SolarBox, conformément à la <lien>politique de confidentialité</lien>. *",
+    "pot": "Laissez ce champ vide",
+    "envoyerWhatsapp": "Envoyer ma demande par WhatsApp",
+    "envoyerEmail": "Envoyer par e-mail",
+    "note": "Le site ne transmet pas encore les formulaires : WhatsApp ou votre messagerie s’ouvre avec votre demande déjà écrite, et c’est vous qui l’envoyez.",
+    "pret": {
+      "whatsapp": "Votre demande est prête dans WhatsApp.",
+      "email": "Votre demande est prête dans votre messagerie.",
+      "envoyer": "Elle ne nous parvient qu’une fois que vous l’avez envoyée.",
+      "rien": "Rien ne s’est ouvert ? <whatsapp>Ouvrir WhatsApp</whatsapp> ou <mail>écrire à {{email}}</mail>."
+    },
+    "erreurs": {
+      "nom": "Indiquez votre nom et votre prénom.",
+      "profil": "Choisissez ce qui vous décrit le mieux dans la liste.",
+      "consentement": "Cochez la case pour que nous puissions vous prévenir."
+    },
+    "draft": {
+      "subject": "SolarBox : être prévenu ({{nom}})",
+      "intro": "Je souhaite être prévenu de la présentation du projet SolarBox.",
+      "nom": "Nom",
+      "email": "E-mail",
+      "whatsapp": "WhatsApp",
+      "profil": "Profil",
+      "consent": "J’accepte que mes informations soient traitées par WAHHF Foundation pour être prévenu de la présentation de SolarBox (RGPD)."
+    }
+  }
+}

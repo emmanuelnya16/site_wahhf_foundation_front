@@ -12,15 +12,28 @@ import { Lines } from '../ui';
 
 const PROFILS = ['ingenieur', 'industriel', 'startup', 'artisan', 'etudiant', 'juriste', 'institution', 'autre'] as const;
 const INTERETS = ['pass', 'ateliers', 'jour3', 'clinique', 'pitch', 'b2b'] as const;
-type Interet = (typeof INTERETS)[number];
 
 type Cle = 'nom' | 'email' | 'whatsapp' | 'pays' | 'profil' | 'consentement';
 const ORDRE: readonly Cle[] = ['nom', 'email', 'whatsapp', 'pays', 'profil', 'consentement'];
 type Valeurs = { nom: string; email: string; whatsapp: string; pays: string; profil: string; consentement: boolean };
 const VIDE: Valeurs = { nom: '', email: '', whatsapp: '', pays: '', profil: '', consentement: false };
 
-function verifier(cle: Cle, v: Valeurs, t: TFunction): string | undefined {
-  const e = (k: string) => t(`summit.preinscription.erreurs.${k}`);
+/**
+ * Lot 15 : le même formulaire pour « Être prévenu » de SolarBox. Par défaut, celui du Summit (rien ne change pour lui) ;
+ * ns : l'espace de textes (« summit » ou « solarbox » : <ns>.preinscription.*, <ns>.nouvelOnglet) ; id : l'ancre de la
+ * section ; profils : la liste « Vous êtes » ; interets : null, pas de cases « Ce qui vous intéresse » ; pays : false,
+ * pas de champ Pays.
+ */
+export interface PreInscriptionOptions {
+  ns?: 'summit' | 'solarbox';
+  id?: string;
+  profils?: readonly string[];
+  interets?: readonly string[] | null;
+  pays?: boolean;
+}
+
+function verifierChamp(cle: Cle, v: Valeurs, t: TFunction, ns: string, avecPays: boolean): string | undefined {
+  const e = (k: string) => t(`${ns}.preinscription.erreurs.${k}`);
   switch (cle) {
     case 'nom':
       return requiredError(v.nom, e('nom'));
@@ -29,7 +42,7 @@ function verifier(cle: Cle, v: Valeurs, t: TFunction): string | undefined {
     case 'whatsapp':
       return v.whatsapp.trim() ? phoneError(v.whatsapp) : undefined;
     case 'pays':
-      return requiredError(v.pays, e('pays'));
+      return avecPays ? requiredError(v.pays, e('pays')) : undefined;
     case 'profil':
       return requiredError(v.profil, e('profil'));
     case 'consentement':
@@ -76,13 +89,21 @@ function Champ({
  * WhatsApp » ouvre WhatsApp avec le message déjà écrit ; « Envoyer par e-mail » ouvre la messagerie. Le cadre qui
  * s'affiche dit que la pré-inscription est prête, et qu'elle ne parvient qu'une fois envoyée.
  */
-export default function PreInscription() {
+export default function PreInscription({
+  ns = 'summit',
+  id = 'preinscription',
+  profils = PROFILS,
+  interets: listeInterets = INTERETS,
+  pays: avecPays = true,
+}: PreInscriptionOptions = {}) {
   const { t, i18n } = useTranslation();
-  const p = (cle: string, options?: Record<string, unknown>) => t(`summit.preinscription.${cle}`, options);
+  const p = (cle: string, options?: Record<string, unknown>) => t(`${ns}.preinscription.${cle}`, options);
+  const verifier = (cle: Cle, v: Valeurs, tr: TFunction) => verifierChamp(cle, v, tr, ns, avecPays);
+  const ordre = avecPays ? ORDRE : ORDRE.filter((cle) => cle !== 'pays');
   const uid = useId();
   const idDe = (cle: Cle) => `sm-${cle}-${uid}`;
   const [valeurs, setValeurs] = useState<Valeurs>(VIDE);
-  const [interets, setInterets] = useState<Interet[]>([]);
+  const [interets, setInterets] = useState<string[]>([]);
   const [erreurs, setErreurs] = useState<Partial<Record<Cle, string>>>({});
   const [pot, setPot] = useState('');
   const [canal, setCanal] = useState<'whatsapp' | 'email' | null>(null);
@@ -113,9 +134,9 @@ export default function PreInscription() {
       [p('draft.nom'), valeurs.nom],
       [p('draft.email'), valeurs.email],
       [p('draft.whatsapp'), valeurs.whatsapp],
-      [p('draft.pays'), valeurs.pays],
+      ...(avecPays ? ([[p('draft.pays'), valeurs.pays]] as [string, string][]) : []),
       [p('draft.profil'), valeurs.profil && p(`profils.${valeurs.profil}`)],
-      [p('draft.interets'), interets.map((i) => p(`interetsListe.${i}`)).join(', ')],
+      ...(listeInterets ? ([[p('draft.interets'), interets.map((i) => p(`interetsListe.${i}`)).join(', ')]] as [string, string][]) : []),
     ],
     p('draft.consent')
   );
@@ -123,9 +144,9 @@ export default function PreInscription() {
   const envoyer = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const trouvees: Partial<Record<Cle, string>> = {};
-    for (const cle of ORDRE) trouvees[cle] = verifier(cle, valeurs, t);
+    for (const cle of ordre) trouvees[cle] = verifier(cle, valeurs, t);
     setErreurs(trouvees);
-    if (focusFirstError(ORDRE, trouvees, idDe)) {
+    if (focusFirstError(ordre, trouvees, idDe)) {
       setCanal(null);
       return;
     }
@@ -137,15 +158,15 @@ export default function PreInscription() {
     setCanal(choix);
   };
 
-  const basculerInteret = (i: Interet, coche: boolean) =>
+  const basculerInteret = (i: string, coche: boolean) =>
     setInterets((prev) => (coche ? [...prev, i] : prev.filter((x) => x !== i)));
 
   return (
-    <section id="preinscription" className="ev-section scroll-mt-24" aria-labelledby="sm-preinscription">
+    <section id={id} className="ev-section scroll-mt-24" aria-labelledby={`sm-${id}`}>
       <div className="ev-container ev-faq">
         <div className="grid justify-items-start gap-5" data-reveal="ev">
           <p className="ev-eyebrow">{p('surtitre')}</p>
-          <h2 id="sm-preinscription" className="ev-h2">
+          <h2 id={`sm-${id}`} className="ev-h2">
             <Lines text={p('titre')} />
           </h2>
           <p className="ev-lead">{p('intro')}</p>
@@ -199,25 +220,27 @@ export default function PreInscription() {
                   />
                 )}
               </Champ>
-              <Champ id={idDe('pays')} label={p('pays')} erreur={erreurs.pays}>
-                {(a11y) => (
-                  <input
-                    {...a11y}
-                    type="text"
-                    autoComplete="country-name"
-                    maxLength={60}
-                    value={valeurs.pays}
-                    onChange={(e) => changer('pays', e.target.value)}
-                    onBlur={() => quitter('pays')}
-                    className={FIELD_CLASS}
-                  />
-                )}
-              </Champ>
+              {avecPays && (
+                <Champ id={idDe('pays')} label={p('pays')} erreur={erreurs.pays}>
+                  {(a11y) => (
+                    <input
+                      {...a11y}
+                      type="text"
+                      autoComplete="country-name"
+                      maxLength={60}
+                      value={valeurs.pays}
+                      onChange={(e) => changer('pays', e.target.value)}
+                      onBlur={() => quitter('pays')}
+                      className={FIELD_CLASS}
+                    />
+                  )}
+                </Champ>
+              )}
               <Champ id={idDe('profil')} label={p('profil')} erreur={erreurs.profil}>
                 {(a11y) => (
                   <select {...a11y} value={valeurs.profil} onChange={(e) => changer('profil', e.target.value)} className={FIELD_CLASS}>
                     <option value="">{p('choisir')}</option>
-                    {PROFILS.map((profil) => (
+                    {profils.map((profil) => (
                       <option key={profil} value={profil}>
                         {p(`profils.${profil}`)}
                       </option>
@@ -227,22 +250,24 @@ export default function PreInscription() {
               </Champ>
             </div>
 
-            <fieldset className="sm-interets">
-              <legend className={LABEL_CLASS}>{p('interets')}</legend>
-              <div className="sm-interets-liste">
-                {INTERETS.map((i) => (
-                  <label key={i} className={CHECK_LABEL_CLASS}>
-                    <input
-                      type="checkbox"
-                      checked={interets.includes(i)}
-                      onChange={(e) => basculerInteret(i, e.target.checked)}
-                      className={CHECKBOX_CLASS}
-                    />
-                    <span>{p(`interetsListe.${i}`)}</span>
-                  </label>
-                ))}
-              </div>
-            </fieldset>
+            {listeInterets && (
+              <fieldset className="sm-interets">
+                <legend className={LABEL_CLASS}>{p('interets')}</legend>
+                <div className="sm-interets-liste">
+                  {listeInterets.map((i) => (
+                    <label key={i} className={CHECK_LABEL_CLASS}>
+                      <input
+                        type="checkbox"
+                        checked={interets.includes(i)}
+                        onChange={(e) => basculerInteret(i, e.target.checked)}
+                        className={CHECKBOX_CLASS}
+                      />
+                      <span>{p(`interetsListe.${i}`)}</span>
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
+            )}
 
             {/* Champ piège : invisible et hors du parcours au clavier ; un robot le remplit, une personne jamais */}
             <div className="sm-pot" aria-hidden="true">
@@ -268,7 +293,7 @@ export default function PreInscription() {
                     lien: (texte) => (
                       <Link to="/confidentialite" target="_blank" rel="noopener" className="text-link underline underline-offset-4">
                         {texte}
-                        <span className="sr-only"> {t('summit.nouvelOnglet')}</span>
+                        <span className="sr-only"> {t(`${ns}.nouvelOnglet`)}</span>
                       </Link>
                     ),
                   })}
@@ -302,7 +327,7 @@ export default function PreInscription() {
                       whatsapp: (texte) => (
                         <a href={whatsappHref(brouillon)} target="_blank" rel="noopener noreferrer" className="text-link underline underline-offset-4">
                           {texte}
-                          <span className="sr-only"> {t('summit.nouvelOnglet')}</span>
+                          <span className="sr-only"> {t(`${ns}.nouvelOnglet`)}</span>
                         </a>
                       ),
                       mail: (texte) => (

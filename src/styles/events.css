@@ -1802,3 +1802,19 @@ details[open] .ev-plus {
     transform: perspective(30rem) rotateX(0deg);
   }
 }
+
+/* Lot 15 : logo facultatif d'une carte de soutien (SolarBox : IROKO Ventures, WAHHF Foundation), sur une pastille papier */
+.ev-soutien-logo {
+  display: grid;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  margin-bottom: 0.5rem;
+  border-radius: 50%;
+  background: var(--color-papier);
+}
+.ev-soutien-logo img {
+  width: 2.75rem;
+  height: 2.75rem;
+  object-fit: contain;
+}
